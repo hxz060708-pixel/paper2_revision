@@ -93,7 +93,7 @@ hyperindex=true
 		
 		%% Abstract
 		\begin{abstract}
-			This article addresses adaptive event-triggered control for interval type-2 (IT-2) fuzzy cyber-physical systems (CPSs) affected by stochastic deception attacks and Markov-type actuator failures. Since nonlinear CPSs face cyber-layer attacks as well as physical-layer component failures, while their communication resources are often limited, an adaptive event-triggered mechanism (AETM) is employed to reduce redundant network transmissions through dynamic adjustment of the triggering threshold based on real-time state-error information. Specifically, stochastic deception attacks are characterized by a Bernoulli process, and actuator failures are modeled by Markov switching fault matrices. Accordingly, a unified closed-loop model is established. Then, a looped functional dependent on fuzzy membership functions (FMFs) is constructed to exploit membership-function information and sampled-data dynamics. Based on this functional, stability criteria are obtained to guarantee asymptotic stability of the closed-loop system while achieving a prescribed $\mathrm{H}_\infty$ disturbance attenuation level. Moreover, joint design of the controller gains and adaptive triggering parameters is formulated through tractable linear matrix inequalities (LMIs). Validation is finally carried out with an engineering-motivated permanent magnet synchronous motor example and a numerical IT-2 fuzzy system to demonstrate the effectiveness and feasibility of the developed method.
+			This article addresses adaptive event-triggered control for interval type-2 (IT-2) fuzzy cyber-physical systems (CPSs) affected by stochastic deception attacks and Markov-type actuator failures. Since nonlinear CPSs face cyber-layer attacks as well as physical-layer component failures, while their communication resources are often limited, an adaptive event-triggered mechanism (AETM) is employed to reduce redundant network transmissions through dynamic adjustment of the triggering threshold based on real-time state-error information. Specifically, stochastic deception attacks are characterized by a Bernoulli process, and actuator failures are modeled by Markov switching fault matrices. Accordingly, a unified closed-loop model is established. Then, a looped functional dependent on fuzzy membership functions (FMFs) is constructed to exploit membership-function information and sampled-data dynamics. Based on this functional, stability criteria are obtained to guarantee asymptotic stability of the closed-loop system while achieving a prescribed $\mathrm{H}_{\infty}$ disturbance attenuation level. Moreover, joint design of the controller gains and adaptive triggering parameters is formulated through tractable linear matrix inequalities (LMIs). Validation is finally carried out with an engineering-motivated permanent magnet synchronous motor example and a numerical IT-2 fuzzy system to demonstrate the effectiveness and feasibility of the developed method.
 			
 		\end{abstract}
 		
@@ -121,7 +121,7 @@ hyperindex=true
 	describe the footprint of uncertainty. Recent studies have applied IT-2 fuzzy
 	methods to non-uniform sampling \cite{liuObserverBasedAdaptiveEventTriggered2024},
 	vehicular communication \cite{zhangNovelApproachVehicular2025}, and multi-agent
-	$\mathrm{H}_\infty$ consensus \cite{duIntervalType2Fuzzy2025}. These results confirm
+	$\mathrm{H}_{\infty}$ consensus \cite{duIntervalType2Fuzzy2025}. These results confirm
 	the usefulness of IT-2 fuzzy models, but secure and reliable control of IT-2 fuzzy
 	CPSs under coupled cyber and physical anomalies remains insufficiently developed.
 	
@@ -141,7 +141,7 @@ hyperindex=true
 	reported, including resilient adaptive intermittent control under sensor deception
 	attacks \cite{wangResilientAdaptiveIntermittent2024} and K-filter-based quantized
 	control under joint deception attacks \cite{wangResilientAdaptiveStabilization2025}.
-	Nevertheless, maintaining prescribed $\mathrm{H}_\infty$ performance for IT-2 fuzzy
+	Nevertheless, maintaining prescribed $\mathrm{H}_{\infty}$ performance for IT-2 fuzzy
 	CPSs under randomly occurring deception attacks remains a challenging issue.
 	
 	Communication efficiency is another key bottleneck in practical IT-2 fuzzy CPSs.
@@ -157,24 +157,24 @@ hyperindex=true
 	\textcolor{red}{In a degraded mode, the actuator may deliver only part of the commanded input~\textcolor{black}{\cite{aoFixedTimeFaultTolerantTrajectory2026}}.}
 	\textcolor{red}{The command itself may be based on a falsified measurement that the controller continues to use until the next update. Controller design must therefore account for these factors jointly to ensure that the closed-loop system remains stable and achieves the prescribed level of disturbance attenuation under such operating conditions.}
 	
-	Lyapunov--Krasovskii functional (LKF) techniques provide an effective framework for stability and $\mathrm{H}_\infty$ performance analysis in networked and sampled-data systems. To reduce conservatism, advanced LKF and looped-functional techniques
+	Lyapunov--Krasovskii functional (LKF) techniques provide an effective framework for stability and $\mathrm{H}_{\infty}$ performance analysis in networked and sampled-data systems. To reduce conservatism, advanced LKF and looped-functional techniques
 	have been developed to exploit sampling intervals and state information. For
 	instance, a state-dependent looped Lyapunov functional was designed in
 	\cite{lianNewResultsStability2020} to incorporate inter-sample dynamics. An augmented functional with delay-interaction and quadratic-time looped terms was
 	proposed in \cite{zhangMixedDelayBasedAugmentedFunctional2024} to exploit delay
 	cross-information and integral states. A boundary-information-based looped
 	Lyapunov functional combined with integral inequalities was developed in
-	\cite{ganesanSynchronizationStochasticNeural2024} to address sampled-data synchronization of uncertain stochastic neural networks. Despite these advances, adaptive event-triggered $\mathrm{H}_\infty$ control for IT-2 fuzzy CPSs affected by stochastic deception attacks and Markov-type actuator failures remains insufficiently explored.
+	\cite{ganesanSynchronizationStochasticNeural2024} to address sampled-data synchronization of uncertain stochastic neural networks. Despite these advances, adaptive event-triggered $\mathrm{H}_{\infty}$ control for IT-2 fuzzy CPSs affected by stochastic deception attacks and Markov-type actuator failures remains insufficiently explored.
 	
 	Building on the above discussion, this study addresses adaptive event-triggered
-	$\mathrm{H}_\infty$ control for IT-2 fuzzy CPSs affected by stochastic deception
+	$\mathrm{H}_{\infty}$ control for IT-2 fuzzy CPSs affected by stochastic deception
 	attacks and Markov-type actuator failures. The principal contributions are fourfold:
 	
 	\begin{itemize}
 		\item[1)] A unified adaptive event‑triggered closed‑loop model is established for IT‑2 fuzzy CPSs under concurrent cyber attacks and actuator failures.
 		\item[2)] An adaptive triggering scheme is proposed, with its threshold updated according to the state error. By adjusting the threshold online according to real-time state-error information, the proposed mechanism reduces redundant transmissions while maintaining the desired control performance.
 		\item[3)] A region-dependent fuzzy control scheme is developed by exploiting the sign information of the membership-function derivatives. The resulting region partition enables the control and triggering parameters to be jointly designed for each operational region.
-		\item[4)] A two-sided FMF-dependent looped functional is formulated to incorporate state information from both subintervals of each sampling period. This construction reduces conservatism and yields tractable LMI-based $\mathrm{H}_\infty$ stability and synthesis conditions.
+		\item[4)] A two-sided FMF-dependent looped functional is formulated to incorporate state information from both subintervals of each sampling period. This construction reduces conservatism and yields tractable LMI-based $\mathrm{H}_{\infty}$ stability and synthesis conditions.
 	\end{itemize}
 	
 \begin{comment}
@@ -416,7 +416,7 @@ hyperindex=true
 	\end{Lem} 
 	
 	\begin{Def}\label{Def1}
-		The closed-loop IT-2 fuzzy CPS in \eqref{eq:closed_loop} is asymptotically stable with an $\mathrm{H}_\infty$ performance level $\gamma>0$ if the following two requirements are fulfilled:
+		The closed-loop IT-2 fuzzy CPS in \eqref{eq:closed_loop} is asymptotically stable with an $\mathrm{H}_{\infty}$ performance level $\gamma>0$ if the following two requirements are fulfilled:
 		
 		\begin{enumerate}
 			\item In the absence of external disturbance, i.e., $w(t)=0$, the resultant IT-2 fuzzy \textcolor{red}{CPS in} \eqref{eq:closed_loop} is asymptotically stable.
@@ -440,7 +440,7 @@ hyperindex=true
 	\end{Def}
 	
 	\section{Main Results}\label{sec3}
-	This section presents the main results. On the basis of the established system model, an appropriate Lyapunov functional is constructed to obtain sufficient criteria guaranteeing the asymptotic stability and prescribed $\mathrm{H}_\infty$ performance of the closed-loop system.
+	This section presents the main results. On the basis of the established system model, an appropriate Lyapunov functional is constructed to obtain sufficient criteria guaranteeing the asymptotic stability and prescribed $\mathrm{H}_{\infty}$ performance of the closed-loop system.
 	
 	Recall that $t_k^j=t_k h+jh$ denotes the current sampling instant. For compact representation, the following notations are introduced:
 	\begin{equation*}
@@ -525,7 +525,7 @@ hyperindex=true
 	\end{equation}
 	with free matrices $X_{\ell qm}$ $(q=1,\ldots,5)$ of appropriate dimensions.
 	\begin{thm}\label{thm1}
-		For given scalars $h>0$, $\bar{\theta}\in[0,1]$, $\sigma>0$, and $\gamma>0$, the closed-loop IT-2 fuzzy \textcolor{red}{CPS in} \eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_\infty$ performance level $\gamma$ if there exist symmetric positive definite matrices
+		For given scalars $h>0$, $\bar{\theta}\in[0,1]$, $\sigma>0$, and $\gamma>0$, the closed-loop IT-2 fuzzy \textcolor{red}{CPS in} \eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices
 		$P_{im}$, $M_m$, $R_{1m}$, $R_{2m}$, $S$, a diagonal positive definite matrix $\Lambda$,
 		structured symmetric matrices $H_{1m}$ and $H_{2m}$ in the form of \eqref{eq:H_structure},
 		and free-weighting matrices
@@ -899,7 +899,7 @@ hyperindex=true
 				\right\}dt.
 			\end{equation}
 			
-			Therefore, the resultant IT-2 fuzzy CPS \eqref{eq:closed_loop} satisfies $\mathrm{H}_\infty$ performance. The proof is thus finished.
+			Therefore, the resultant IT-2 fuzzy CPS \eqref{eq:closed_loop} satisfies $\mathrm{H}_{\infty}$ performance. The proof is thus finished.
 		\end{proof}
 	\end{thm}
 	\begin{rem}
@@ -911,7 +911,7 @@ hyperindex=true
 	Theorem \ref{thm1} provides stability and prescribed $\mathrm{H}_{\infty}$ performance criteria for the closed-loop system.
 	However, due to the presence of coupled decision variables, the controller gain matrices cannot be explicitly obtained. Therefore, Theorem \ref{thm2} provides a numerically tractable LMI framework for controller synthesis.
 	\begin{thm}\label{thm2}
-		For given scalars $h > 0$, $\bar{\theta} \in [0,1]$, $\sigma > 0$, $\gamma > 0$, $\xi_1$ and $\xi_2$, the closed-loop IT-2 fuzzy \textcolor{red}{CPS in} \eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_\infty$ performance level $\gamma$ if there exist symmetric positive definite matrices $\tilde{P}_{im}$, $\tilde{M}_{m}$, $\tilde{R}_{1m}$, $\tilde{R}_{2m}$, $\tilde{S}$, $\tilde{\Lambda}$, structured symmetric matrices $\tilde{H}_{1m}$ and $\tilde{H}_{2m}$, a nonsingular matrix $\tilde{N}$, and matrices $\tilde{Y}_{11}$, $\tilde{Y}_{12}$, $\tilde{Y}_{21}$, $\tilde{Y}_{22}$, and $\widetilde{K}_n$ with appropriate dimensions, such that for each Markov state $i \in \mathbb{J}$, fuzzy rules $m,n = 1,2,\ldots,r$, and switching condition $\mathcal{C}_l$ ($l = 1,2,\ldots,2^{r-1}$), the following LMIs are feasible:
+		For given scalars $h > 0$, $\bar{\theta} \in [0,1]$, $\sigma > 0$, $\gamma > 0$, $\xi_1$ and $\xi_2$, the closed-loop IT-2 fuzzy \textcolor{red}{CPS in} \eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices $\tilde{P}_{im}$, $\tilde{M}_{m}$, $\tilde{R}_{1m}$, $\tilde{R}_{2m}$, $\tilde{S}$, $\tilde{\Lambda}$, structured symmetric matrices $\tilde{H}_{1m}$ and $\tilde{H}_{2m}$, a nonsingular matrix $\tilde{N}$, and matrices $\tilde{Y}_{11}$, $\tilde{Y}_{12}$, $\tilde{Y}_{21}$, $\tilde{Y}_{22}$, and $\widetilde{K}_n$ with appropriate dimensions, such that for each Markov state $i \in \mathbb{J}$, fuzzy rules $m,n = 1,2,\ldots,r$, and switching condition $\mathcal{C}_l$ ($l = 1,2,\ldots,2^{r-1}$), the following LMIs are feasible:
 		\begin{equation}\label{shucr1_not}
 			\begin{cases}
 				\widetilde{\Psi}_{gmn} < 0 	,\quad  m=n  \\
@@ -1019,7 +1019,7 @@ hyperindex=true
 	
 	Notably, the synthesis conditions obtained in Theorem \ref{thm2} still involve the norm-bounded uncertainty matrix $V_i$ caused by stochastic actuator failures. As a result, these conditions cannot be directly solved using standard numerical optimization toolboxes. To overcome this difficulty, Theorem \ref{thm3} introduces a robust bounding technique to eliminate the uncertainty-dependent terms and obtain deterministic LMIs.
 	\begin{thm}\label{thm3}
-		For given scalars $h>0$, $\bar{\theta}\in[0,1]$, $\sigma>0$, $\gamma>0$, $\xi_1$, $\xi_2$, and $\tau>0$, the closed-loop IT-2 fuzzy system \eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_\infty$ performance level $\gamma$ if there exist symmetric positive definite matrices 
+		For given scalars $h>0$, $\bar{\theta}\in[0,1]$, $\sigma>0$, $\gamma>0$, $\xi_1$, $\xi_2$, and $\tau>0$, the closed-loop IT-2 fuzzy system \eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices 
 		$\widetilde{P}_{im}$, 
 		$\widetilde{M}_{m}$, 
 		$\widetilde{R}_{1m}$, 
@@ -1632,9 +1632,8 @@ hyperindex=true
 			\end{minipage}
 		\end{figure}
 		
-		With the initial state $x(0)=\begin{bmatrix}0 & 0.5 & -3\end{bmatrix}^{\mathrm{T}}$, 
-		Figs.~\ref{fig2} and~\ref{fig3} present the open-loop and closed-loop state responses, respectively. 
-		It can be observed that the open-loop system exhibits evident oscillatory behavior, whereas the proposed controller drives all system states to equilibrium despite deception attacks and stochastic actuator failures.
+		\textcolor{red}{The simulation starts from} $x(0)=\begin{bmatrix}0 & 0.5 & -3\end{bmatrix}^{\mathrm{T}}$.
+		\textcolor{red}{Figure~\ref{fig2} shows oscillations in the open-loop state trajectories. Under the proposed controller, all system states converge to equilibrium despite deception attacks and stochastic actuator failures, as shown in Fig.~\ref{fig3}.}
 		
 		Figs.~\ref{fig4}--\ref{fig8} provide further simulation results.
 		Fig.~\ref{fig4} depicts the time evolution of $\dot{h}_1(t)$. Its bounded transient behavior and convergence to zero indicate that the membership-function derivative information can be effectively exploited in the region-dependent piecewise control design.
@@ -1816,7 +1815,7 @@ hyperindex=true
 		
 		For the same initial state $x(0) = \begin{bmatrix} -3, 0.5, -2 \end{bmatrix}^{\mathrm{T}}$, \textcolor{red}{the open-loop state trajectories in Fig.~\ref{fig10} diverge. Figure~\ref{fig11} shows that the proposed controller stabilizes the system} despite deception attacks and Markov-type actuator failures.
 		
-		Figs.~\ref{fig12} and \ref{fig13} further show the control input, the derivative $\dot{h}_1(t)$, and the stochastic switching of the actuator-failure mode. The control signal remains bounded, and $\dot{h}_1(t)$ approaches zero as the state trajectories converge, which is consistent with the stabilization objective.
+		\textcolor{red}{Figure~\ref{fig12} shows that the control input $u(t)$ remains bounded and the membership-function derivative $\dot{h}_1(t)$ approaches zero during the simulation. Figure~\ref{fig13} shows the stochastic switching of the actuator-failure mode $r(t)$.}
 		Fig.~\ref{fig14} shows that the adaptive threshold $\delta(t)$ again converges to the equilibrium value $1/\sigma = 0.1$, and Fig.~\ref{fig15} records the release instants and inter-event intervals. Under this fixed setting, only 65 transmissions are triggered out of 400 candidate sampling instants, yielding a communication saving rate of \textcolor{red}{$83.75\%$}. These results demonstrate that the proposed co-design remains effective for a different IT-2 fuzzy model and offers the same communication-efficiency advantage.
 		
 	\end{example}
