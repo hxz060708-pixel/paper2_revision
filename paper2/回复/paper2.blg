@@ -1,46 +1,46 @@
-This is BibTeX, Version 0.99d (TeX Live 2022)
+This is BibTeX, Version 0.99d (TeX Live 2025)
 Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: paper2.aux
 The style file: asjc-ams.bst
 Database file #1: ref2.bib
-You've used 36 entries,
+You've used 35 entries,
             2993 wiz_defined-function locations,
-            867 strings with 15416 characters,
-and the built_in function-call counts, 14873 in all, are:
-= -- 1015
-> -- 664
-< -- 32
-+ -- 314
-- -- 157
-* -- 1093
-:= -- 1562
-add.period$ -- 36
-call.type$ -- 36
-change.case$ -- 36
+            860 strings with 15168 characters,
+and the built_in function-call counts, 14405 in all, are:
+= -- 991
+> -- 627
+< -- 31
++ -- 296
+- -- 148
+* -- 1062
+:= -- 1514
+add.period$ -- 35
+call.type$ -- 35
+change.case$ -- 35
 chr.to.int$ -- 0
-cite$ -- 36
-duplicate$ -- 1274
-empty$ -- 1268
-format.name$ -- 193
-if$ -- 3163
+cite$ -- 35
+duplicate$ -- 1229
+empty$ -- 1237
+format.name$ -- 183
+if$ -- 3065
 int.to.chr$ -- 0
-int.to.str$ -- 36
-missing$ -- 409
-newline$ -- 116
-num.names$ -- 36
-pop$ -- 602
+int.to.str$ -- 35
+missing$ -- 393
+newline$ -- 113
+num.names$ -- 35
+pop$ -- 576
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 303
+skip$ -- 290
 stack$ -- 0
-substring$ -- 1006
-swap$ -- 1014
-text.length$ -- 32
+substring$ -- 1005
+swap$ -- 976
+text.length$ -- 31
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
 warning$ -- 0
-while$ -- 106
-width$ -- 38
-write$ -- 295
+while$ -- 103
+width$ -- 37
+write$ -- 287

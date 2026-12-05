@@ -32,7 +32,7 @@ Z.~Yan, J.~Zhang, G.~Hu, and Z.~Gao, A {{Unified Approach}} for
 
 \bibitem{sunMultipleDelayDependentRobust2022}
 S.~Sun, H.~Zhang, J.~Zhang, L.~Yu, and J.~Sun, Multiple {{Delay-Dependent
-  Robust}} {$\mathrm{H}_{\infty}$} {{Finite-Time Filtering}} for {{Uncertain
+  Robust}} {$\mathrm{H}_\infty$} {{Finite-Time Filtering}} for {{Uncertain
   It\^o Stochastic Takagi}}--{{Sugeno Fuzzy Semi-Markovian Jump Systems With
   State Constraints}}, IEEE Transactions on Fuzzy Systems 30 (2022), no.~2,
   321--331.
@@ -43,16 +43,16 @@ Y.~Bi, T.~Wang, J.~Qiu, M.~Li, C.~Wei, and L.~Yuan, Adaptive {{Decentralized
   Deception Attacks}}, IEEE Transactions on Fuzzy Systems 31 (2023), no.~8,
   2568--2580.
 
-\bibitem{sunDelayDependent$H_infty$Guaranteed2021}
-S.~Sun, H.~Zhang, Z.~Qin, and R.~Xi, Delay-{{Dependent}}
-  {$\mathrm{H}_{\infty}$} {{Guaranteed Cost Control}} for {{Uncertain Switched
-  T}}--{{S Fuzzy Systems With Multiple Interval Time-Varying Delays}}, IEEE
-  Transactions on Fuzzy Systems 29 (2021), no.~5, 1065--1080.
-
 \bibitem{wangSwitchingAsynchronousControl2024}
 L.~Wang, Y.~Zhao, X.~Xie, and H.-K. Lam, A {{Switching Asynchronous Control
   Approach}} for {{Takagi-Sugeno Fuzzy Markov Jump Systems With Time-Varying
   Delay}}, IEEE Transactions on Fuzzy Systems 32 (2024), no.~2, 595--606.
+
+\bibitem{sunDelayDependent$H_infty$Guaranteed2021}
+S.~Sun, H.~Zhang, Z.~Qin, and R.~Xi, Delay-{{Dependent}} {$\mathrm{H}_\infty$}
+  {{Guaranteed Cost Control}} for {{Uncertain Switched T}}--{{S Fuzzy Systems
+  With Multiple Interval Time-Varying Delays}}, IEEE Transactions on Fuzzy
+  Systems 29 (2021), no.~5, 1065--1080.
 
 \bibitem{shengAperiodicSamplingDependentEventTriggeredControl2024}
 Z.~Sheng and S.~Xu, An {{Aperiodic-Sampling-Dependent Event-Triggered Control
@@ -78,19 +78,9 @@ J.~Zhang, Z.~Zhang, D.~Zhang, C.~Ni, T.~Zhang, and X.~Jiang, Novel {{Approach}}
 
 \bibitem{duIntervalType2Fuzzy2025}
 Z.~Du, X.~Xie, Y.~Kao, and X.~Zhao, Interval {{Type-2 Fuzzy Dynamic
-  Event-Triggered}} {$\mathrm{H}_{\infty}$} {{Consensus}} of {{Multiagent
-  Systems}}, IEEE Transactions on Systems, Man, and Cybernetics: Systems 55
-  (2025), no.~6, 3954--3963.
-
-\bibitem{zhangNetworkedControlSystems2020}
-X.-M. Zhang, Q.-L. Han, X.~Ge, D.~Ding, L.~Ding, D.~Yue, and C.~Peng, Networked
-  control systems: A survey of trends and techniques, IEEE/CAA Journal of
-  Automatica Sinica 7 (2020), no.~1, 1--17.
-
-\bibitem{pangNetworkedPredictiveControl2026}
-Z.-H. Pang, T.~Mu, Y.~Yu, H.~Guo, G.-P. Liu, and Q.-L. Han, Networked
-  {{Predictive Control}}: {{A Survey}}, IEEE/CAA Journal of Automatica Sinica
-  13 (2026), no.~1, 3--20.
+  Event-Triggered H}} {$\infty$} {{Consensus}} of {{Multiagent Systems}}, IEEE
+  Transactions on Systems, Man, and Cybernetics: Systems 55 (2025), no.~6,
+  3954--3963.
 
 \bibitem{yaoSecureControlMarkovian2023c}
 L.~Yao, X.~Huang, Z.~Wang, and K.~Liu, Secure {{Control}} of {{Markovian
@@ -151,6 +141,12 @@ A.~Chandrasekar, W.-J. Chang, T.~Radhika, S.~S. Kumar, and M.~S. Aslam,
 J.-W. Xing, C.~Peng, and X.~Xie, Switched {{Fuzzy Control}} for {{Nonlinear
   Systems}} via a {{Fuzzy-Rule-Dependent Adaptive Event-Triggered Mechanism}},
   IEEE Transactions on Fuzzy Systems 32 (2024), no.~3, 870--882.
+
+\bibitem{sunFiniteTimeControlMultiple2024b}
+S.~Sun, X.~Su, J.~Han, and Y.~Cai, Finite-{{Time Control}} for {{Multiple Time
+  Delayed Switched Random Systems}} via a k-{{Step Fault Estimation
+  Technique}}, IEEE Transactions on Systems, Man, and Cybernetics: Systems 54
+  (2024), no.~8, 4986--4998.
 
 \bibitem{chenProbabilisticEventTriggeredPolicy2023}
 H.~Chen, G.~Zong, F.~Gao, and Y.~Shi, Probabilistic {{Event-Triggered Policy}}

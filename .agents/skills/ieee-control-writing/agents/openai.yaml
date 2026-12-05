@@ -1,4 +1,4 @@
 interface:
   display_name: "IEEE 控制论文措辞核验"
-  short_description: "从批注归纳逐句检查方法，核对六篇论文，区分错误与偏好并提供中英对照及 diff"
-  default_prompt: "使用 $ieee-control-writing 按批注与逐句检查流程核对语法、缩写和段落逻辑，对照指定六篇参考论文，区分确定错误、待核实问题与可选调整，给出依据、修改前后翻译与 diff，确认后再修改。"
+  short_description: "从批注归纳逐句检查方法，核对七篇论文，区分错误与偏好并提供中英对照及 diff"
+  default_prompt: "使用 $ieee-control-writing 按批注与逐句检查流程核对语法、缩写和段落逻辑，对照指定七篇参考论文，区分确定错误、待核实问题与可选调整，给出依据、修改前后翻译与 diff，确认后再修改。"
