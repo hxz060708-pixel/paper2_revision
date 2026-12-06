@@ -78,9 +78,9 @@ J.~Zhang, Z.~Zhang, D.~Zhang, C.~Ni, T.~Zhang, and X.~Jiang, Novel {{Approach}}
 
 \bibitem{duIntervalType2Fuzzy2025}
 Z.~Du, X.~Xie, Y.~Kao, and X.~Zhao, Interval {{Type-2 Fuzzy Dynamic
-  Event-Triggered H}} {$\infty$} {{Consensus}} of {{Multiagent Systems}}, IEEE
-  Transactions on Systems, Man, and Cybernetics: Systems 55 (2025), no.~6,
-  3954--3963.
+  Event-Triggered}} {$\mathrm{H}_{\infty}$} {{Consensus}} of {{Multiagent
+  Systems}}, IEEE Transactions on Systems, Man, and Cybernetics: Systems 55
+  (2025), no.~6, 3954--3963.
 
 \bibitem{yaoSecureControlMarkovian2023c}
 L.~Yao, X.~Huang, Z.~Wang, and K.~Liu, Secure {{Control}} of {{Markovian

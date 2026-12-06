@@ -70,19 +70,20 @@
 \begingroup
 \setlength{\parskip}{6pt}
 \interlinepenalty=10000
-\indent \textbf{Reply 1:} Thank you for this suggestion. We have revised the wording and sentence structure to make the Introduction and simulation results easier to understand. In the second paragraph of the Introduction, we rephrased the concluding sentence to summarize the role of IT-2 fuzzy models. In Example~1, we clarified that Fig.~3 shows the response without control and Fig.~4 shows the response with the proposed controller. In Example~2, we clarified which quantities and results are shown in Figs.~12 and~13. Three representative revisions are given below.\par
+\indent \textbf{Reply 1:} Thank you for this suggestion. We have revised the wording and sentence structure to make the Abstract, Introduction, and simulation results easier to understand. In the second paragraph of the Introduction, we rephrased the concluding sentence to summarize the role of IT-2 fuzzy models. In Example~1, we clarified that Fig.~3 shows the response without control and Fig.~4 shows the response with the proposed controller. In Example~2, we clarified which quantities and results are shown in Figs.~12 and~13. In the Abstract, we clarified how the controller gains and triggering weight matrices are obtained by solving LMIs. Four representative revisions are given below.\par
 1) \textcolor{red}{These studies indicate that IT-2 fuzzy models play a significant role in modeling and analyzing various systems.} (The second paragraph in the introduction)\par
-2) With the initial state $x(0)=\begin{bmatrix}0 & 0.5 & -3\end{bmatrix}^{\mathrm{T}}$, Figs.~3 and~4 \textcolor{red}{show} the state \textcolor{red}{trajectories without control} and \textcolor{red}{with} the proposed controller, respectively. The \textcolor{red}{oscillations in Fig.~3 persist throughout the simulation}, whereas all \textcolor{red}{three} states \textcolor{red}{in Fig.~4 quickly settle near zero} despite deception attacks and stochastic actuator failures. (Example~1, discussion of Figs.~3 and~4)\par
+2) With the initial state $x(0)=\begin{bmatrix}0 & 0.5 & -3\end{bmatrix}^{\mathrm{T}}$, Figs.~3 and~4 \textcolor{red}{show} the state \textcolor{red}{trajectories without control} and \textcolor{red}{with} the proposed controller, respectively. The \textcolor{red}{oscillations in Fig.~3 persist throughout the simulation}. \textcolor{red}{Fig.~4 shows that the system is stabilized by} the proposed controller despite deception attacks and stochastic actuator failures. (Example~1, discussion of Figs.~3 and~4)\par
 3) \textcolor{red}{Figure~12 shows that the control input $u(t)$ remains bounded and the membership-function derivative $\dot{h}_1(t)$ approaches zero during the simulation. Figure~13 shows the stochastic switching of the actuator-failure mode $r(t)$.} (Example~2, discussion of Figs.~12 and~13)\par
+4) \textcolor{red}{The desired controller gains and triggering weight matrices are obtained by solving linear matrix inequalities (LMIs).} (The penultimate sentence of the abstract)\par
 \endgroup
 
 ~\\
 \\
 \textbf{2.} The motivation for jointly considering deception attacks, actuator failures, and communication limitations needs clarification. Could the authors clarify why these factors require simultaneous consideration and how their combined effects influence closed-loop stability and $\mathrm{H}_{\infty}$ performance?
 \\[10pt]
-\indent \textbf{Reply 2:} Thank you for this comment. Under event-triggered transmission, a falsified measurement may continue to affect control commands until the next update, while actuator failures weaken the control action applied to the plant. Together, these effects can impair the system's ability to correct state deviations and attenuate external disturbances, thereby affecting closed-loop stability and $\mathrm{H}_\infty$ performance. Section~3 accounts for these effects jointly and gives sufficient conditions for asymptotic stability in the absence of disturbances and for the prescribed $\mathrm{H}_\infty$ bound from the disturbance to the output under zero initial conditions. We have clarified in the Introduction why these factors need to be considered together.\\
+\indent \textbf{Reply 2:} Thank you for this comment. A degraded actuator may deliver only part of the commanded input. This loss of actuator effectiveness can compound the effects of a falsified measurement that remains in use until the next event-triggered update. These combined effects can impair closed-loop stability and disturbance attenuation. Section~3 accounts for them jointly and gives sufficient conditions for asymptotic stability in the absence of disturbances and for the prescribed $\mathrm{H}_\infty$ bound from the disturbance to the output under zero initial conditions. We have clarified this interaction in the fifth paragraph of the Introduction.\\
 
-\textcolor{red}{A faulty actuator may deliver only part of the commanded input~\textcolor{black}{[29]}. The command itself may be based on a falsified measurement that the controller continues to use until the next update. Controller design must therefore account for these factors jointly to ensure that the closed-loop system remains stable and achieves the prescribed level of disturbance attenuation under such operating conditions.} (The fifth paragraph in the introduction)
+\textcolor{red}{In a degraded mode, an actuator may deliver only part of the commanded input~\textcolor{black}{[29]}. This loss of actuator effectiveness can compound the effects of deception attacks when a falsified measurement remains in use until the next event-triggered update. Controller design must therefore account for these factors jointly to ensure that the closed-loop system remains stable and achieves the prescribed level of disturbance attenuation under such operating conditions.} (The fifth paragraph in the introduction)
 
 ~\\
 \\
@@ -90,12 +91,12 @@
 \\[10pt]
 \begingroup
 \setlength{\parskip}{6pt}
-\indent \textbf{Reply 3:} Thank you for pointing this out. We have checked the reference list and supplied all missing volume numbers. We also corrected the typesetting of $\mathrm{H}_\infty$ in the titles of references [5] and [8]. Five representative corrected entries are listed below.\par
-{\interlinepenalty=10000 \textcolor{red}{[4] Z.~Yan, J.~Zhang, G.~Hu, and Z.~Gao, A {{Unified Approach}} for {{Input}}--{{Output Finite-Time Mean Square Stabilization}} of {{Nonlinear Stochastic Markovian Jump Systems With Poisson Noise}}, IEEE Transactions on Automatic Control 71~(8) (2026) 5588--5595.}\par}
-{\interlinepenalty=10000 \textcolor{red}{[5] S.~Sun, H.~Zhang, J.~Zhang, L.~Yu, and J.~Sun, Multiple {{Delay-Dependent Robust}} {$\mathrm{H}_\infty$} {{Finite-Time Filtering}} for {{Uncertain It\^o Stochastic Takagi}}--{{Sugeno Fuzzy Semi-Markovian Jump Systems With State Constraints}}, IEEE Transactions on Fuzzy Systems 30~(2) (2022) 321--331.}\par}
-{\interlinepenalty=10000 \textcolor{red}{[8] S.~Sun, H.~Zhang, Z.~Qin, and R.~Xi, Delay-{{Dependent}} {$\mathrm{H}_\infty$} {{Guaranteed Cost Control}} for {{Uncertain Switched T}}--{{S Fuzzy Systems With Multiple Interval Time-Varying Delays}}, IEEE Transactions on Fuzzy Systems 29~(5) (2021) 1065--1080.}\par}
-{\interlinepenalty=10000 \textcolor{red}{[27] Z.~Yan, G.~Chang, Z.~Xing, R.~Xu, and J.~Cheng, Annular {{Finite-Time Stability}} and {{Stabilization}} in {{Probability}} for {{Nonlinear Stochastic Markov Jump Systems With Impulsive Effects}}, International Journal of Robust and Nonlinear Control 36~(1) (2026) 245--255.}\par}
-{\interlinepenalty=10000 \textcolor{red}{[29] W.~Ao, H.~Yin, S.~Sun, P.~Liu, and P.~Shi, Fixed-{{Time Fault-Tolerant Trajectory Tracking Control}} for a {{Wheeled Mobile Robot}}, IEEE Transactions on Automation Science and Engineering 23 (2026) 811--819.}\par}
+\indent \textbf{Reply 3:} Thank you for pointing this out. We have revised the reference list to use a consistent format for volume and issue numbers, years, and page ranges. For example, we added the missing volume number, 25, to reference [1]. The titles of references [5] and [8] now use $\mathrm{H}_\infty$ consistently. Five entries from the revised reference list are shown below.\par
+{\interlinepenalty=10000 \textcolor{red}{[1] Z.~Wang, D.~Sun, L.~Wang, and M.~Zhao, Mixed {{Vehicle Group Merging Control}} in the {{Vicinity}} of {{Traffic Signals}}: {{A Cyber-Physical Perspective}}, IEEE Transactions on Intelligent Transportation Systems 25 (2024), no.~6, 5328--5341.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[5] S.~Sun, H.~Zhang, J.~Zhang, L.~Yu, and J.~Sun, Multiple {{Delay-Dependent Robust}} {$\mathrm{H}_\infty$} {{Finite-Time Filtering}} for {{Uncertain It\^o Stochastic Takagi}}--{{Sugeno Fuzzy Semi-Markovian Jump Systems With State Constraints}}, IEEE Transactions on Fuzzy Systems 30 (2022), no.~2, 321--331.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[8] S.~Sun, H.~Zhang, Z.~Qin, and R.~Xi, Delay-{{Dependent}} {$\mathrm{H}_\infty$} {{Guaranteed Cost Control}} for {{Uncertain Switched T}}--{{S Fuzzy Systems With Multiple Interval Time-Varying Delays}}, IEEE Transactions on Fuzzy Systems 29 (2021), no.~5, 1065--1080.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[27] Z.~Yan, G.~Chang, Z.~Xing, R.~Xu, and J.~Cheng, Annular {{Finite-Time Stability}} and {{Stabilization}} in {{Probability}} for {{Nonlinear Stochastic Markov Jump Systems With Impulsive Effects}}, International Journal of Robust and Nonlinear Control 36 (2026), no.~1, 245--255.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[29] W.~Ao, H.~Yin, S.~Sun, P.~Liu, and P.~Shi, Fixed-{{Time Fault-Tolerant Trajectory Tracking Control}} for a {{Wheeled Mobile Robot}}, IEEE Transactions on Automation Science and Engineering 23 (2026), 811--819.}\par}
 \endgroup
 
 ~\\
@@ -119,48 +120,6 @@
 \indent \textbf{Reply 5:} Thank you for raising this point. The two-rule system in Example~1 illustrates how the derivative sign determines a regional constraint. Since $h_1+h_2=1$, we have $\dot P_{ih}=\dot h_1(P_{i1}-P_{i2})$. To ensure $\dot P_{ih}\preceq 0$, we impose $P_{i1}-P_{i2}\succeq 0$ when $\dot h_1\leq 0$ and $P_{i1}-P_{i2}\preceq 0$ when $\dot h_1>0$. Applying the same reasoning to the other matrix derivatives, according to their required signs, gives the two constraint sets $\mathcal C_1$ and $\mathcal C_2$. We then solve the LMIs of Theorem~3.3 under the corresponding constraint set to obtain the controller gains and triggering weight matrix for each region. We have clarified in Remark~2.4 how these regional constraints are used in controller synthesis.\par
 \noindent \textbf{Remark 2.4.} The state space can be partitioned into $2^{r-1}$ operational regions $\mathcal{V}_l$ ($l = 1,\ldots,2^{r-1}$) according to the \textcolor{red}{signs of the membership-function derivatives} $\dot{h}_v$. \textcolor{red}{With rule $r$ as the reference, Eq.~(16) imposes $G_v-G_r\succeq 0$ when $\dot h_v\leq 0$, so the contribution $\dot h_v(G_v-G_r)$ to $\dot G_h$ is negative semidefinite. For each region $\mathcal V_l$, the constraint set $\mathcal C_l$ consists of the matrix inequalities that ensure the required sign of each matrix derivative. We impose $\mathcal C_l$ when solving the LMIs of Theorem~3.3 to obtain the controller gains $K_n^l$ and the triggering weight matrix $S^l$ for that region.} (Remark 2.4)\par
 \endgroup
-% Previous template example.
-% \indent \textbf{Reply 5:} Thanks to you for your good comment.\\
-%
-% Due to the presence of the Bernoulli variable, the fluctuation of the estimator gain differs in each simulation run, leading to variations in the comparative results shown in Table 1. This phenomenon is reasonable and expected. The results in Table 1 correspond specifically to the evolution of the Bernoulli random variable illustrated in Fig.~4. As long as the Bernoulli variable $\alpha(t)$ evolves as depicted in Fig.~4 with an expected value of 0.6, the results in Table 1 remain fixed. To further demonstrate the reliability of the comparison, several additional sets of results under different expectations $\bar{\alpha}$ have been added and are presented in Table 2 and Table 3.\\
-%
-% \begin{table}[h]
-% 	\centering
-% 	{\color{red}
-% 		\caption{{\color{red}The estimation error caused by measurement outliers with $\bar{\alpha}=0.5$.}}
-% 		\label{tab2}
-% 		\begin{adjustbox}{width=1\textwidth}
-% 		\begin{tabular}{c|c|c|c|c|c}
-% 			\toprule
-% 			\multicolumn{2}{c|}{Time}& 10 & 15 & 25 & 40 \\ \hline
-% 			\multicolumn{2}{c|}{Measurement outlier} &$y_i(10,0.5) + 15$ & $y_i(15,0.5)+10$ & $y_i(25,0.5)+8$ & $y_i(40,0.5)+12$ \\ \hline
-% 			\multirow{2}*{Resilient state estimator}& $\vartheta_1(t,0.5)$ & 0.915 & 0.619 & 0.491 & 0.743 \\ \cline{2-6}
-% 			~ & $\vartheta_2(t,0.5)$ & -0.186 & -0.135& -0.910 & -1.093 \\ \hline
-% 			\multirow{2}*{ORSE} & $\vartheta_1(t,0.5)$ & 0.111 &0.113 & 0.112 & 0.113\\ \cline{2-6}
-% 			~ & $\vartheta_2(t,0.5)$ & -0.165 &-0.166 & -0.165 & -0.166 \\ \bottomrule
-% 		\end{tabular}
-% 	\end{adjustbox}
-% 	}
-% \end{table}
-%
-% \begin{table}[h]
-% 	\centering
-% 	{\color{red}
-% 		\caption{{\color{red}The estimation error caused by measurement outliers with $\bar{\alpha}=0.8$.}}
-% 		\label{tab3}
-% 		\begin{adjustbox}{width=1\textwidth}
-% 		\begin{tabular}{c|c|c|c|c|c}
-% 			\toprule
-% 			\multicolumn{2}{c|}{Time}&10 & 15 & 25 & 40 \\ \hline
-% 			\multicolumn{2}{c|}{Measurement outlier} &$y_i(10,0.5) + 15$ & $y_i(15,0.5)+10$ & $y_i(25,0.5)+8$ & $y_i(40,0.5)+12$ \\ \hline
-% 			\multirow{2}*{Resilient state estimator}& $\vartheta_1(t,0.5)$& 0.919 & 0.214 & 0.168 & 0.746 \\ \cline{2-6}
-% 			~ & $\vartheta_2(t,0.5)$ & -1.357& -0.126 & -0.100 & -1.095 \\ \hline
-% 			\multirow{2}*{ORSE} & $\vartheta_1(t,0.5)$ & 0.112 & 0.072 & 0.070 & 0.113 \\ \cline{2-6}
-% 			~ & $\vartheta_2(t,0.5)$ & -0.164 & -0.041 & -0.042 & -0.166 \\ \bottomrule
-% 		\end{tabular}
-% 	\end{adjustbox}
-% 	}
-% \end{table}
 
 
 ~\\
@@ -172,15 +131,6 @@
 \indent \textbf{Reply 6:} Thank you for this suggestion. Equation~(6) shows that a larger $\sigma$ lowers the equilibrium threshold $1/\sigma$. For a given sampled state and weighting matrix, a lower value of $\delta(t)$ in (5) allows a smaller weighted sampling error to trigger transmission. In Table~1, the number of packets transmitted over the same 400 sampling instants rose from 85 to 164, so the saving rate fell from $78.75\%$ to $59.00\%$. We have added this explanation to the paragraph introducing Table~1.\par
 \noindent Table~1 compares the proposed AETM with the time-triggered mechanism, which transmits all 400 samples. \textcolor{red}{Increasing $\sigma$ from 4 to 20 lowers the equilibrium value $1/\sigma$ of the adaptive threshold from 0.25 to 0.05. For a given sampled state and weighting matrix, a lower threshold $\delta(t)$ allows a smaller sampling error to trigger transmission under (5). This is consistent with the higher packet counts and lower saving rates observed in Table~1.} (The paragraph introducing Table~1 in Example~1)\par
 \endgroup
-% Matching working draft; verify its manuscript edits and locations before use.
-% Thank you for this suggestion. We have expanded the discussion after Table 1 and stated the time-triggered baseline of 400 candidate transmissions. The saving rate is defined as the fraction of baseline transmissions avoided. The text connects the reported increase from 85 to 164 packets, and decrease from 78.75\% to 59.00\%, to the decrease of the equilibrium threshold from 0.25 to 0.05 as \(\sigma\) increases from 4 to 20. For fixed sampled state, error, and weighting matrix, a smaller threshold makes the triggering condition easier to satisfy. We explicitly qualify this interpretation: the actual count also depends on the closed-loop trajectory, threshold dynamics, and resulting design matrices. Thus, the table documents the observed communication trade-off for these settings and is not presented as a universal monotonicity result. The entries in Table 1 have not been altered.
-%
-%
-% \textbf{Revision location.} Clean manuscript p. 16. Marked manuscript p. 17. Revision items M45, M46.
-% Previous template example.
-% \indent \textbf{Reply 6:} Thanks to you for your good comment. In response, we have expanded the conclusion section to discuss the future directions of this research. The specific points are as follows:\\
-%
-% ``Eventually, two numerical examples are presented to verify the effectiveness of the proposed theoretical methodology. {\color{red}In the future, we will consider the case of asynchronous switching between the estimator and system modes. Additionally, to further improve the estimation performance of outlier-resistant estimator, it will be necessary to enhance the estimator structure, such as by adopting a saturation function with dynamic thresholds."}(In the conclusion)
 
 
 ~\\
@@ -189,19 +139,11 @@
 \\[10pt]
 \begingroup
 \setlength{\parskip}{6pt}
-\indent \textbf{Reply 7:} Thank you for asking how these parameters enter the design and how their values are chosen. The scalars $\xi_1$ and $\xi_2$ fix the proportions among the slack matrices in Theorem~3.2. In Theorem~3.3, $\tau$ sets the relative weights of the two terms used to bound the actuator uncertainty. In Example~1, we varied $\xi_1$ and $\xi_2$ in steps of 0.01 and $\tau$ in steps of 0.1. For each parameter set, we checked the LMIs of Theorem~3.3 separately under $\mathcal C_1$ and $\mathcal C_2$ at $h=0.05$ and $\gamma=2$. Among the feasible sets, we favored those that combined rapid state convergence with a high communication saving rate. We selected $\xi_1=0.01$, $\xi_2=0.01$, and $\tau=0.8$. Figure~4 shows the resulting closed-loop state trajectories. At $\sigma=4$, only 85 of the 400 samples were transmitted, a saving of $78.75\%$ relative to time-triggered transmission, as shown in Table~1. In Example~2, $\xi_1=2$, $\xi_2=4$, and $\tau=2$ also yielded feasible LMIs in both regions at the same $h$ and $\gamma$. Because these scalars enter the LMI coefficients, feasibility must be checked for each candidate combination. We have added the parameter interpretation to Remark~3.2 and the parameter selection procedure to Example~1.\par
-1) \textbf{Remark 3.2.} \textcolor{red}{In Theorem~3.2, $\xi_1$ and $\xi_2$ specify the scaling of the slack matrices $Q_2$ and $Q_3$ relative to $Q_1$, respectively, providing flexibility in the controller design.} In Theorem~3.3, the scaling parameter $\tau > 0$ is introduced to handle the norm-bounded uncertainty matrix $V_i$ resulting from stochastic actuator failures. By applying Young's inequality, the uncertain term $V_i$ is decoupled and eliminated. This transformation converts the robust synthesis problem into deterministic standard LMIs that can be efficiently handled by MATLAB LMI solvers. (Remark~3.2)\par
+\indent \textbf{Reply 7:} Thank you for asking how these parameters enter the design and how their values are chosen. The scalars $\xi_1$ and $\xi_2$ fix the proportions among the slack matrices in Theorem~3.2. In Theorem~3.3, $\tau$ sets the relative weights of the two terms used to bound the actuator uncertainty. In Example~1, we varied $\xi_1$ and $\xi_2$ in steps of 0.01 and $\tau$ in steps of 0.1. For each parameter set, we checked the LMIs of Theorem~3.3 separately under $\mathcal C_1$ and $\mathcal C_2$ at $h=0.05$ and $\gamma=2$. Among the feasible sets, we favored those that combined rapid state convergence with a high communication saving rate. We selected $\xi_1=0.01$, $\xi_2=0.01$, and $\tau=0.8$. Figure~4 shows the resulting closed-loop state trajectories. At $\sigma=4$, only 85 of the 400 samples were transmitted, a saving of $78.75\%$ relative to time-triggered transmission, as shown in Table~1. Example~2 uses $\xi_1=2$, $\xi_2=4$, and $\tau=2$, selected using the same criteria as in Example~1. Because these scalars enter the LMI coefficients, feasibility must be checked for each candidate combination. We have added the parameter interpretation to Remark~3.2 and the parameter selection procedure to Example~1. Example~2 now explicitly states that the same selection criteria were used.\par
+1) \textbf{Remark 3.2.} \textcolor{red}{In Theorem~3.2, $\xi_1$ and $\xi_2$ specify the scaling of the slack matrices $Q_2$ and $Q_3$ relative to $Q_1$, respectively, providing flexibility in the controller design.} In Theorem~3.3, the scaling parameter $\tau > 0$ is introduced to handle the norm-bounded uncertainty matrix $V_i$ resulting from stochastic actuator failures. Young's inequality \textcolor{red}{bounds the terms involving} $V_i$ \textcolor{red}{using $\tau$ and $\tau^{-1}$ as weights}. \textcolor{red}{The resulting LMI conditions} can be \textcolor{red}{checked using} MATLAB LMI solvers. (Remark~3.2)\par
 2) \textcolor{red}{We varied $\xi_1$ and $\xi_2$ in steps of 0.01 and $\tau$ in steps of 0.1. For each combination, we checked the feasibility of the LMIs in Theorem~3.3 separately under $\mathcal C_1$ and $\mathcal C_2$. Among the feasible combinations, we selected $\xi_1=0.01$, $\xi_2=0.01$, and $\tau=0.8$ because this choice gave both rapid state convergence and a high communication saving rate in simulation.} (The parameter selection in Example~1)\par
+3) \textcolor{red}{The values} $\xi_1 = 2$, $\xi_2 = 4$, \textcolor{red}{and} $\tau = 2$ \textcolor{red}{were selected using the same criteria as in Example~1.} (The parameter selection in Example~2)\par
 \endgroup
-% Previous template example.
-% \indent \textbf{Reply 7:} Thank you for this valuable suggestion. In response to this suggestion, we have provided a clear description of the algorithm for minimizing the H$\infty$ performance index $\gamma$ in Remark 3.4.\\
-%
-% \textbf{Remark 3.4.}  {\color{red} The lower value of $\gamma$ indicates better capability in suppressing external disturbances and maintaining system stability. Therefore, minimizing the H$\infty$ performance index $\gamma$ is crucial in practical systems. Based on the results in Theorem 3.1, the optimization problem for minimizing the H$\infty$ performance index can be formulated as follows:
-% \begin{align*}
-% 	\min \gamma \ \text{subject to} \, \Theta_{1}\textgreater 0,\, \Theta_{2u} \textgreater 0,\,  T \textgreater 0,\,  N D_k \textgreater 0, \, \hat{\Xi}_u  \textless 0
-% \end{align*}}
-%
-% We believe that this addition enhances the readability and practical applicability of the paper by clarifying how to implement the proposed control and estimation framework in practice.
 
 
 ~\\
@@ -228,19 +170,22 @@ We thank the reviewer for these helpful comments.
 \\[10pt]
 \begingroup
 \setlength{\parskip}{6pt}
-\indent \textbf{Reply 1:} We appreciate your careful reading. We revised the opening of Section~2.2 to explain more clearly why we use an AETM to reduce transmissions while maintaining the desired control performance. In Example~2, we replaced the phrase ``exhibits a clear divergent behavior'' with the more direct wording ``the open-loop state trajectories in Fig.~10 diverge.'' In the Introduction, we clarified that the LKF and looped-functional approaches use state information over sampling intervals.\par
+\indent \textbf{Reply 1:} We appreciate your careful reading. We revised the opening of Section~2.2 to explain more clearly why we use an AETM to reduce transmissions while maintaining the desired control performance. We also clarified that the most recently received sample is held constant between successive triggering instants. In Example~2, we replaced the phrase ``exhibits a clear divergent behavior'' with the more direct wording ``the open-loop state trajectories in Fig.~10 diverge.'' In the Introduction, we clarified that the LKF and looped-functional approaches use state information over sampling intervals. We also rephrased the opening of the fourth paragraph of the Introduction to describe the communication constraint more directly. In Example~1, we separated the state-vector definition from the introduction of the fuzzy model to make the description easier to follow.\par
 1) In networked control systems (NCSs), continuous data transmission \textcolor{red}{can strain the available bandwidth and lead to} network congestion. \textcolor{red}{We therefore use} an AETM \textcolor{red}{on the sensor-to-controller link to reduce} unnecessary transmissions \textcolor{red}{while maintaining} the desired control performance. (The opening paragraph of Section~2.2)\par
-2) For the same initial state $x(0) = \begin{bmatrix} -3, 0.5, -2 \end{bmatrix}^{\mathrm{T}}$, \textcolor{red}{the open-loop state trajectories in Fig.~10 diverge. Figure~11 shows that the proposed controller stabilizes the system} despite deception attacks and Markov-type actuator failures. (Example~2, discussion of Figs.~10 and~11)\par
-3) To reduce conservatism, \textcolor{red}{various} LKF and looped-functional \textcolor{red}{approaches} have been developed to \textcolor{red}{make fuller use of} state information \textcolor{red}{over} sampling intervals. (The sixth paragraph in the introduction)\par
+2) Under a zero-order hold (ZOH) scheme, the \textcolor{red}{most recently received sample is held constant until} the \textcolor{red}{next} triggering instant $t_{k+1}h$, \textcolor{red}{defined} as follows: (Section~2.2, before Eq.~(5))\par
+3) For the same initial state $x(0) = \begin{bmatrix} -3, 0.5, -2 \end{bmatrix}^{\mathrm{T}}$, \textcolor{red}{the open-loop state trajectories in Fig.~10 diverge. Figure~11 shows that the proposed controller stabilizes the system} despite deception attacks and Markov-type actuator failures. (Example~2, discussion of Figs.~10 and~11)\par
+4) To reduce conservatism, \textcolor{red}{various} LKF and looped-functional \textcolor{red}{approaches} have been developed to \textcolor{red}{make fuller use of} state information \textcolor{red}{over} sampling intervals. (The sixth paragraph in the introduction)\par
+5) \textcolor{red}{Limited communication resources are another important consideration in the control of IT-2 fuzzy CPSs.} (The fourth paragraph in the introduction)\par
+6) \textcolor{red}{Let} $x(t) = [i_d(t), i_q(t), \rho(t)]^{\mathrm{T}}$ \textcolor{red}{denote} the state vector, where $i_d(t)$ and $i_q(t)$ \textcolor{red}{are} the direct- and quadrature-axis currents\textcolor{red}{, respectively,} and $\rho(t)$ \textcolor{red}{is} the motor angular velocity. (Example~1, before Eq.~(57))\par
 \endgroup
 
 ~\\
 \\
 \textbf{2.} Why is it necessary to consider deception attacks, actuator failures, and communication limitations together? The Introduction should explain their interaction in the feedback loop more clearly and strengthen the practical motivation for the proposed framework.
 \\[10pt]
-\indent \textbf{Reply 2:} Thank you for raising this point. When bandwidth is limited, transmitting every sample may be impractical. The design question is whether event-triggered feedback can still stabilize the plant when a transmitted measurement may be falsified and the actuator may deliver only part of the commanded input. We have clarified this motivation in the Introduction.\\
+\indent \textbf{Reply 2:} Thank you for raising this point. When bandwidth is limited, transmitting every sample may be impractical, motivating the use of event-triggered transmission. A falsified measurement may therefore remain in use until the next update. Meanwhile, a degraded actuator may deliver only part of the command computed from that measurement, further limiting the control action available to the plant. These factors need to be considered together when designing the controller. We have clarified this motivation in the fifth paragraph of the Introduction.\\
 
-\textcolor{red}{A faulty actuator may deliver only part of the commanded input~\textcolor{black}{[29]}. The command itself may be based on a falsified measurement that the controller continues to use until the next update. Controller design must therefore account for these factors jointly to ensure that the closed-loop system remains stable and achieves the prescribed level of disturbance attenuation under such operating conditions.} (The fifth paragraph in the introduction)
+\textcolor{red}{In a degraded mode, an actuator may deliver only part of the commanded input~\textcolor{black}{[29]}. This loss of actuator effectiveness can compound the effects of deception attacks when a falsified measurement remains in use until the next event-triggered update. Controller design must therefore account for these factors jointly to ensure that the closed-loop system remains stable and achieves the prescribed level of disturbance attenuation under such operating conditions.} (The fifth paragraph in the introduction)
 
 ~\\
 \\
@@ -251,19 +196,6 @@ We thank the reviewer for these helpful comments.
 \indent \textbf{Reply 3:} Thank you for this question. In (5), $\delta(t)$ sets the relative tolerance for the sampling error, and $\sigma$ determines its equilibrium value $1/\sigma$ in (6). When the sampling error is nonzero, a threshold above $1/\sigma$ decreases toward it, whereas a threshold below $1/\sigma$ increases toward it. At a given threshold away from equilibrium, a larger weighted sampling error makes the adjustment faster. If the sampling error is zero, the threshold has zero update rate. We have clarified this behavior in Remark~2.2.\par
 \noindent \textbf{Remark 2.2.} \textcolor{red}{The parameter $\sigma$ in (6) determines the equilibrium threshold $1/\sigma$. When the sampling error is nonzero, $\delta(t)$ decreases toward this value if initialized above it and increases toward it if initialized below. At a given threshold away from equilibrium, a larger weighted sampling error leads to faster adjustment, whereas a zero sampling error gives a zero update rate. In particular, if $\delta(0)=1/\sigma$, the threshold remains constant, and the AETM reduces to a constant-threshold event-triggered mechanism.} \mbox{(Remark~2.2)}\par
 \endgroup
-% Matching working draft; verify its manuscript edits and locations before use.
-% Thank you for this question. We have clarified the interpretation of the existing adaptation law in Remark 2.2. For a positive threshold and nonzero sampling error, the threshold increases when it is below 1/sigma and decreases when it is above 1/sigma. Its derivative is zero when the error is zero or the threshold equals 1/sigma. The weighted error magnitude scales the rate of adjustment. For fixed sampled state, error, and weighting matrix, a larger threshold makes the triggering inequality harder to satisfy. We also explain that actual transmission times depend on the joint evolution of these quantities, so the equilibrium alone does not imply the same trajectory or communication savings for every initial condition.
-%
-%
-% \textbf{Revision location.} Clean manuscript p. 4. Marked manuscript p. 5. Revision items M17, M18.
-% Previous template example.
-% \indent \textbf{Reply 3:} Thanks to you for your good comment. \\
-%
-% Compared with the traditional LKF, the proposed asymmetric LKF offers two main advantages.\\
-%
-% First, the matrix $R_2$ in the LKF $V_2(t)$ is not required to be symmetric, and when $R_2=0$, $V_2(t)$ naturally degenerates into the conventional LKF. Second, the proposed asymmetric LKF relaxes the positive definiteness constraint on all associated matrices, thereby reducing conservatism compared with traditional LKF. A detailed explanation of the proposed asymmetric LKF, along with an analysis of its computational complexity, is provided in Remark 3.1.\\
-%
-% \textbf{Remark 3.1.} It is noteworthy that an important characteristic of $V_1(t, \eth)$ is its dependence on the system mode. In addition, unlike conventional LKFs, the constructed $V_2(t, \eth)$ is asymmetric. However, when $R_2 = 0$ in Theorem 3.1, $V_2(t, \eth)$ degenerates into a symmetric form. Moreover, the positive definiteness condition of this LKF is more relaxed compared to traditional LKF, requiring only the matrices $\Theta_{1}$, $\Theta_{2u}$, $T$ and $N D_k$ to be positive definite, without imposing positive definiteness on all related matrices, thereby reducing the conservatism in the analysis process. {\color{red} Furthermore, for the $u$th semi-Markov mode in Theorem 3.1, the number of decision variables is $n[8.5n+0.5(\mathcal{N}+1)( \mathcal{N}+2)n+(\mathcal{N}+10)n+5.5]$. It is worth noting that if $V_2(t, \eth)$ were replaced by a general symmetric augmented LKF of the form $V_2(t, \eth) = \int_\Omega \int_{t-\wp}^t \left[\vartheta^\text{T}(\nu, \eth), \int_\nu^t \vartheta^\text{T}(\mu, \eth) d\mu \right] R \left[ \vartheta^\text{T}(\nu, \eth), \int_\nu^t \vartheta^\text{T}(\mu, \eth) d\mu \right]^\text{T} d\nu \, d\eth$, where $R \in \mathbb{R}^{2n \times 2n}$ is positive define matrix, the resulting $V_2(t, \eth)$ would significantly increase the complexity of condition (12), thereby raising the computational complexity.}
 
 
 ~\\
@@ -272,8 +204,8 @@ We thank the reviewer for these helpful comments.
 \\[10pt]
 \indent \textbf{Reply 4:} Thank you for raising these two points.\par
 {\setlength{\parskip}{5pt}\indent In the definition of $V_3$, the two integrals use the state derivative over the two parts of the sampling interval, before and after the current time $t$. At either sampling endpoint, one integration interval has zero length and the other integral has zero weight. Thus, $V_3$ captures the inter-sample dynamics while vanishing at both endpoints.\par
-\indent The membership-dependent matrices allow the integral weights to vary with the current rule memberships. For example, for two rules, Eq.~(40) gives $\dot R_{1h}=\dot h_1(R_{11}-R_{12})$. Within the active region, the matrix orderings specified after Eq.~(42) give $\dot R_{1h}\preceq 0$ and $\dot R_{2h}\succeq 0$, so both membership-dependent derivative terms in Eq.~(29) are nonpositive. This flexibility in choosing the integral weights may reduce the conservatism of the stability criterion. Remark~3.1 now explains how $V_3$ uses information from both parts of each sampling period.\par
-\noindent \textbf{Remark 3.1.} The two-sided FMF-dependent looped functional in (26) \textcolor{red}{uses} the augmented vectors $\zeta_i(t)$, $i=1,2,3$, \textcolor{red}{to capture state information over each sampling interval} $[t_k^j,t_k^{j+1})$. \textcolor{red}{By construction, $V_p(t_k^j)=V_p(t_k^{j+1})=0$ for $p=2,3,4$.} \textcolor{red}{The distances $d_1(t)$ and $d_2(t)$ denote the elapsed and remaining times within that interval.} \textcolor{red}{In $V_3$, the two time factors weight the integrals of the state derivative on either side of $t$, with the weighting matrices determined by the current rule memberships.} \textcolor{red}{These membership-dependent weights may yield a less conservative stability criterion.} \mbox{(Remark~3.1)}\par}
+\indent The membership-dependent matrices allow the integral weights to vary with the current rule memberships. For example, for two rules, Eq.~(40) gives $\dot R_{1h}=\dot h_1(R_{11}-R_{12})$. Within the active region, the matrix orderings specified after Eq.~(42) give $\dot R_{1h}\preceq 0$ and $\dot R_{2h}\succeq 0$, so both membership-dependent derivative terms in Eq.~(29) are nonpositive. This flexibility in choosing the integral weights may reduce the conservatism of the stability criterion. These points are clarified in the revised Remark~3.1, reproduced below.\par
+\noindent \textbf{Remark 3.1.} The two-sided FMF-dependent looped functional in (26) \textcolor{red}{uses} the augmented vectors $\zeta_i(t)$, $i=1,2,3$, \textcolor{red}{to capture state information over each sampling interval} $[t_k^j,t_k^{j+1})$. \textcolor{red}{The two integral terms involving the sampling-interval distances $d_1(t)$ and $d_2(t)$ capture state-derivative information on both sides of $t$.} \textcolor{red}{By construction, $V_p(t_k^j)=V_p(t_k^{j+1})=0$ for $p=2,3,4$.} \textcolor{red}{These looped terms are therefore continuous across sampling instants.} \textcolor{red}{The integral weighting matrices vary with the current rule memberships, providing additional flexibility that may yield a less conservative stability criterion.} \mbox{(Remark~3.1)}\par}
 
 ~\\
 \\
@@ -284,20 +216,6 @@ We thank the reviewer for these helpful comments.
 \indent \textbf{Reply 5:} Thank you for suggesting a concrete example. In Example~1, the two membership functions satisfy $h_1+h_2=1$, so $\dot h_2=-\dot h_1$. Hence $\dot{\widetilde P}_{ih}=\dot h_1(\widetilde P_{i1}-\widetilde P_{i2})$ and $\dot{\widetilde R}_{2h}=\dot h_1(\widetilde R_{21}-\widetilde R_{22})$. The stability conditions require the first derivative to be negative semidefinite and the second to be positive semidefinite. Thus, in the region where $\dot h_1\leq 0$, we impose $\widetilde P_{i1}-\widetilde P_{i2}\succeq 0$ and $\widetilde R_{21}-\widetilde R_{22}\preceq 0$. When $\dot h_1>0$, both inequalities are reversed so that the two derivatives retain their required signs. Example~1 uses the resulting constraint sets $\mathcal C_1$ and $\mathcal C_2$ to compute the gains for the respective regions. The general rule is explained in the revised Remark~2.4.\par
 \noindent \textbf{Remark 2.4.} The state space can be partitioned into $2^{r-1}$ operational regions $\mathcal{V}_l$ ($l = 1,\ldots,2^{r-1}$) according to the \textcolor{red}{signs of the membership-function derivatives} $\dot{h}_v$. \textcolor{red}{With rule $r$ as the reference, Eq.~(16) imposes $G_v-G_r\succeq 0$ when $\dot h_v\leq 0$, so the contribution $\dot h_v(G_v-G_r)$ to $\dot G_h$ is negative semidefinite. For each region $\mathcal V_l$, the constraint set $\mathcal C_l$ consists of the matrix inequalities that ensure the required sign of each matrix derivative. We impose $\mathcal C_l$ when solving the LMIs of Theorem~3.3 to obtain the controller gains $K_n^l$ and the triggering weight matrix $S^l$ for that region.} (Remark 2.4)\par
 \endgroup
-% Matching working draft; verify its manuscript edits and locations before use.
-% Thank you for this suggestion. We have added an explanation after the regional controller and triggering definitions in Remark 2.4. For example, a nonpositive membership-function derivative multiplied by a positive semidefinite matrix difference gives a negative semidefinite term; for a positive derivative, reversing the matrix inequality produces the same sign. We also explain why the R2-related inequality has the opposite orientation, as the analysis requires a nonnegative derivative for that weighted matrix. Collecting these choices gives the constraint set for each region, which is imposed together with the synthesis LMIs. This addition explains the existing constraints without altering the theorem or proof.
-%
-%
-% \textbf{Revision location.} Clean manuscript p. 6. Marked manuscript p. 7. Revision items M26.
-% Previous template example.
-% \indent \textbf{Reply 5:} Thank you for this valuable suggestion. In response to this suggestion, we have provided a clear description of the algorithm for minimizing the H$\infty$ performance index $\gamma$ in Remark 3.4.\\
-%
-% \textbf{Remark 3.4.}  {\color{red} The lower value of $\gamma$ indicates better capability in suppressing external disturbances and maintaining system stability. Therefore, minimizing the H$\infty$ performance index $\gamma$ is crucial in practical systems. Based on the results in Theorem 3.1, the optimization problem for minimizing the H$\infty$ performance index can be formulated as follows:
-% \begin{align*}
-% 	\min \gamma \ \text{subject to} \, \Theta_{1}\textgreater 0,\, \Theta_{2u} \textgreater 0,\,  T \textgreater 0,\,  N D_k \textgreater 0, \, \hat{\Xi}_u  \textless 0
-% \end{align*}}
-%
-% We believe that this addition enhances the readability and practical applicability of the paper by clarifying how to implement the proposed control and estimation framework in practice.
 
 
 ~\\
@@ -319,28 +237,8 @@ We thank the reviewer for these helpful comments.
 \begingroup
 \setlength{\parskip}{6pt}
 \indent \textbf{Reply 7:} Thank you for this suggestion. We have expanded the fourth paragraph of the Introduction to discuss recent work on adaptive event triggering. We now cite Yang et al.~[22] on secure control of cyber--physical systems and Chandrasekar et al.~[23] on asynchronous control of IT-2 fuzzy Markov jump systems under deception attacks. We have also clarified the relationship between our triggering design and the fuzzy-rule-dependent AETM of Xing et al.~[24]. Both employ adaptive event triggering. Whereas the mechanism in [24] is fuzzy-rule-dependent, our design associates triggering weight matrices with regions defined by the signs of the membership-function derivatives. This distinction is now stated at the end of the fourth paragraph of the Introduction. The corresponding revision is provided below.\par
-\noindent \textcolor{red}{In recent years,} the adaptive event-triggered mechanism (AETM)\textcolor{red}{, which can adjust its triggering parameters using current or past state information~\textcolor{black}{[22]}, has attracted increasing attention in the control of networked fuzzy systems. For example, Chandrasekar et al.~\textcolor{black}{[23]} used adaptive event triggering for asynchronous control of IT-2 fuzzy Markov jump systems under deception attacks. Xing et al.~\textcolor{black}{[24]} proposed an adaptive triggering mechanism that depends on the fuzzy rules. In our approach, the sampling error drives the threshold update. We use the signs of the membership-function derivatives to define the operating regions and design a triggering weight matrix for each region to reduce unnecessary transmissions more effectively.} (The fourth paragraph in the introduction)\par
+\enlargethispage{2\baselineskip}\noindent \textcolor{red}{In recent years,} the adaptive event-triggered mechanism (AETM)\textcolor{red}{, which can adjust its triggering parameters using current or past state information~\textcolor{black}{[22]}, has attracted increasing attention in the control of networked fuzzy systems. For example, Chandrasekar et al.~\textcolor{black}{[23]} used adaptive event triggering for asynchronous control of IT-2 fuzzy Markov jump systems under deception attacks. Xing et al.~\textcolor{black}{[24]} proposed an adaptive triggering mechanism that depends on the fuzzy rules. In contrast, the proposed AETM uses a separate triggering weight matrix for each operating region defined by the signs of the membership-function derivatives, with the aim of reducing unnecessary transmissions more effectively.} (The fourth paragraph in the introduction)\par
 \endgroup\vspace{\baselineskip}
-% Earlier wording retained for comparison.
-% \noindent \textcolor[rgb]{0,0.50,0}{The threshold update and the regional design are given in Sections 2.2 and 2.4, respectively.}\par
-% \noindent \textcolor[rgb]{0,0.50,0}{For IT-2 fuzzy CPSs, a suitable AETM should reduce redundant transmissions while remaining compatible with fuzzy membership information and resilient control requirements.}\par
-% Previous template example.
-% \indent \textbf{Reply 7:} Thank you very much for your comment. In response to your suggestion, we have enriched the introduction to highlight the innovation and significance of our work, and have included relevant references.\\
-%
-% ``{\color{red}Compared with time-dependent switching mechanisms [12] and MJP, the semi-MJP exhibits higher randomness and generality, enabling a more accurate characterization of the stochastic and memory-dependent switching behaviors in practical systems [13, 14]."}(The second paragraph in the introduction)\\
-%
-% ``{\color{red}Therefore, investigating the design of outlier-resistant estimators to mitigate the impact of outliers on estimation performance is of significant importance. Although numerous results have been reported on estimator designs addressing outliers or gain perturbations, these approaches fail to simultaneously suppress the adverse effects of measurement outliers and probabilistic parameter fluctuations.} Based on the above discussions, designing an ORSE is essential to ensure the effectiveness of the estimator. According to our understanding of the existing literature, no existing research has addressed this issue for semi-Markov switching RDNNs, which constitutes one of the primary motivations for this study."(The fourth paragraph in the introduction)\\
-%
-% {\color{red} [3] H.~Sang, J.~Zhao, Exponential {{Synchronization}} and {{L}}\_2 -{{Gain
-% 			Analysis}} of {{Delayed Chaotic Neural Networks Via Intermittent Control With
-% 			Actuator Saturation}}, IEEE Trans. Neural Netw. Learn. Syst. 30~(12) (2019)
-% 	3722--3734.}\\
-% 	
-% {\color{red} [12] H.~Sang, J.~Zhao, Sampled-{{Data-Based H}}{$\infty$} {{Synchronization}} of
-% 	{{Switched Coupled Neural Networks}}, IEEE Trans. Cybern. 51~(4) (2021)
-% 	1968--1980.}\\
-% 	
-% Thank you for pointing out the deficiencies in the introduction section of the paper. We greatly appreciate your valuable feedback. We have made revisions to the manuscript, hoping that these changes will enhance the logical flow and coherence of the paper, and clarify the connection between key concepts and related work. Your suggestions will undoubtedly help strengthen the presentation of the research.
 
 \begin{samepage}
 We thank the reviewer for these helpful comments.\par
@@ -358,37 +256,15 @@ We thank the reviewer for these helpful comments.\par
 \begingroup
 \setlength{\parskip}{6pt}
 \indent \textbf{Reply 1:} Thank you for this suggestion. We have expanded the literature review in the first, second, fourth, and fifth paragraphs of the Introduction. Six of the studies added were published in 2024--2026. The eight references added to these paragraphs are [4, 5, 8, 22, 23, 25, 27, 29].\par
-{\interlinepenalty=10000 \textcolor{red}{[4] Z.~Yan, J.~Zhang, G.~Hu, and Z.~Gao, A {{Unified Approach}} for {{Input}}--{{Output Finite-Time Mean Square Stabilization}} of {{Nonlinear Stochastic Markovian Jump Systems With Poisson Noise}}, IEEE Transactions on Automatic Control 71~(8) (2026) 5588--5595.}\par}
-{\interlinepenalty=10000 \textcolor{red}{[5] S.~Sun, H.~Zhang, J.~Zhang, L.~Yu, and J.~Sun, Multiple {{Delay-Dependent Robust}} {$\mathrm{H}_\infty$} {{Finite-Time Filtering}} for {{Uncertain It\^o Stochastic Takagi}}--{{Sugeno Fuzzy Semi-Markovian Jump Systems With State Constraints}}, IEEE Transactions on Fuzzy Systems 30~(2) (2022) 321--331.}\par}
-{\interlinepenalty=10000 \textcolor{red}{[8] S.~Sun, H.~Zhang, Z.~Qin, and R.~Xi, Delay-{{Dependent}} {$\mathrm{H}_\infty$} {{Guaranteed Cost Control}} for {{Uncertain Switched T}}--{{S Fuzzy Systems With Multiple Interval Time-Varying Delays}}, IEEE Transactions on Fuzzy Systems 29~(5) (2021) 1065--1080.}\par}
-{\interlinepenalty=10000 \textcolor{red}{[22] X.~Yang, Y.~Long, T.~Li, H.~Yang, and H.~Liang, Adaptive {{Event-Triggered Secure Control}} for {{Attacked Cyber}}--{{Physical Systems Based}} on {{Resilient Observer}}, IEEE Transactions on Systems, Man, and Cybernetics: Systems 55~(2) (2025) 936--947.}\par}
-{\interlinepenalty=10000 \textcolor{red}{[23] A.~Chandrasekar, W.-J.~Chang, T.~Radhika, S.~S.~Kumar, and M.~S.~Aslam, Adaptive event triggering asynchronous control for interval type-2 fuzzy Markov jump systems with uncertainties and deception attacks, Complex \& Intelligent Systems 12~(2) (2026) 59.}\par}
-{\interlinepenalty=10000 \textcolor{red}{[25] S.~Sun, X.~Su, J.~Han, and Y.~Cai, Finite-{{Time Control}} for {{Multiple Time Delayed Switched Random Systems}} via a k-{{Step Fault Estimation Technique}}, IEEE Transactions on Systems, Man, and Cybernetics: Systems 54~(8) (2024) 4986--4998.}\par}
-{\interlinepenalty=10000 \textcolor{red}{[27] Z.~Yan, G.~Chang, Z.~Xing, R.~Xu, and J.~Cheng, Annular {{Finite-Time Stability}} and {{Stabilization}} in {{Probability}} for {{Nonlinear Stochastic Markov Jump Systems With Impulsive Effects}}, International Journal of Robust and Nonlinear Control 36~(1) (2026) 245--255.}\par}
-{\interlinepenalty=10000 \textcolor{red}{[29] W.~Ao, H.~Yin, S.~Sun, P.~Liu, and P.~Shi, Fixed-{{Time Fault-Tolerant Trajectory Tracking Control}} for a {{Wheeled Mobile Robot}}, IEEE Transactions on Automation Science and Engineering 23 (2026) 811--819.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[4] Z.~Yan, J.~Zhang, G.~Hu, and Z.~Gao, A {{Unified Approach}} for {{Input}}--{{Output Finite-Time Mean Square Stabilization}} of {{Nonlinear Stochastic Markovian Jump Systems With Poisson Noise}}, IEEE Transactions on Automatic Control 71 (2026), no.~8, 5588--5595.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[5] S.~Sun, H.~Zhang, J.~Zhang, L.~Yu, and J.~Sun, Multiple {{Delay-Dependent Robust}} {$\mathrm{H}_\infty$} {{Finite-Time Filtering}} for {{Uncertain It\^o Stochastic Takagi}}--{{Sugeno Fuzzy Semi-Markovian Jump Systems With State Constraints}}, IEEE Transactions on Fuzzy Systems 30 (2022), no.~2, 321--331.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[8] S.~Sun, H.~Zhang, Z.~Qin, and R.~Xi, Delay-{{Dependent}} {$\mathrm{H}_\infty$} {{Guaranteed Cost Control}} for {{Uncertain Switched T}}--{{S Fuzzy Systems With Multiple Interval Time-Varying Delays}}, IEEE Transactions on Fuzzy Systems 29 (2021), no.~5, 1065--1080.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[22] X.~Yang, Y.~Long, T.~Li, H.~Yang, and H.~Liang, Adaptive {{Event-Triggered Secure Control}} for {{Attacked Cyber}}--{{Physical Systems Based}} on {{Resilient Observer}}, IEEE Transactions on Systems, Man, and Cybernetics: Systems 55 (2025), no.~2, 936--947.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[23] A.~Chandrasekar, W.-J. Chang, T.~Radhika, S.~S. Kumar, and M.~S. Aslam, Adaptive event triggering asynchronous control for interval type-2 fuzzy {{Markov}} jump systems with uncertainties and deception attacks, Complex \& Intelligent Systems 12 (2026), no.~2, 59.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[25] S.~Sun, X.~Su, J.~Han, and Y.~Cai, Finite-{{Time Control}} for {{Multiple Time Delayed Switched Random Systems}} via a k-{{Step Fault Estimation Technique}}, IEEE Transactions on Systems, Man, and Cybernetics: Systems 54 (2024), no.~8, 4986--4998.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[27] Z.~Yan, G.~Chang, Z.~Xing, R.~Xu, and J.~Cheng, Annular {{Finite-Time Stability}} and {{Stabilization}} in {{Probability}} for {{Nonlinear Stochastic Markov Jump Systems With Impulsive Effects}}, International Journal of Robust and Nonlinear Control 36 (2026), no.~1, 245--255.}\par}
+{\interlinepenalty=10000 \textcolor{red}{[29] W.~Ao, H.~Yin, S.~Sun, P.~Liu, and P.~Shi, Fixed-{{Time Fault-Tolerant Trajectory Tracking Control}} for a {{Wheeled Mobile Robot}}, IEEE Transactions on Automation Science and Engineering 23 (2026), 811--819.}\par}
 \endgroup
-% Matching working draft; verify its manuscript edits and locations before use.
-% Thank you for this comment. We have expanded the comparison immediately before the contribution list. Two directly relevant studies have been added: Liu, Ling, and Zhang (2025), on torus-event-based sliding-mode control of discrete-time IT-2 fuzzy systems under deception attacks, and Chandrasekar et al. (2026), on adaptive event-triggered asynchronous control of uncertain IT-2 fuzzy Markov jump systems with deception attacks. Their publication details and the methodological descriptions were checked against the publishers’ article pages. The comparison also explicitly cites the existing work by Chen et al. (2023) on probabilistic event-triggered control under cyberattacks and actuator failures. We distinguish the present continuous-time formulation, Markov-type actuator effectiveness, and derivative-sign-based regional synthesis. We also state that joint attack/failure modeling and adaptive event triggering are not, by themselves, claimed as new. The additions therefore strengthen positioning through concrete connections and distinctions, rather than citation count alone.
-%
-%
-% \textbf{Revision location.} Clean manuscript p. 2. Marked manuscript p. 2. Revision items M08.
-% Previous template example.
-% \indent \textbf{Reply 1:} Thank you very much for your comment. In response to your suggestion, we have enriched the introduction to highlight the innovation and significance of our work, and have included relevant references.\\
-%
-% ``{\color{red}Compared with time-dependent switching mechanisms [12] and MJP, the semi-MJP exhibits higher randomness and generality, enabling a more accurate characterization of the stochastic and memory-dependent switching behaviors in practical systems [13, 14]."}(The second paragraph in the introduction)\\
-%
-% ``{\color{red}Therefore, investigating the design of outlier-resistant estimators to mitigate the impact of outliers on estimation performance is of significant importance. Although numerous results have been reported on estimator designs addressing outliers or gain perturbations, these approaches fail to simultaneously suppress the adverse effects of measurement outliers and probabilistic parameter fluctuations.} Based on the above discussions, designing an ORSE is essential to ensure the effectiveness of the estimator. According to our understanding of the existing literature, no existing research has addressed this issue for semi-Markov switching RDNNs, which constitutes one of the primary motivations for this study."(The fourth paragraph in the introduction)\\
-%
-% {\color{red} [3] H.~Sang, J.~Zhao, Exponential {{Synchronization}} and {{L}}\_2 -{{Gain
-% 			Analysis}} of {{Delayed Chaotic Neural Networks Via Intermittent Control With
-% 			Actuator Saturation}}, IEEE Trans. Neural Netw. Learn. Syst. 30~(12) (2019)
-% 	3722--3734.}\\
-% 	
-% {\color{red} [12] H.~Sang, J.~Zhao, Sampled-{{Data-Based H}}{$\infty$} {{Synchronization}} of
-% 	{{Switched Coupled Neural Networks}}, IEEE Trans. Cybern. 51~(4) (2021)
-% 	1968--1980.}\\
-% 	
-% Thank you for pointing out the deficiencies in the introduction section of the paper. We greatly appreciate your valuable feedback. We have made revisions to the manuscript, hoping that these changes will enhance the logical flow and coherence of the paper, and clarify the connection between key concepts and related work. Your suggestions will undoubtedly help strengthen the presentation of the research.
 
 
 ~\\
@@ -397,7 +273,20 @@ We thank the reviewer for these helpful comments.\par
 \\[10pt]
 \indent \textbf{Reply 2:} Thank you for this suggestion. A successful deception attack changes the sample used by the controller to compute its command. The actuator mode then determines how that command is scaled before it reaches the plant. We have clarified this sequence in Section~2.4, immediately before Eq.~(15).\\[4pt]
 \hspace*{\parindent}\textcolor{red}{A successful deception attack replaces $x(t_kh)$ with $f(x(t_kh))$ in the feedback law, and the actuator multiplies the resulting command by its effectiveness matrix $F_{r(t)}$.}
-By substituting the controller~(12) into the system~(4), and considering the stochastic deception attack model~(8), the closed-loop system for $t \in [t_k h + jh, t_k h + (j+1)h)$ is formulated as: \mbox{Section~2.4, before Eq.~(15)}
+By substituting the controller~(12) into the system~(4), and considering the stochastic deception attack model~(8), the closed-loop system for $t \in [t_k h + jh, t_k h + (j+1)h)$ is formulated as
+\enlargethispage{\baselineskip}
+\begin{equation*}
+\left\{
+\begin{aligned}
+\dot{x}(t) &= \sum_{m=1}^{r} \sum_{n=1}^{r} h_m h_n
+\Big\{ A_m x(t) + B_m F_i K_n \big[ (1-\theta(t_k h))x(t_k h) \\
+&\qquad + \theta(t_k h)f(x(t_k h)) \big] + E_m w(t) \Big\}, \\
+z(t) &= \sum_{m=1}^{r} \sum_{n=1}^{r} h_m h_n Cx(t).
+\end{aligned}
+\right.
+\tag{15}
+\end{equation*}
+\noindent (Section~2.4, before Eq.~(15))
 
 ~\\
 \\
@@ -405,18 +294,9 @@ By substituting the controller~(12) into the system~(4), and considering the sto
 \\[10pt]
 \indent \textbf{Reply 3:} Thank you for this question.\par
 {\setlength{\parskip}{5pt}\indent An interval between successive transmissions consists of one or more sampling periods. In each period, the two integrals defining $V_3$ use the state derivative before and after the current time $t$. The first is weighted by the remaining time $d_2(t)$. The second enters with weight $-d_1(t)$, where $d_1(t)$ is the elapsed time. Thus $V_3$ captures variation along the trajectory inside each sampling period and vanishes at both endpoints.\par
-\indent For each integral, choosing the same matrix for every fuzzy rule recovers a constant weight. Allowing rule-specific matrices lets $R_{1h}$ and $R_{2h}$ vary with the current memberships. Within the active region, the matrix orderings following Eq.~(42) ensure that the terms involving $\dot R_{1h}$ and $\dot R_{2h}$ in Eq.~(29) are both nonpositive. This flexibility in weighting the state variation may reduce conservatism in the stability estimate. We have revised Remark~3.1 to clarify the roles of the two integrals and their membership-dependent weights.\par
-\noindent \textbf{Remark 3.1.} The two-sided FMF-dependent looped functional in (26) \textcolor{red}{uses} the augmented vectors $\zeta_i(t)$, $i=1,2,3$, \textcolor{red}{to capture state information over each sampling interval} $[t_k^j,t_k^{j+1})$. \textcolor{red}{By construction, $V_p(t_k^j)=V_p(t_k^{j+1})=0$ for $p=2,3,4$.} \textcolor{red}{The distances $d_1(t)$ and $d_2(t)$ denote the elapsed and remaining times within that interval.} \textcolor{red}{In $V_3$, the two time factors weight the integrals of the state derivative on either side of $t$, with the weighting matrices determined by the current rule memberships.} \textcolor{red}{These membership-dependent weights may yield a less conservative stability criterion.} \mbox{(Remark~3.1)}\par}
+\indent For each integral, choosing the same matrix for every fuzzy rule recovers a constant weight. Allowing rule-specific matrices lets $R_{1h}$ and $R_{2h}$ vary with the current memberships. Within the active region, the matrix orderings following Eq.~(42) ensure that the terms involving $\dot R_{1h}$ and $\dot R_{2h}$ in Eq.~(29) are both nonpositive. This flexibility in weighting the state variation may reduce conservatism in the stability estimate. We have revised Remark~3.1 to clarify the roles of the two integrals and their membership-dependent weights. The revised text is given below.\par
+\noindent \textbf{Remark 3.1.} The two-sided FMF-dependent looped functional in (26) \textcolor{red}{uses} the augmented vectors $\zeta_i(t)$, $i=1,2,3$, \textcolor{red}{to capture state information over each sampling interval} $[t_k^j,t_k^{j+1})$. \textcolor{red}{The two integral terms involving the sampling-interval distances $d_1(t)$ and $d_2(t)$ capture state-derivative information on both sides of $t$.} \textcolor{red}{By construction, $V_p(t_k^j)=V_p(t_k^{j+1})=0$ for $p=2,3,4$.} \textcolor{red}{These looped terms are therefore continuous across sampling instants.} \textcolor{red}{The integral weighting matrices vary with the current rule memberships, providing additional flexibility that may yield a less conservative stability criterion.} \mbox{(Remark~3.1)}\par}
 
-% Previous template example.
-% \indent \textbf{Reply 3:} Thank you for this valuable suggestion. In response to this suggestion, we have provided a clear description of the algorithm for minimizing the H$\infty$ performance index $\gamma$ in Remark 3.4.\\
-%
-% \textbf{Remark 3.4.}  {\color{red} The lower value of $\gamma$ indicates better capability in suppressing external disturbances and maintaining system stability. Therefore, minimizing the H$\infty$ performance index $\gamma$ is crucial in practical systems. Based on the results in Theorem 3.1, the optimization problem for minimizing the H$\infty$ performance index can be formulated as follows:
-% \begin{align*}
-% 	\min \gamma \ \text{subject to} \, \Theta_{1}\textgreater 0,\, \Theta_{2u} \textgreater 0,\,  T \textgreater 0,\,  N D_k \textgreater 0, \, \hat{\Xi}_u  \textless 0
-% \end{align*}}
-%
-% We believe that this addition enhances the readability and practical applicability of the paper by clarifying how to implement the proposed control and estimation framework in practice.
 
 
 ~\\
@@ -425,23 +305,15 @@ By substituting the controller~(12) into the system~(4), and considering the sto
 \\[10pt]
 \begingroup
 \setlength{\parskip}{6pt}
-\indent \textbf{Reply 4:} Thank you for pointing this out. We added a sentence before Eq.~(15) that links the attack and actuator models. It explains how a corrupted sample enters the feedback law and how the actuator then scales the resulting command. We use CPSs consistently throughout the manuscript. We also provided the full forms of IT-2 and FMFs at their first use in the Introduction. In Example~1, we clarified that the control input in Fig.~6 remains bounded throughout the simulation.\par
-1) \textcolor{red}{A successful deception attack replaces $x(t_kh)$ with $f(x(t_kh))$ in the feedback law, and the actuator multiplies the resulting command by its effectiveness matrix $F_{r(t)}$.} \mbox{(Section~2.4, before Eq.~(15))}\par
+\indent \textbf{Reply 4:} Thank you for pointing this out. We revised the transition before Theorem~3.3 to explain why further treatment of the actuator uncertainty is needed. We use CPSs consistently throughout the manuscript. We also provided the full forms of IT-2 and FMFs at their first use in the Introduction. In Example~1, we clarified that the control input in Fig.~6 remains bounded throughout the simulation. We also shortened the opening of the third paragraph of the Introduction to link networked operation directly to exposure to cyberattacks. In Example~1, we rewrote the PMSM parameter description as a complete sentence. In Example~2, the description of the results under $\mathcal C_2$ now explicitly identifies both the controller gains and the triggering weight matrix.\par
+1) \textcolor{red}{The} conditions in Theorem 3.2 still involve the norm-bounded uncertainty matrix $V_i$ \textcolor{red}{in the actuator-failure model}. \textcolor{red}{By bounding the terms involving $V_i$,} \textcolor{red}{the following theorem} \textcolor{red}{provides sufficient LMI conditions independent of $V_i$}. \mbox{(The paragraph before Theorem~3.3)}\par
 2) Thus, the closed-loop IT-2 fuzzy \textcolor{red}{CPSs in} (15) is asymptotically stable. (Proof of Theorem~3.1)\par
 3) \textcolor{red}{Figure}~6 \textcolor{red}{shows that} the control \textcolor{red}{input} $u(t)$ remains bounded throughout the simulation. (Example~1, discussion of Fig.~6)\par
 4) \textcolor{red}{Interval type-2 (}IT-2\textcolor{red}{)} fuzzy systems [9, 10] address this limitation by introducing upper and lower \textcolor{red}{fuzzy} membership functions \textcolor{red}{(FMFs)} to describe the footprint of uncertainty. (The second paragraph in the introduction)\par
+5) \textcolor{red}{When IT-2 fuzzy CPSs operate over communication networks, their feedback channels are exposed to cyberattacks.} (The third paragraph in the introduction)\par
+6) \textcolor{red}{Here,} $c_1$, $d_1$, $\chi$, and $\phi$ \textcolor{red}{are} PMSM-related parameters. (Example~1, after Eq.~(59))\par
+7) the controller gains \textcolor{red}{and the triggering weight matrix} (Example~2, description of the results under $\mathcal C_2$)\par
 \endgroup
-% Matching working draft; verify its manuscript edits and locations before use.
-% Thank you for this suggestion. We have revised the Abstract, Introduction, problem formulation, explanatory text in Section 3, numerical discussion, and Conclusion. The Abstract now proceeds from the attack/failure setting to the adaptive transmission and regional design, then to the sufficient conditions and numerical illustrations. We have corrected subject–verb agreement, removed a duplicated full stop and an unnecessary comma, clarified transitions, and made the terminology and abbreviations more consistent. In particular, the controller-gain description now refers to the gain for an individual fuzzy rule, and the distinction between an initial state in Example 2 and that of Example 1 is explicit. The detailed companion document records every implemented replacement, including punctuation and whitespace, rather than providing only selected examples. These changes improve exposition without modifying the displayed mathematical conditions or the numerical data.
-%
-%
-% \textbf{Revision location.} Clean manuscript pp. 1–5, 7, 10–11, 13–14, 17–18. Marked manuscript pp. 1–8, 11–12, 14–15, 18–20. Revision items M01, M02, M03, M04, M05, M06, M09, M10, M11, M12, M13, M14, M16, M19, M20, M21, M22, M27, M28, M29, M30, M31, M34, M37, M38, M47, M53, M54, M56, M57, M58.
-% Previous template example.
-% \indent \textbf{Reply 4:} Thank you very much for your comment.  Regarding the physical interpretation of the nonlinear activation functions discussed in our paper, we provide the following explanation:\\
-%
-% \textbf{Remark 2.5.}  {\color{red}The nonlinear functions are physically realized as input-output response circuits in hardware, where electronic components inherently exhibit nonlinear saturation characteristics [36]. For example, the activation function $f(\cdot)=\tanh(\cdot)$ exploits the natural saturation behavior of differential transistor pairs, causing the output voltage to smoothly saturate to the drain voltage. The saturation function (4) can be implemented by incorporating clamping diodes into the operational amplifier, which strictly restricts its output voltage to a specific saturation level within the power supply rails.}\\
-%
-% We believe that these additional explanations provide a clearer physical and engineering interpretation of the nonlinearities in the proposed model, enhancing both the practical relevance and readability of this paper.
 
 
 ~\\
@@ -452,7 +324,12 @@ By substituting the controller~(12) into the system~(4), and considering the sto
 
 1) The signs of the membership-function derivatives determine the active region $l$, which selects the controller gain $K_n^l$ in (17) and the triggering weight $S^l$ in (18). The Markov chain $r(t)$ describes switching between actuator fault modes, with $i=r(t)$ denoting the current mode. As shown in (17), the controller computes the command using the gains for region $l$, and the actuator in mode $i$ applies that command with effectiveness $F_i$.\\
 
-2) The two mechanisms enter the stability analysis through different terms in (27). Within the active region, the matrix ordering associated with the signs of the membership-function derivatives ensures that $x^{\mathrm T}\dot P_{ih}x\leq 0$. Transitions between actuator modes enter through $x^{\mathrm T}(\sum_{j=1}^{J}\lambda_{ij}P_{jh})x$. Thus, for each actuator mode, the stability analysis applies the constraints of the active region and accounts for transitions to other modes through the Markov transition rates.
+2) The two mechanisms enter the stability analysis through different terms in (27). Within the active region, the matrix ordering associated with the signs of the membership-function derivatives ensures that $x^{\mathrm T}\dot P_{ih}x\leq 0$. Transitions between actuator modes enter through $x^{\mathrm T}(\sum_{j=1}^{J}\lambda_{ij}P_{jh})x$. Thus, for each actuator mode, the stability analysis applies the constraints of the active region and accounts for transitions to other modes through the Markov transition rates.\par
+\begingroup
+\setlength{\parskip}{6pt}
+\indent In Example~1, the revised discussion of Fig.~5 identifies the gain pairs used for the two signs of $\dot h_1(t)$, while Fig.~7 separately shows the actuator-failure mode $r(t)$. The revised gain-selection description is given below.\par
+\noindent Fig.~5 depicts the time evolution of $\dot{h}_1(t)$. \textcolor{red}{The controller uses the gains $K_{11}$ and $K_{12}$ when $\dot{h}_1(t)\leq 0$ and switches to $K_{21}$ and $K_{22}$ when $\dot{h}_1(t)>0$.} (Example~1, discussion of Fig.~5)\par
+\endgroup
 
 ~\\
 \\
@@ -460,23 +337,13 @@ By substituting the controller~(12) into the system~(4), and considering the sto
 \\[10pt]
 \begingroup
 \setlength{\parskip}{6pt}
-\indent \textbf{Reply 6:} Thank you for this suggestion. We moved the summary of the two examples to the end of the first paragraph of the Conclusion, following the controller design results. The second paragraph now outlines future work on semi-Markov switching between actuator failure modes and distributed event-triggered control of multi-agent systems.\par
-1) The controller gains and adaptive event-triggering weight matrices have been jointly determined through tractable LMIs, while a bounding technique has been employed to address the norm-bounded uncertainty induced by Markov-type actuator failures. \textcolor{red}{An engineering-motivated PMSM example and a numerical IT-2 fuzzy example have demonstrated the effectiveness and applicability of the developed method.}\par
+\indent \textbf{Reply 6:} Thank you for this suggestion. We have shortened the first paragraph of the Conclusion to summarize the proposed approach, the stability results, and the findings from the two examples. The second paragraph now outlines future work on actuator saturation, partly unknown transition rates of the actuator-failure process, and extensions to multi-agent systems.\par
+1) Based on an FMF-dependent and time-dependent looped functional, stability criteria have been obtained to guarantee closed-loop asymptotic stability while achieving a prescribed $\mathrm{H}_{\infty}$ disturbance attenuation level. \textcolor{red}{The PMSM and numerical examples demonstrate that the proposed scheme stabilizes the systems under the considered attacks and actuator failures while reducing data transmissions compared with time-triggered transmission.}\par
 \begingroup
 \interlinepenalty=10000
-2) \textcolor{red}{Future work could extend the actuator-failure model to include semi-Markov switching and adapt the proposed triggering mechanism for distributed control of multi-agent systems.} (Conclusion, paragraphs 1 and 2)\par
+2) \textcolor{red}{Future work will extend the proposed framework to account for actuator saturation and partly unknown transition rates of the actuator-failure process. Another direction is to extend the proposed approach to multi-agent systems.} (Conclusion, paragraphs 1 and 2)\par
 \endgroup
 \endgroup
-% Matching working draft; verify its manuscript edits and locations before use.
-% Thank you for this suggestion. We have rewritten the final paragraph of the Conclusion to separate the scope of the current results from open directions. The current formulation is explicitly described as state feedback with Bernoulli-modeled deception attacks satisfying the stated signal bound and Markov-type actuator failures with known transition rates. The conclusions are qualified by these assumptions. Observer-based output feedback is identified as a future extension for applications without complete state measurements. DoS attacks and partially unknown transition rates are also identified as requiring additional modeling and analysis. These directions are not presented as results already established in this manuscript.
-%
-%
-% \textbf{Revision location.} Clean manuscript p. 18. Marked manuscript p. 20. Revision items M58.
-% Previous template example.
-% \indent \textbf{Reply 6:} Thanks to you for your good comment. In response, we have expanded the conclusion section to discuss the future directions of this research. The specific points are as follows: \\
-%
-%
-% ``Eventually, two numerical examples are presented to verify the effectiveness of the proposed theoretical methodology. {\color{red}In the future, we will consider the case of asynchronous switching between the estimator and system modes. Additionally, to further improve the estimation performance of outlier-resistant estimator, it will be necessary to enhance the estimator structure, such as by adopting a saturation function with dynamic thresholds.}"(In the conclusion)\\
 
 
 ~\\
@@ -495,10 +362,6 @@ By substituting the controller~(12) into the system~(4), and considering the sto
   {\small \textbf{Fig.~9.} Release instants and release intervals.\par}
 \end{minipage}
 \par\addvspace{2.1\baselineskip}
-% Previous template example.
-% \indent \textbf{Reply 7:} Thank you very much for this constructive suggestion. We have revisited Fig. 1 and made the necessary revisions. A detailed explanation of Fig. 1 is as follows:\\
-%
-% The framework illustrated in Fig. 1 corresponds to the model described in Section 2. The output $y(t,\eth)$ of the observed system (1) is measured by sensors and transmitted to the remote state estimator through a wireless network. The estimator then obtains the estimation error $B_{r(t)}\vartheta(t,\eth)$ between the estimator output $\bar{y}(t,\eth)$ and the measured data of the estimated system (1) output $y(t,\eth)$. It is worth noting that abnormal disturbances, such as sensor faults or network attacks, may cause the measured data $y(t,\eth)$ to become outliers that deviate significantly from their true values, thereby leading to abnormal estimation errors. The error signal is processed by a saturation function (4), which suppresses these outliers to the saturation boundary. Subsequently, the adjusted signal, combined with the probabilistically fluctuating estimator gain, is fed back into the estimator, enabling it to update the estimated state based on the processed error information.
 
 We thank the reviewer for these helpful comments.\\
 
