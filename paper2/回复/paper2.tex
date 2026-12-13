@@ -165,7 +165,7 @@ hyperindex=true
 	attacks and Markov-type actuator failures. The principal contributions are fourfold:
 	
 	\begin{itemize}
-		\item[1)] A unified adaptive event‑triggered closed‑loop model is established for IT‑2 fuzzy CPSs under concurrent cyber attacks and actuator failures.
+		\item[1)] A unified adaptive event-triggered closed-loop model is established for IT-2 fuzzy CPSs under concurrent cyber attacks and actuator failures.
 		\item[2)] An adaptive triggering scheme is proposed, with its threshold updated \textcolor{red}{online} according to the \textcolor{red}{sampling} error. \textcolor{red}{The} proposed mechanism reduces redundant transmissions while maintaining the desired control performance.
 		\item[3)] A region-dependent fuzzy \textcolor{red}{control scheme is developed based on the signs of the membership-function derivatives. The controller gains and the triggering weight matrix are jointly designed for each region.}
 		\item[\textcolor{red}{4)}] \textcolor{red}{A two-sided FMF-dependent looped functional is constructed to exploit state information over the entire sampling interval. Based on this functional, stability criteria and the corresponding $\mathrm{H}_{\infty}$ controller design conditions are derived in terms of linear matrix inequalities (LMIs).}
@@ -426,7 +426,7 @@ hyperindex=true
 				\right\}dt
 			\end{equation}
 		\end{enumerate}
-		where $\gamma>0$ stands for the prescribed level of disturbance‑attenuation performance.
+		where $\gamma>0$ stands for the prescribed level of disturbance-attenuation performance.
 		
 	\end{Def}
 	
@@ -1399,13 +1399,13 @@ hyperindex=true
 		
 		\begin{proof}
 			Substituting the actuator fault model
-			$F_i = F_{i0}+F_{i1}V_i$ into the controller-related term yields
+			$F_i = F_{i0}+F_{i1}V_i$ into the weighted controller-related term yields
 			\begin{equation}
-				B_mF_i\widetilde{K}_n
+				B_hF_i\widetilde{K}_h
 				=
-				B_mF_{i0}\widetilde{K}_n
+				B_hF_{i0}\widetilde{K}_h
 				+
-				B_mF_{i1}V_i\widetilde{K}_n .
+				B_hF_{i1}V_i\widetilde{K}_h .
 			\end{equation}
 			
 			\textcolor{red}{Using $V_i^{\mathrm T}V_i\le I$ and Young's inequality, we obtain the following bound for any $\tau>0$ and $p\in\{3,8\}$:}
@@ -1413,34 +1413,36 @@ hyperindex=true
 				\mathrm{Sym}
 				\{
 				\widetilde{\Gamma}_{11}^{\mathrm T}
-				B_mF_{i1}V_i
-				\widetilde{K}_n e_p
+				B_hF_{i1}V_i
+				\widetilde{K}_h e_p
 				\}
 				\nonumber
 				\le\
 				\tau
 				\widetilde{\Gamma}_{11}^{\mathrm T}
-				B_mF_{i1}
+				B_hF_{i1}
 				F_{i1}^{\mathrm T}
-				B_m^{\mathrm T}
+				B_h^{\mathrm T}
 				\widetilde{\Gamma}_{11}
 				+
 				\tau^{-1}
 				e_p^{\mathrm T}
-				\widetilde{K}_n^{\mathrm T}
-				\widetilde{K}_n
+				\widetilde{K}_h^{\mathrm T}
+				\widetilde{K}_h
 				e_p .
 			\end{align}
 			
 			\textcolor{red}{Combining this bound with the definition of $\widetilde{\Gamma}_{12}$, we obtain}
 			\begin{align}
+				\sum_{m=1}^{r}\sum_{n=1}^{r} h_m h_n
 				\mathrm{Sym}
 				\{
 				\widetilde{\Gamma}_{11}^{\mathrm T}
 				\widetilde{\Gamma}_{12}
 				\}
 				\nonumber
-				\le\
+				\le&\
+				\sum_{m=1}^{r}\sum_{n=1}^{r} h_m h_n
 				\mathrm{Sym}
 				\{
 				\widetilde{\Gamma}_{11}^{\mathrm T}
@@ -1449,25 +1451,27 @@ hyperindex=true
 				+
 				\tau
 				\widetilde{\Gamma}_{11}^{\mathrm T}
-				B_mF_{i1}
+				B_hF_{i1}
 				F_{i1}^{\mathrm T}
-				B_m^{\mathrm T}
+				B_h^{\mathrm T}
 				\widetilde{\Gamma}_{11}
+				\\
+				&\nonumber
 				+
 				\bar{\theta}\tau^{-1}
 				e_8^{\mathrm T}
-				\widetilde{K}_n^{\mathrm T}
-				\widetilde{K}_n
+				\widetilde{K}_h^{\mathrm T}
+				\widetilde{K}_h
 				e_8
 				+
 				(1-\bar{\theta})\tau^{-1}
 				e_3^{\mathrm T}
-				\widetilde{K}_n^{\mathrm T}
-				\widetilde{K}_n
+				\widetilde{K}_h^{\mathrm T}
+				\widetilde{K}_h
 				e_3 .
 			\end{align}
 			
-			\textcolor{red}{\hypersetup{linkcolor=red}Substituting the above bound into the conditions of Theorem~\ref{thm2} and applying the Schur complement, we obtain the LMIs in Theorem~\ref{thm3}.
+			\textcolor{red}{\hypersetup{linkcolor=red}Substituting the above bound into the weighted inequality of Theorem~\ref{thm2} and applying the Schur complement yields the sufficient condition $\sum_{m=1}^{r}\sum_{n=1}^{r} h_m h_n \widehat{\Psi}_{gmn}<0$ ($g=1,2$), which is guaranteed by \eqref{shucr1_hat} in Theorem~\ref{thm3}.
 			This completes the proof.}
 		\end{proof}
 	\end{thm}
@@ -1641,7 +1645,7 @@ hyperindex=true
 		With the initial state $x(0)=\begin{bmatrix}0 & 0.5 & -3\end{bmatrix}^{\mathrm{T}}$, \textcolor{red}{\hypersetup{linkcolor=red}Figs.~\ref{fig2} and~\ref{fig3} show the state trajectories without control and with the proposed controller, respectively.
 		The oscillations in Fig.~\ref{fig2} persist throughout the simulation. Fig.~\ref{fig3} shows that the system is stabilized by the proposed controller despite deception attacks and stochastic actuator failures.
 		Fig.~\ref{fig4} depicts the time evolution of $\dot{h}_1(t)$. The controller uses the gains $K_{11}$ and $K_{12}$ when $\dot{h}_1(t)\leq 0$ and switches to $K_{21}$ and $K_{22}$ when $\dot{h}_1(t)>0$.
-		Figure~\ref{fig5} shows that the control input $u(t)$ remains bounded throughout the simulation.}
+		Fig.~\ref{fig5} shows that the control input $u(t)$ remains bounded throughout the simulation.}
 		Fig.~\ref{fig6} illustrates the stochastic switching of the actuator-failure mode $r(t)$.
 		Fig.~\ref{fig7} shows the evolution of the adaptive threshold $\delta(t)$, which approaches the equilibrium value $1/\sigma=0.25$.
 		The corresponding release instants and inter-event intervals are shown in Fig.~\ref{fig8}.
@@ -1816,8 +1820,8 @@ hyperindex=true
 			\end{minipage}
 		\end{figure}
 		
-		For the same initial state $x(0) = \begin{bmatrix} -3, 0.5, -2 \end{bmatrix}^{\mathrm{T}}$, \textcolor{red}{\hypersetup{linkcolor=red}the open-loop state trajectories in Fig.~\ref{fig10} diverge. Figure~\ref{fig11} shows that the proposed controller stabilizes the system despite deception attacks and Markov-type actuator failures.}
-		\textcolor{red}{\hypersetup{linkcolor=red}Figure~\ref{fig12} shows that the control input $u(t)$ remains bounded and the membership-function derivative $\dot{h}_1(t)$ approaches zero during the simulation. Figure~\ref{fig13} shows the stochastic switching of the actuator-failure mode $r(t)$.}
+		For the same initial state $x(0) = \begin{bmatrix} -3, 0.5, -2 \end{bmatrix}^{\mathrm{T}}$, \textcolor{red}{\hypersetup{linkcolor=red}the open-loop state trajectories in Fig.~\ref{fig10} diverge. Fig.~\ref{fig11} shows that the proposed controller stabilizes the system despite deception attacks and Markov-type actuator failures.}
+		\textcolor{red}{\hypersetup{linkcolor=red}Fig.~\ref{fig12} shows that the control input $u(t)$ remains bounded and the membership-function derivative $\dot{h}_1(t)$ approaches zero during the simulation. Fig.~\ref{fig13} shows the stochastic switching of the actuator-failure mode $r(t)$.}
 		Fig.~\ref{fig14} shows that the adaptive threshold $\delta(t)$ again converges to the equilibrium value $1/\sigma = 0.1$, and Fig.~\ref{fig15} records the release instants and inter-event intervals. Under this fixed setting, only 65 transmissions are triggered out of 400 candidate sampling instants, yielding a communication saving rate of \textcolor{red}{$83.75\%$}. These results demonstrate that the proposed co-design remains effective for a different IT-2 fuzzy model while reducing the communication burden.
 		
 	\end{example}
