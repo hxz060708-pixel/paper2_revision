@@ -93,7 +93,7 @@ hyperindex=true
 		
 		%% Abstract
 		\begin{abstract}
-			This article addresses adaptive event-triggered control for interval type-2 (IT-2) fuzzy cyber-physical systems (CPSs) affected by stochastic deception attacks and Markov-type actuator failures. Since nonlinear CPSs face attacks as well as component failures, while their communication resources are often limited, an adaptive event-triggered mechanism (AETM) is employed to reduce redundant network transmissions through adjustment of the triggering threshold based on state-error information. \textcolor{red}{Meanwhile,} stochastic deception attacks are characterized by a Bernoulli \textcolor{red}{random variable}, and actuator failures are modeled by \textcolor{red}{a} Markov \textcolor{red}{process}. \textcolor{red}{To reduce conservatism,} a \textcolor{red}{two-sided} looped functional dependent on fuzzy membership functions (FMFs) is constructed to exploit \textcolor{red}{state} information \textcolor{red}{over the sampling interval}. Based on this functional, sufficient \textcolor{red}{conditions} are \textcolor{red}{derived} to guarantee asymptotic stability of the closed-loop system \textcolor{red}{with} a prescribed $\mathrm{H}_{\infty}$ disturbance attenuation level. \textcolor{red}{The desired controller gains and triggering weight matrices are obtained by solving linear matrix inequalities (LMIs).} \textcolor{red}{Finally, a} permanent magnet synchronous motor example and a numerical IT-2 fuzzy system \textcolor{red}{are used} to demonstrate the effectiveness and feasibility of the \textcolor{red}{proposed} method.
+			This article addresses adaptive event-triggered control for interval type-2 (IT-2) fuzzy cyber-physical systems (CPSs) affected by stochastic deception attacks and Markov-type actuator failures. Since nonlinear CPSs face attacks as well as component failures, while their communication resources are often limited, an adaptive event-triggered mechanism (AETM) is employed to reduce redundant network transmissions through adjustment of the triggering threshold based on state-error information. \textcolor{red}{Meanwhile, a Bernoulli random variable indicates whether a transmitted sample is falsified, and the actuator failure mode evolves according to a continuous-time Markov chain.} \textcolor{red}{To reduce conservatism,} a two-sided looped functional dependent on fuzzy membership functions (FMFs) is constructed to exploit state information over the sampling interval. Based on this functional, sufficient conditions are derived to guarantee asymptotic stability of the closed-loop system with a prescribed $\mathrm{H}_{\infty}$ disturbance attenuation level. \textcolor{red}{The desired controller gains and triggering weight matrices are obtained by solving linear matrix inequalities (LMIs).} Finally, a permanent magnet synchronous motor example and a numerical IT-2 fuzzy system are used to demonstrate the effectiveness and feasibility of the proposed method.
 			
 			
 		\end{abstract}
@@ -143,16 +143,16 @@ hyperindex=true
 	The event-triggered mechanism (ETM)
 	\cite{postoyanFrameworkEventTriggeredStabilization2015,chenFinitetimeStabilityNonlinear2026}
 	determines data transmission according to a predefined triggering criterion, thereby reducing redundant communication and bandwidth consumption.
-	However, a conventional static ETM uses a fixed threshold parameter, \textcolor{red}{potentially leading to an underutilization of communication resources.} \textcolor{red}{In recent years,} the adaptive event-triggered mechanism (AETM)\textcolor{red}{, which can adjust its triggering parameters using current or past state information~\textcolor{black}{\cite{yangAdaptiveEventTriggeredSecure2025a}}, has attracted increasing attention in the control of networked fuzzy systems. For example, Chandrasekar et al.~\textcolor{black}{\cite{chandrasekarAdaptiveEventTriggering2026}} used adaptive event triggering for asynchronous control of IT-2 fuzzy Markov jump systems under deception attacks. Xing et al.~\textcolor{black}{\cite{xingSwitchedFuzzyControl2024}} proposed an adaptive triggering mechanism that depends on the fuzzy rules. In contrast, the proposed AETM uses a separate triggering weight matrix for each operating region defined by the signs of the membership-function derivatives, with the aim of reducing unnecessary transmissions more effectively.}
+	However, a conventional static ETM uses a fixed threshold parameter, \textcolor{red}{potentially leading to an underutilization of communication resources.} \textcolor{red}{In recent years, the adaptive event-triggered mechanism (AETM), which can adjust its triggering parameters using current or past state information~\textcolor{black}{\cite{yangAdaptiveEventTriggeredSecure2025a}}, has attracted increasing attention in the control of networked fuzzy systems. For example, Chandrasekar et al.~\textcolor{black}{\cite{chandrasekarAdaptiveEventTriggering2026}} used adaptive event triggering for asynchronous control of IT-2 fuzzy Markov jump systems under deception attacks. Xing et al.~\textcolor{black}{\cite{xingSwitchedFuzzyControl2024}} proposed an adaptive triggering mechanism that depends on the fuzzy rules. In contrast, the proposed AETM uses a separate triggering weight matrix for each operating region defined by the signs of the membership-function derivatives, with the aim of reducing unnecessary transmissions more effectively.}
 	% Alternative ending: These studies highlight the potential of adaptive event triggering to reduce communication requirements while maintaining control performance.
 	
 	In addition to cyber-layer risks and communication constraints, physical-layer reliability is also critical for CPSs~\cite{sunFiniteTimeControlMultiple2024b}.  Actuators may suffer from hardware aging, mechanical wear, or harsh operating environments, which can cause stochastic degradation of the control channel~\cite{chenProbabilisticEventTriggeredPolicy2023}.
 	\textcolor{red}{To characterize such stochastic changes,} Markov processes~\cite{yanAnnularFiniteTimeStability2026} are commonly used to describe switching among different actuator failure modes~\cite{yaoMultiSensorBasedSwitchingEventTriggered2024}.
-	\textcolor{red}{In a degraded mode, an actuator may deliver only part of the commanded input~\textcolor{black}{\cite{aoFixedTimeFaultTolerantTrajectory2026}}.}
+	\textcolor{red}{In a degraded mode, an actuator may deliver only part of the commanded input~\cite{aoFixedTimeFaultTolerantTrajectory2026}.}
 	\textcolor{red}{This loss of actuator effectiveness can compound the effects of deception attacks when a falsified measurement remains in use until the next event-triggered update. Controller design must therefore account for these factors jointly to ensure that the closed-loop system remains stable and achieves the prescribed level of disturbance attenuation under such operating conditions.}
 	
-	Lyapunov--Krasovskii functional (LKF) techniques provide an effective framework for stability and $\mathrm{H}_{\infty}$ performance analysis in networked and sampled-data systems. To reduce conservatism, \textcolor{red}{various} LKF and looped-functional \textcolor{red}{approaches}
-	have been developed to \textcolor{red}{make fuller use of} state information \textcolor{red}{over} sampling intervals. For
+	Lyapunov--Krasovskii functional (LKF) techniques provide an effective framework for stability and $\mathrm{H}_{\infty}$ performance analysis in networked and sampled-data systems. To reduce conservatism, \textcolor{red}{various LKF and looped-functional approaches
+	have been developed to make fuller use of state information over sampling intervals.} For
 	instance, a state-dependent looped Lyapunov functional was designed in
 	\cite{lianNewResultsStability2020} to incorporate inter-sample dynamics. An augmented functional with delay-interaction and quadratic-time looped terms was
 	proposed in \cite{zhangMixedDelayBasedAugmentedFunctional2024} to exploit delay
@@ -166,9 +166,9 @@ hyperindex=true
 	
 	\begin{itemize}
 		\item[1)] A unified adaptive event‑triggered closed‑loop model is established for IT‑2 fuzzy CPSs under concurrent cyber attacks and actuator failures.
-		\item[2)] An adaptive triggering scheme is proposed, with its threshold updated \textcolor{red}{online} according to the state error. \textcolor{red}{The} proposed mechanism reduces redundant transmissions while maintaining the desired control performance.
-		\item[3)] A region-dependent fuzzy control scheme is developed \textcolor{red}{based on} the \textcolor{red}{signs} of the membership-function derivatives. The \textcolor{red}{controller gains} and triggering \textcolor{red}{weight matrices are} jointly designed for each region.
-		\item[4)] A two-sided FMF-dependent looped functional is \textcolor{red}{constructed} to \textcolor{red}{exploit} state information \textcolor{red}{over the entire} sampling \textcolor{red}{interval}. \textcolor{red}{Based on this functional,} stability \textcolor{red}{criteria} and \textcolor{red}{the corresponding} $\mathrm{H}_{\infty}$ \textcolor{red}{controller design} conditions \textcolor{red}{are derived in terms of linear matrix inequalities (LMIs)}.
+		\item[2)] An adaptive triggering scheme is proposed, with its threshold updated \textcolor{red}{online} according to the \textcolor{red}{sampling} error. \textcolor{red}{The} proposed mechanism reduces redundant transmissions while maintaining the desired control performance.
+		\item[3)] A region-dependent fuzzy \textcolor{red}{control scheme is developed based on the signs of the membership-function derivatives. The controller gains and the triggering weight matrix are jointly designed for each region.}
+		\item[\textcolor{red}{4)}] \textcolor{red}{A two-sided FMF-dependent looped functional is constructed to exploit state information over the entire sampling interval. Based on this functional, stability criteria and the corresponding $\mathrm{H}_{\infty}$ controller design conditions are derived in terms of linear matrix inequalities (LMIs).}
 	\end{itemize}
 	
 \begin{comment}
@@ -180,7 +180,7 @@ hyperindex=true
 		\end{itemize}
 \end{comment}
 	
-	The paper is organized as follows. Section \ref{sec2} presents the system model and formulates the control problem. Section \ref{sec3} develops the stability analysis and controller design. Section \ref{sec4} validates \textcolor{red}{the effectiveness of} the proposed approach through an engineering-motivated example and a numerical example. Section \ref{sec5} concludes the paper and outlines potential directions for future research.
+	The paper is organized as follows. Section \ref{sec2} presents the system model and formulates the control problem. Section \ref{sec3} develops the stability analysis and controller design. \textcolor{red}{\hypersetup{linkcolor=red}Section \ref{sec4} validates the effectiveness of the proposed approach through an engineering-motivated example and a numerical example.} Section \ref{sec5} concludes the paper and outlines potential directions for future research.
 	
 	\textbf{Notation:} 
 	For a matrix $Q$, $\mathrm{Sym}\{Q\}=Q+Q^{\mathrm{T}}$.
@@ -251,32 +251,33 @@ hyperindex=true
 	and
 	$\underline{l}_m(x(t))+\overline{l}_m(x(t))=1$.
 	\begin{rem}
-		Fig.~\ref{fig1} illustrates the architecture of the considered IT-2 fuzzy CPSs. \textcolor{red}{Under the AETM, sensor} measurements are \textcolor{red}{transmitted to the controller} over the communication network, where deception attacks may tamper with the transmitted data. \textcolor{red}{The controller generates control signals from the received measurements. These signals are applied to the plant through actuators whose failure modes} are \textcolor{red}{modeled} by a Markov process.
+		Fig.~\ref{fig1} illustrates the architecture of the considered IT-2 fuzzy CPSs. \textcolor{red}{Under the AETM, sensor measurements are transmitted to the controller over the communication network,} where deception attacks may tamper with the transmitted data. \textcolor{red}{The controller computes its command from the received sample. The actuator switches between failure modes according to a Markov chain, and its current mode determines how the command is scaled before it reaches the plant.}
 	\end{rem}
 	\begin{figure}[H]
 		\centering
 		\includegraphics[width=4in]{figs/system_big.pdf} 
+		\captionsetup{font+={color=red}}
 		\caption{Architecture of the IT-2 fuzzy CPSs under deception attacks and actuator failures.}
 		\label{fig1}
 	\end{figure}
 	
 	\subsection{Adaptive Event-Triggered Mechanism}\label{sec2.2}
-	In networked control systems (NCSs), continuous data transmission \textcolor{red}{can strain the available bandwidth and lead to} network congestion. \textcolor{red}{We therefore use} an AETM \textcolor{red}{on the sensor-to-controller link to reduce} unnecessary transmissions \textcolor{red}{while maintaining} the desired control performance.
+	In networked control systems (NCSs), \textcolor{red}{continuous data transmission can strain the available bandwidth and lead to network congestion. We therefore use an AETM on the sensor-to-controller link to reduce unnecessary transmissions while maintaining the desired control performance.}
 	
-	Specifically, the sensor periodically samples the system state with a sampling period $h>0$. Let $t_kh$ ($k \in \mathbb{N}$, $t_0 = 0$) denote the $k$-th successful transmission instant. Under a zero-order hold (ZOH) scheme, the \textcolor{red}{most recently received sample is held constant until} the \textcolor{red}{next} triggering instant $t_{k+1}h$, \textcolor{red}{defined} as follows:
+	Specifically, the sensor periodically samples the system state with a sampling period $h>0$. Let $t_kh$ ($k \in \mathbb{N}$, $t_0 = 0$) denote the $k$-th successful transmission instant. Under a zero-order hold (ZOH) scheme, \textcolor{red}{the most recently received sample is held constant until the next triggering instant $t_{k+1}h$, defined as follows:}
 	\begin{equation} \label{eq:Event_TR_1}
 		t_{k+1}h = t_k h + \inf \left\{ jh \mid e^{\mathrm{T}}(t^j_{k}) S e(t^j_{k}) - \delta(t) x^{\mathrm{T}}(t_{k}^j) S x(t_{k}^j) > 0 \right\}
 	\end{equation}
-	where $t_k^j=t_kh+jh$ \textcolor{red}{denotes} the current sampling instant.
+	where $t_k^j=t_kh+jh$ denotes the current sampling instant.
 	Define the sampling error as
 	$e(t_k^j)\triangleq x(t_k^j)-x(t_kh)$, which measures the discrepancy between the current sample and the most recently transmitted state.
 	Here, $S>0$ is a weighting matrix.
 	
-	Unlike the traditional static event-triggered scheme with a constant threshold, the parameter $\delta(t)$ is dynamically adjusted to respond to system fluctuations. Specifically, the threshold $\delta(t)$ evolves according to the \textcolor{red}{following} adaptive \textcolor{red}{law}:
+	Unlike the traditional static event-triggered scheme with a constant threshold, the parameter $\delta(t)$ is dynamically adjusted to respond to system fluctuations. Specifically, the threshold $\delta(t)$ evolves according to the following adaptive law:
 	\begin{equation} \label{eq:adaptive_law}
 		\dot{\delta}(t) = \frac{1}{\delta(t)} \left( \frac{1}{\delta(t)} - \sigma \right) e^{\mathrm{T}}(t^j_{k}) S e(t^j_{k})
 	\end{equation}
-	with a given initial condition $\delta(0) \in (0, 1]$. Here, $\sigma>0$ \textcolor{red}{is a given constant}.
+	with a given initial condition $\delta(0) \in (0, 1]$. Here, $\sigma>0$ is a given constant.
 	
 	\begin{rem}
 		\textcolor{red}{The parameter $\sigma$ in \eqref{eq:adaptive_law} determines the equilibrium threshold $1/\sigma$. When the sampling error is nonzero, $\delta(t)$ decreases toward this value if initialized above it and increases toward it if initialized below. At a given threshold away from equilibrium, a larger weighted sampling error leads to faster adjustment, whereas a zero sampling error gives a zero update rate. In particular, if $\delta(0)=1/\sigma$, the threshold remains constant, and the AETM reduces to a constant-threshold event-triggered mechanism.}
@@ -303,7 +304,7 @@ hyperindex=true
 		\begin{equation}
 			|f_k(x(t))| \le L_k |x_k(t)|,\quad k = 1,2,\ldots,n_x
 		\end{equation}
-		where $L_k > 0$ \textcolor{red}{is} a \textcolor{red}{given} constant.
+		where $L_k > 0$ is a given constant.
 	\end{asptn}
 	\begin{rem}
 		Different from DoS attacks that aim to block communication channels
@@ -316,11 +317,11 @@ hyperindex=true
 	In this section, an IT-2 fuzzy controller is synthesized. Based on the received signal $x_c(t_k h)$, the $n$-th controller rule is formulated as follows:
 	
 	\textbf{Controller Rule $n$:} 
-	\textbf{IF} $\phi_1(x(t))$ is $J^{n}_1$ \textbf{and} $\dots$ \textbf{and} $\phi_p(x(t))$ is $J^{n}_p$, \textbf{THEN}
+	\textbf{IF} $\phi_1(x(t))$ is $G^{n}_1$ \textbf{and} $\dots$ \textbf{and} $\phi_p(x(t))$ is $G^{n}_p$, \textbf{THEN}
 	\begin{equation} 
 		u(t) = K_{n} x_c(t_{k} h), \quad n = 1, 2, \ldots, r
 	\end{equation}
-	where $K_n$ \textcolor{red}{denotes} the controller \textcolor{red}{gain for rule $n$}. Through fuzzy blending, the resulting control law takes the form
+	\textcolor{red}{where $K_n$ denotes the controller gain for rule $n$.} Through fuzzy blending, the resulting control law takes the form
 	\begin{equation} 
 		u(t) = \sum_{n=1}^{r} h_n(x(t)) K_{n} x_c(t_k h).
 	\end{equation}
@@ -330,7 +331,7 @@ hyperindex=true
 		u(t) = \sum_{n=1}^{r} h_n(x(t)) F_{r(t)} K_{n} x_c(t_k h),
 	\end{equation}
 	\textcolor{red}{where $F_{r(t)}$ is the actuator effectiveness matrix and $r(t)$ denotes the actuator failure mode.} For notational convenience, let $i = r(t)$. 
-	Then $F_i = F_{r(t)} \in \mathbb{R}^{n_u \times n_u}$ is defined as $F_i = \operatorname{diag}\{f_{i}^1, f_{i}^2, \ldots, f_{i}^{n_u}\}$, \textcolor{red}{with} $0 \le f_{i-}^{k} \le f_{i}^{k} \le f_{i+}^{k} \le 1,\ (k = 1,2,\ldots,n_u)$. $f_{i-}^{k}$ and $f_{i+}^{k}$ are known real constants. 
+	Then $F_i = F_{r(t)} \in \mathbb{R}^{n_u \times n_u}$ is defined as $F_i = \operatorname{diag}\{f_{i}^1, f_{i}^2, \ldots, f_{i}^{n_u}\}$, where $0 \le f_{i-}^{k} \le f_{i}^{k} \le f_{i+}^{k} \le 1,\ (k = 1,2,\ldots,n_u)$. $f_{i-}^{k}$ and $f_{i+}^{k}$ are known real constants. 
 	Defining $\bar{f}_{i}^{k} = \frac{f_{i+}^{k} + f_{i-}^{k}}{2}$ and $\underline{f}_{i}^{k} = \frac{f_{i+}^{k} - f_{i-}^{k}}{2}$, one obtains
 	\begin{equation}\label{F_i01}
 		F_{i}= F_{i0}+F_{i1} V_{i}
@@ -373,7 +374,7 @@ hyperindex=true
 	\end{Lem}
 	
 	\begin{rem} \label{rem:Vl_definition}
-		The state space can be partitioned into $2^{r-1}$ operational regions $\mathcal{V}_l$ ($l = 1,\ldots,2^{r-1}$) according to the \textcolor{red}{signs of the membership-function derivatives} $\dot{h}_v$.
+		\textcolor{red}{The state space can be partitioned into $2^{r-1}$ operational regions $\mathcal{V}_l$ ($l = 1,\ldots,2^{r-1}$) according to the signs of the membership-function derivatives $\dot{h}_v$.}
 \textcolor{red}{With rule $r$ as the reference, Eq.~\eqref{eq:switching_logic_base} imposes $G_v-G_r\succeq 0$ when $\dot h_v\leq 0$, so the contribution $\dot h_v(G_v-G_r)$ to $\dot G_h$ is negative semidefinite. For each region $\mathcal V_l$, the constraint set $\mathcal C_l$ consists of the matrix inequalities that ensure the required sign of each matrix derivative. We impose $\mathcal C_l$ when solving the LMIs of Theorem~\ref{thm3} to obtain the controller gains $K_n^l$ and the triggering weight matrix $S^l$ for that region.}
 	\end{rem}
 	
@@ -382,7 +383,7 @@ hyperindex=true
 		u(t) =
 		\begin{cases}
 			\sum_{n=1}^{r} h_n F_i K_{n}^1 x_c(t_k h), & x(t)\in \mathcal{V}_1, \\
-			\vdots & \vdots \\
+			\multicolumn{1}{c}{\textcolor{red}{\vdots}} & \\
 			\sum_{n=1}^{r} h_n F_i K_{n}^l x_c(t_k h), & x(t)\in \mathcal{V}_l.
 		\end{cases}
 	\end{equation}
@@ -406,10 +407,10 @@ hyperindex=true
 	\end{Lem} 
 	
 	\begin{Def}\label{Def1}
-		The IT-2 fuzzy CPSs in \eqref{eq:closed_loop} is asymptotically stable with an $\mathrm{H}_{\infty}$ performance level $\gamma>0$ if the following two requirements are fulfilled:
+		The IT-2 fuzzy system~\eqref{eq:closed_loop} is asymptotically stable with an $\mathrm{H}_{\infty}$ performance level $\gamma>0$ if the following two requirements are fulfilled:
 		
 		\begin{enumerate}
-			\item In the absence of external disturbance, i.e., $w(t)=0$, the resultant IT-2 fuzzy CPSs in \eqref{eq:closed_loop} is asymptotically stable.
+			\item In the absence of external disturbance, i.e., $w(t)=0$, the resultant IT-2 fuzzy system~\eqref{eq:closed_loop} is asymptotically stable.
 			
 			\item For zero initial conditions and every nonzero disturbance input $w(t)\in L_2[0,+\infty)$, the inequality below is satisfied:
 			\begin{equation}
@@ -430,9 +431,9 @@ hyperindex=true
 	\end{Def}
 	
 	\section{Main Results}\label{sec3}
-	This section presents the main results. On the basis of the established system model, an \textcolor{red}{FMF-dependent} Lyapunov functional is constructed to obtain sufficient criteria guaranteeing the asymptotic stability and prescribed $\mathrm{H}_{\infty}$ performance of the \textcolor{red}{IT-2 fuzzy CPSs}.
+	This section presents the main results. On the basis of the established system model, an FMF-dependent Lyapunov functional is constructed to obtain sufficient criteria guaranteeing the asymptotic stability and prescribed $\mathrm{H}_{\infty}$ performance of the IT-2 fuzzy CPSs.
 	
-	Recall that $t_k^j=t_k h+jh$ denotes the current sampling instant. For \textcolor{red}{convenience of presentation}, the following notations are introduced:
+	Recall that $t_k^j=t_k h+jh$ denotes the current sampling instant. For convenience of presentation, the following notations are introduced:
 	\begin{equation*}
 		d_1(t) = t - t^j_k, \quad  
 		d_2(t) = t^{j+1}_{k} - t.
@@ -489,7 +490,7 @@ hyperindex=true
 		L = \mathrm{diag}\{\bar{L}, \bar{L}, \dots, \bar{L}\}.
 	\end{equation*}
 	
-	Throughout this section, the subscript $h$ denotes \textcolor{red}{a weighted sum using the fuzzy membership functions}. For the looped-functional terms, let $H_{\ell h}=\sum_{m=1}^{r}h_mH_{\ell m}$ $(\ell=1,2)$, where each $H_{\ell m}$ is a structured symmetric matrix of the form
+	Throughout this section, the subscript $h$ denotes a weighted sum using the fuzzy membership functions. For the looped-functional terms, let $H_{\ell h}=\sum_{m=1}^{r}h_mH_{\ell m}$ $(\ell=1,2)$, where each $H_{\ell m}$ is a structured symmetric matrix of the form
 	\begin{equation}\label{eq:H_structure}
 		H_{\ell m}=
 		\begin{bmatrix}
@@ -515,7 +516,7 @@ hyperindex=true
 	\end{equation}
 	with free matrices $X_{\ell qm}$ $(q=1,\ldots,5)$ of appropriate dimensions.
 	\begin{thm}\label{thm1}
-		For given \textcolor{red}{controller gain matrices $K_n$ and} scalars $h>0$, $\bar{\theta}\in[0,1]$, $\sigma>0$, and $\gamma>0$, the IT-2 fuzzy \textcolor{red}{CPSs in} \eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices
+		For given controller gain matrices $K_n$ and scalars $h>0$, $\bar{\theta}\in[0,1]$, $\sigma>0$, and $\gamma>0$, the IT-2 fuzzy system~\eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices
 		$P_{im}$, $M_m$, $R_{1m}$, $R_{2m}$, $S$, a diagonal positive definite matrix $\Lambda$,
 		structured symmetric matrices $H_{1m}$ and $H_{2m}$ in the form of \eqref{eq:H_structure},
 		and free-weighting matrices
@@ -623,7 +624,7 @@ hyperindex=true
 			\end{align*}
 			
 			
-			\textcolor{red}{Applying} the infinitesimal generator $\mathcal{L}$ \textcolor{red}{to the components of} $V(t)$ along the \textcolor{red}{trajectories of system} \eqref{eq:closed_loop} \textcolor{red}{yields}
+			\textcolor{red}{\hypersetup{linkcolor=red}Applying the infinitesimal generator $\mathcal{L}$ to the components of $V(t)$ along the trajectories of system \eqref{eq:closed_loop} yields}
 \begin{comment}
 				\begin{align}\label{EV1}
 					\mathcal{L}V_1(t) 
@@ -803,7 +804,8 @@ hyperindex=true
 				\text{If } \mathcal{V}_l, \text{ then } \mathcal{C}_l. \label{eq_if_then_2}
 			\end{equation}
 			
-			Combining the \textcolor{red}{above results, we obtain} the following \textcolor{red}{inequality} for any $i \in \mathbb{J}$ \textcolor{red}{and} $t \in [t_k^j, t_k^{j+1})$:
+			\textcolor{red}{Combining the above results, we obtain the following inequality for any $i \in \mathbb{J}$ and $t \in [t_k^j, t_k^{j+1})$:}
+\begin{comment}
 			\begin{align}
 				\mathbb{E}\{\mathcal{L}V(t)\}
 				&\leq
@@ -821,6 +823,29 @@ hyperindex=true
 				\bigg) \Bigg) \varepsilon(t) 
 				- z^{\mathrm{T}}(t)z(t) + \gamma^2 w^{\mathrm{T}}(t)w(t).
 			\end{align}
+\end{comment}
+			\begin{equation}
+				\mathbb{E}\{\mathcal{L}V(t)\}
+				\leq
+				\mathbb{E} \left\{
+				\varepsilon^{\mathrm{T}}(t) \left(
+				\frac{t - t_k^j}{h} \Xi_1
+				+ \frac{t_{k}^{j+1} - t}{h} \Xi_2
+				\right) \varepsilon(t)
+				- z^{\mathrm{T}}(t)z(t) + \gamma^2 w^{\mathrm{T}}(t)w(t)
+				\right\}
+			\end{equation}
+			where
+			\begin{align*}
+				\Xi_1 &= \sum_{m=1}^{r}\sum_{n=1}^{r} h_m h_n \Omega_{1mn}
+				+ h Y_{11}^{\mathrm{T}} R_{1h}^{-1} Y_{11}
+				+ \frac{h^3}{3} Y_{12}^{\mathrm{T}} R_{1h}^{-1} Y_{12}
+				+ e_{1}^{\mathrm{T}} C^{\mathrm{T}} C e_{1}, \\
+				\Xi_2 &= \sum_{m=1}^{r}\sum_{n=1}^{r} h_m h_n \Omega_{2mn}
+				+ h Y_{21}^{\mathrm{T}} R_{2h}^{-1} Y_{21}
+				+ \frac{h^3}{3} Y_{22}^{\mathrm{T}} R_{2h}^{-1} Y_{22}
+				+ e_{1}^{\mathrm{T}} C^{\mathrm{T}} C e_{1}.
+			\end{align*}
 \begin{comment}
 				\begin{align}
 					\mathbb{E}\{\mathcal{L}V(t)\}
@@ -843,7 +868,7 @@ hyperindex=true
 				\end{align}
 \end{comment}
 			
-			\textcolor{red}{Since} $h_m \ge 0$ and $\sum_{m=1}^{r} h_m = 1$, \textcolor{red}{applying} the Schur complement \textcolor{red}{to} \eqref{shucr1} \textcolor{red}{yields}
+			\textcolor{red}{\hypersetup{linkcolor=red}By \eqref{shucr1}, $\sum_{m=1}^{r}\sum_{n=1}^{r} h_m h_n \Psi_{gmn}<0$ for $g=1,2$. Applying the Schur complement to each of these weighted matrices yields}
 			\begin{equation}
 				\mathbb{E}\{\mathcal{L}V(t)\}
 				\leq
@@ -861,7 +886,7 @@ hyperindex=true
 				\leq 0.
 			\end{equation}
 			
-			Thus, the closed-loop IT-2 fuzzy \textcolor{red}{CPSs in} \eqref{eq:closed_loop} is asymptotically stable.
+			Thus, the closed-loop IT-2 fuzzy system~{\hypersetup{linkcolor=black}\eqref{eq:closed_loop}} is asymptotically stable.
 			
 			\textbf{Case \uppercase\expandafter{\romannumeral2}:} When $w(t)\neq0$, integrating both sides over $[0,+\infty)$ yields
 			\begin{equation}
@@ -888,20 +913,21 @@ hyperindex=true
 				\right\}dt.
 			\end{equation}
 			
-			Therefore, the resultant IT-2 fuzzy CPSs \eqref{eq:closed_loop} satisfies $\mathrm{H}_{\infty}$ performance. The proof is thus finished.
+			Therefore, the resultant IT-2 fuzzy system~\eqref{eq:closed_loop} satisfies $\mathrm{H}_{\infty}$ performance. The proof is thus finished.
 		\end{proof}
 	\end{thm}
 	\begin{rem}
-		The two-sided FMF-dependent looped functional in \eqref{V} \textcolor{red}{uses} the augmented vectors $\zeta_i(t)$, $i=1,2,3$, \textcolor{red}{to capture state information over each sampling interval} $[t_k^j,t_k^{j+1})$.
+		The two-sided FMF-dependent looped functional in \eqref{V} uses the augmented vectors $\zeta_i(t)$, $i=1,2,3$, \textcolor{red}{to capture state information over each sampling interval $[t_k^j,t_k^{j+1})$.}
 		\textcolor{red}{The two integral terms involving the sampling-interval distances $d_1(t)$ and $d_2(t)$ capture state-derivative information on both sides of $t$.}
 		\textcolor{red}{By construction, $V_p(t_k^j)=V_p(t_k^{j+1})=0$ for $p=2,3,4$.}
 		\textcolor{red}{These looped terms are therefore continuous across sampling instants.}
+		\textcolor{red}{The terms $V_3(t)$ and $V_4(t)$ need not be positive definite between consecutive sampling instants.}
 		\textcolor{red}{The integral weighting matrices vary with the current rule memberships, providing additional flexibility that may yield a less conservative stability criterion.}
 	\end{rem}
-	Theorem \ref{thm1} \textcolor{red}{gives sufficient conditions} for the \textcolor{red}{IT-2 fuzzy CPSs in \eqref{eq:closed_loop} to achieve asymptotic} stability and \textcolor{red}{the} prescribed $\mathrm{H}_{\infty}$ performance \textcolor{red}{level}.
-	Theorem \ref{thm2} \textcolor{red}{builds on these conditions to derive a design criterion} for \textcolor{red}{the fuzzy} controller.
+	\textcolor{red}{\hypersetup{linkcolor=red}Theorem \ref{thm1} gives sufficient conditions for the IT-2 fuzzy CPSs in \eqref{eq:closed_loop} to achieve asymptotic stability and the prescribed $\mathrm{H}_{\infty}$ performance level.}
+	\textcolor{red}{\hypersetup{linkcolor=red}Theorem \ref{thm2} builds on these conditions to derive a design criterion for the fuzzy controller.}
 	\begin{thm}\label{thm2}
-		For given scalars $h > 0$, $\bar{\theta} \in [0,1]$, $\sigma > 0$, $\gamma > 0$, $\xi_1$ and $\xi_2$, the IT-2 fuzzy \textcolor{red}{CPSs in} \eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices $\tilde{P}_{im}$, $\tilde{M}_{m}$, $\tilde{R}_{1m}$, $\tilde{R}_{2m}$, $\tilde{S}$, $\tilde{\Lambda}$, structured symmetric matrices $\tilde{H}_{1m}$ and $\tilde{H}_{2m}$ \textcolor{red}{in the form of \eqref{eq:H_structure}}, a nonsingular matrix $\tilde{N}$, and matrices $\tilde{Y}_{11}$, $\tilde{Y}_{12}$, $\tilde{Y}_{21}$, $\tilde{Y}_{22}$, and $\widetilde{K}_n$ \textcolor{red}{of} appropriate dimensions such that the following LMIs are feasible for each Markov state $i\in\mathbb{J}$ and \textcolor{red}{all} $m,n\textcolor{red}{\in\{}1,2,\ldots,r\textcolor{red}{\}}$:
+		{\hypersetup{linkcolor=black}For given scalars $h > 0$, $\bar{\theta} \in [0,1]$, $\sigma > 0$, $\gamma > 0$, $\xi_1$ and $\xi_2$, the IT-2 fuzzy system~\eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices $\widetilde{P}_{im}$, $\widetilde{M}_{m}$, $\widetilde{R}_{1m}$, $\widetilde{R}_{2m}$, $\widetilde{S}$, $\widetilde{\Lambda}$, structured symmetric matrices $\widetilde{H}_{1m}$ and $\widetilde{H}_{2m}$ in the form of \eqref{eq:H_structure}, a nonsingular matrix $\widetilde{N}$, and matrices $\widetilde{Y}_{11}$, $\widetilde{Y}_{12}$, $\widetilde{Y}_{21}$, $\widetilde{Y}_{22}$, and $\widetilde{K}_n$ of appropriate dimensions such that the following LMIs are feasible for each Markov state $i\in\mathbb{J}$ and all $m,n\in\{1,2,\ldots,r\}$:}
 		\begin{equation}\label{shucr1_not}
 			\begin{cases}
 				\widetilde{\Psi}_{gmn} < 0 	,\quad  m=n  \\
@@ -983,9 +1009,8 @@ hyperindex=true
 		=-\widetilde{N}e_2+A_m\widetilde{N}e_1
 		+\bar{\theta}B_mF_i\widetilde{K}_ne_8
 		+(1-\bar{\theta})B_mF_i\widetilde{K}_ne_3+E_me_9$.
-		\textcolor{red}{The matrices} $\Gamma_i$, $i=1,2,\ldots,10$, $C$, and $L$ are \textcolor{red}{as defined above}.
-		\textcolor{red}{In this case}, the controller gain\textcolor{red}{s are}
-		$K_n=\widetilde{K}_n\widetilde{N}^{-1}$.
+		\textcolor{red}{The matrices $\Gamma_i$, $i=1,2,\ldots,10$, $C$, and $L$ are as defined above.
+		In this case, the controller gains are $K_n=\widetilde{K}_n\widetilde{N}^{-1}$.}
 		\begin{proof}
 			Define $\widetilde{N}=Q_1^{-1}$, $Q_2=\xi_1 Q_1$ and let $Q_3=\xi_2 Q_1$. Moreover, define
 			$\mathcal{N}_2=\mathrm{diag}\{\widetilde{N},\widetilde{N}\}$
@@ -998,8 +1023,8 @@ hyperindex=true
 			$\widetilde{\Lambda}=\widetilde{N}^{\mathrm{T}}{\Lambda}\widetilde{N}$,
 			$\widetilde{Y}_{q1}=\widetilde{N}^{\mathrm{T}}{Y}_{q1}\Sigma_1$,
 			$\widetilde{Y}_{q2}=\widetilde{N}^{\mathrm{T}}{Y}_{q2}\Sigma_1$ ($q\in \{1,2\}$)
-			and $\widetilde{K}_{n} = K_{n} \widetilde{N}$\textcolor{red}{,}
-			\textcolor{red}{where} $\Sigma_1 = \mathrm{diag}\{\widetilde{N},\widetilde{N},\widetilde{N},\widetilde{N},\widetilde{N},\widetilde{N},\widetilde{N},\widetilde{N},I_{n_w}\}$ \textcolor{red}{and} 
+			and $\widetilde{K}_{n} = K_{n} \widetilde{N}$,
+			where $\Sigma_1 = \mathrm{diag}\{\widetilde{N},\widetilde{N},\widetilde{N},\widetilde{N},\widetilde{N},\widetilde{N},\widetilde{N},\widetilde{N},I_{n_w}\}$ and
 			$\Sigma_2 = \mathrm{diag}\{ \Sigma_1,
 			\widetilde{N},\widetilde{N},I_{n_z}
 			\}$. 
@@ -1007,9 +1032,9 @@ hyperindex=true
 		\end{proof}
 	\end{thm}
 	
-	\textcolor{red}{The} conditions in Theorem \ref{thm2} still involve the norm-bounded uncertainty matrix $V_i$ \textcolor{red}{in the actuator-failure model}. \textcolor{red}{By bounding the terms involving $V_i$,} \textcolor{red}{the following theorem} \textcolor{red}{provides sufficient LMI conditions independent of $V_i$}.
+	\textcolor{red}{\hypersetup{linkcolor=red}The conditions in Theorem \ref{thm2} still involve the norm-bounded uncertainty matrix $V_i$ in the actuator-failure model. By bounding the terms involving $V_i$, the following theorem provides sufficient LMI conditions independent of $V_i$.}
 	\begin{thm}\label{thm3}
-		For given scalars $h>0$, $\bar{\theta}\in[0,1]$, $\sigma>0$, $\gamma>0$, $\xi_1$, $\xi_2$, and $\tau>0$, the IT-2 fuzzy \textcolor{red}{CPSs in} \eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices 
+		{\hypersetup{linkcolor=black}For given scalars $h>0$, $\bar{\theta}\in[0,1]$, $\sigma>0$, $\gamma>0$, $\xi_1$, $\xi_2$, and $\tau>0$, the IT-2 fuzzy system~\eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices 
 		$\widetilde{P}_{im}$, 
 		$\widetilde{M}_{m}$, 
 		$\widetilde{R}_{1m}$, 
@@ -1018,15 +1043,15 @@ hyperindex=true
 		$\widetilde{\Lambda}$,
 		structured symmetric matrices
 		$\widetilde{H}_{1m}$ and
-		$\widetilde{H}_{2m}$ \textcolor{red}{in the form of \eqref{eq:H_structure}},
+		$\widetilde{H}_{2m}$ in the form of \eqref{eq:H_structure},
 		a nonsingular matrix $\widetilde{N}$, 
 		and matrices 
 		$\widetilde{Y}_{11}$,
 		$\widetilde{Y}_{12}$,
 		$\widetilde{Y}_{21}$,
 		$\widetilde{Y}_{22}$,
-		\textcolor{red}{and} $\widetilde{K}_n$
-		\textcolor{red}{of} appropriate dimensions such that the following LMIs are feasible for each Markov state $i\in\mathbb{J}$ and \textcolor{red}{all} $m,n\textcolor{red}{\in\{}1,2,\ldots,r\textcolor{red}{\}}$:
+		and $\widetilde{K}_n$
+		of appropriate dimensions such that the following LMIs are feasible for each Markov state $i\in\mathbb{J}$ and all $m,n\in\{1,2,\ldots,r\}$:}
 		\begin{equation}\label{shucr1_hat}
 			\begin{cases}
 				\widehat{\Psi}_{gmn} < 0,\quad m=n \\[1ex]
@@ -1050,7 +1075,7 @@ hyperindex=true
 				\sqrt{1-\bar\theta}\,e_3^{\mathrm{T}}\widetilde K_n^{\mathrm{T}}
 				&
 				\sqrt{\tau}\,
-				\widetilde{\Gamma}_{11}^{T}
+				\widetilde{\Gamma}_{11}^{\mathrm{T}}
 				B_mF_{i1}
 				\\[1.5ex]
 				*
@@ -1383,7 +1408,7 @@ hyperindex=true
 				B_mF_{i1}V_i\widetilde{K}_n .
 			\end{equation}
 			
-			\textcolor{red}{Using} $V_i^{\mathrm T}V_i\le I$ \textcolor{red}{and} Young's inequality, \textcolor{red}{we obtain the following bound} for \textcolor{red}{any $\tau>0$ and} $p\in\{3,8\}$:
+			\textcolor{red}{Using $V_i^{\mathrm T}V_i\le I$ and Young's inequality, we obtain the following bound for any $\tau>0$ and $p\in\{3,8\}$:}
 			\begin{align}
 				\mathrm{Sym}
 				\{
@@ -1407,7 +1432,7 @@ hyperindex=true
 				e_p .
 			\end{align}
 			
-			\textcolor{red}{Combining this} bound \textcolor{red}{with the definition of $\widetilde{\Gamma}_{12}$, we obtain}
+			\textcolor{red}{Combining this bound with the definition of $\widetilde{\Gamma}_{12}$, we obtain}
 			\begin{align}
 				\mathrm{Sym}
 				\{
@@ -1442,15 +1467,16 @@ hyperindex=true
 				e_3 .
 			\end{align}
 			
-			Substituting the above bound into the conditions of Theorem~\ref{thm2} and applying the Schur complement, \textcolor{red}{we obtain the LMIs in Theorem~\ref{thm3}.}
-			\textcolor{red}{This completes the proof.}
+			\textcolor{red}{\hypersetup{linkcolor=red}Substituting the above bound into the conditions of Theorem~\ref{thm2} and applying the Schur complement, we obtain the LMIs in Theorem~\ref{thm3}.
+			This completes the proof.}
 		\end{proof}
-		\begin{rem} \label{rem_robust_parameter}
-			\textcolor{red}{In Theorem~\ref{thm2}, $\xi_1$ and $\xi_2$ specify the scaling of the slack matrices $Q_2$ and $Q_3$ relative to $Q_1$, respectively, providing flexibility in the controller design.} In Theorem~\ref{thm3}, the scaling parameter $\tau > 0$ is introduced to handle the norm-bounded uncertainty matrix $V_i$ resulting from stochastic actuator failures. Young's inequality \textcolor{red}{bounds the terms involving} $V_i$ \textcolor{red}{using $\tau$ and $\tau^{-1}$ as weights}. \textcolor{red}{The resulting LMI conditions} can be \textcolor{red}{checked using} MATLAB LMI solvers.
-		\end{rem}
-		
-		
 	\end{thm}
+		\begingroup
+		\color{red}\hypersetup{linkcolor=red}
+		\begin{rem} \label{rem_robust_parameter}
+			In Theorem~\ref{thm2}, $\xi_1$ and $\xi_2$ specify the scaling of the slack matrices $Q_2$ and $Q_3$ relative to $Q_1$, respectively, providing flexibility in the controller design. \textcolor{black}{\hypersetup{linkcolor=black}In Theorem~\ref{thm3}, the scaling parameter $\tau > 0$ is introduced to handle the norm-bounded uncertainty matrix $V_i$ resulting from stochastic actuator failures.} Young's inequality bounds the terms involving $V_i$ using $\tau$ and $\tau^{-1}$ as weights. The resulting LMI conditions can be checked using MATLAB LMI solvers.
+		\end{rem}
+		\endgroup
 	
 	\section{Numerical Examples}\label{sec4}
 	This section considers an engineering-motivated example and a numerical simulation study to assess the effectiveness and applicability of the developed control scheme.
@@ -1463,7 +1489,7 @@ hyperindex=true
 			\label{fig:pmsm_schematic}
 		\end{figure}
 		
-		\textcolor{red}{Let} $x(t) = [i_d(t), i_q(t), \rho(t)]^{\mathrm{T}}$ \textcolor{red}{denote} the state vector, where $i_d(t)$ and $i_q(t)$ \textcolor{red}{are} the direct- and quadrature-axis currents\textcolor{red}{, respectively,} and $\rho(t)$ \textcolor{red}{is} the motor angular velocity. The IT-2 T\textcolor{red}{--}S fuzzy \textcolor{red}{model} is \textcolor{red}{then given by}
+		\textcolor{red}{Let $x(t) = [i_d(t), i_q(t), \rho(t)]^{\mathrm{T}}$ denote the state vector, where $i_d(t)$ and $i_q(t)$ are the direct- and quadrature-axis currents, respectively, and $\rho(t)$ is the motor angular velocity. The IT-2 T--S fuzzy model is then given by}
 		\begin{equation} 
 			\label{eq:example_euqation}
 			\left\{
@@ -1482,9 +1508,9 @@ hyperindex=true
 			E_1=E_2=\begin{bmatrix}0&0&-1\end{bmatrix}^{\mathrm T},\quad
 			C=\begin{bmatrix}1&0&0\end{bmatrix}.
 		\end{align}
-		\textcolor{red}{Here,} $c_1$, $d_1$, $\chi$, and $\phi$ \textcolor{red}{are} PMSM-related parameters.
+		Here, $c_1$, $d_1$, $\chi$, and $\phi$ are PMSM-related parameters.
 		
-		The lower and upper FMFs are selected as $\underline{h}_1(x_3(t)) = 0.5 \left( 1 - \frac{5 - x_3(t)}{d_1} \right)$, $\overline{h}_1(x_3(t)) = 0.5 \left( 1 - \frac{0 - x_3(t)}{d_1} \right)$, $\underline{h}_2(x_3(t)) = 1 - \overline{h}_1(x_3(t))$, and $\overline{h}_2(x_3(t)) = 1 - \underline{h}_1(x_3(t))$. The weighting functions are \textcolor{red}{defined} as $\underline{l}_1(x_3(t))=\overline{l}_2(x_3(t))=\cos^{2}(x_3(t))$ and $\overline{l}_1(x_3(t))=\underline{l}_2(x_3(t))=\sin^{2}(x_3(t))$.
+		The lower and upper FMFs are selected as $\underline{h}_1(x_3(t)) = 0.5 \left( 1 - \frac{5 - x_3(t)}{d_1} \right)$, $\overline{h}_1(x_3(t)) = 0.5 \left( 1 - \frac{0 - x_3(t)}{d_1} \right)$, $\underline{h}_2(x_3(t)) = 1 - \overline{h}_1(x_3(t))$, and $\overline{h}_2(x_3(t)) = 1 - \underline{h}_1(x_3(t))$. The weighting functions are defined as $\underline{l}_1(x_3(t))=\overline{l}_2(x_3(t))=\cos^{2}(x_3(t))$ and $\overline{l}_1(x_3(t))=\underline{l}_2(x_3(t))=\sin^{2}(x_3(t))$.
 		The transition rate matrix is chosen as $\Pi = [\lambda_{ij}]_{2 \times 2} = \begin{bmatrix} -0.6 & 0.6 \\ 1.2 & -1.2 \end{bmatrix}$. The actuator-failure parameters are set to $F_{10} = 0.9$, $F_{11} = 0.1$ for mode 1, and $F_{20} = 0.8$, $F_{21} = 0.2$ for mode 2. In addition, the external disturbance is specified by
 		$w(t)=0.5\sin(t)$, while the deception attack signal is defined as
 		$f(x(t))=[0.2\tanh(x_1(t)),\,0.3\tanh(x_2(t)),\,0.25\tanh(x_3(t))]^{\mathrm{T}}$,
@@ -1507,7 +1533,7 @@ hyperindex=true
 		\end{figure}
 		
 		\textcolor{red}{We varied $\xi_1$ and $\xi_2$ in steps of 0.01 and $\tau$ in steps of 0.1. For each combination, we checked the feasibility of the LMIs in Theorem~\ref{thm3} separately under $\mathcal C_1$ and $\mathcal C_2$. Among the feasible combinations, we selected $\xi_1=0.01$, $\xi_2=0.01$, and $\tau=0.8$ because this choice gave both rapid state convergence and a high communication saving rate in simulation.}
-		With the \textcolor{red}{remaining} parameters \textcolor{red}{set to} $h = 0.05$, $\gamma=2$, $\sigma = 4$, 
+		With the remaining parameters set to $h = 0.05$, $\gamma=2$, $\sigma = 4$, 
 		$\bar{\theta} = 0.4$, $\phi = 25$, $\chi= 1.1$, $d_1 = 12$, and $c_1 = 5$, 
 		the LMIs in Theorem~\ref{thm3} are solved under the constraint set
 		$
@@ -1519,7 +1545,7 @@ hyperindex=true
 		\widetilde{H}_{1v}-\widetilde{H}_{1r} \geq 0,\ 
 		\widetilde{H}_{2v}-\widetilde{H}_{2r} \geq 0
 		\big\}$,
-		which gives the controller gains and \textcolor{red}{triggering weight} matrix as follows:
+		which gives the controller gains and triggering weight matrix as follows:
 		\begin{equation*}
 			\begin{aligned}
 				K_{11} =
@@ -1550,7 +1576,7 @@ hyperindex=true
 		\widetilde{H}_{2v}-\widetilde{H}_{2r} \leq 0
 		\big\},
 		$
-		yielding the following controller gains and \textcolor{red}{triggering weight} matrix:
+		yielding the following controller gains and triggering weight matrix:
 		\begin{equation*}
 			\begin{aligned}
 				K_{21} =
@@ -1612,10 +1638,10 @@ hyperindex=true
 			\end{minipage}
 		\end{figure}
 		
-		With the initial state $x(0)=\begin{bmatrix}0 & 0.5 & -3\end{bmatrix}^{\mathrm{T}}$, Figs.~\ref{fig2} and~\ref{fig3} \textcolor{red}{show} the state \textcolor{red}{trajectories without control} and \textcolor{red}{with} the proposed controller, respectively.
-		The \textcolor{red}{oscillations in Fig.~\ref{fig2} persist throughout the simulation}. \textcolor{red}{Fig.~\ref{fig3} shows that the system is stabilized by} the proposed controller despite deception attacks and stochastic actuator failures.
-		Fig.~\ref{fig4} depicts the time evolution of $\dot{h}_1(t)$. \textcolor{red}{The controller uses the gains $K_{11}$ and $K_{12}$ when $\dot{h}_1(t)\leq 0$ and switches to $K_{21}$ and $K_{22}$ when $\dot{h}_1(t)>0$.}
-		\textcolor{red}{Figure}~\ref{fig5} \textcolor{red}{shows that} the control \textcolor{red}{input} $u(t)$ remains bounded throughout the simulation.
+		With the initial state $x(0)=\begin{bmatrix}0 & 0.5 & -3\end{bmatrix}^{\mathrm{T}}$, \textcolor{red}{\hypersetup{linkcolor=red}Figs.~\ref{fig2} and~\ref{fig3} show the state trajectories without control and with the proposed controller, respectively.
+		The oscillations in Fig.~\ref{fig2} persist throughout the simulation. Fig.~\ref{fig3} shows that the system is stabilized by the proposed controller despite deception attacks and stochastic actuator failures.
+		Fig.~\ref{fig4} depicts the time evolution of $\dot{h}_1(t)$. The controller uses the gains $K_{11}$ and $K_{12}$ when $\dot{h}_1(t)\leq 0$ and switches to $K_{21}$ and $K_{22}$ when $\dot{h}_1(t)>0$.
+		Figure~\ref{fig5} shows that the control input $u(t)$ remains bounded throughout the simulation.}
 		Fig.~\ref{fig6} illustrates the stochastic switching of the actuator-failure mode $r(t)$.
 		Fig.~\ref{fig7} shows the evolution of the adaptive threshold $\delta(t)$, which approaches the equilibrium value $1/\sigma=0.25$.
 		The corresponding release instants and inter-event intervals are shown in Fig.~\ref{fig8}.
@@ -1657,12 +1683,12 @@ hyperindex=true
 		\end{table}
 		\fi
 		
-		Therefore, the results of Example~\ref{exm1} confirm that the \textcolor{red}{proposed control scheme stabilizes the system} while effectively reducing the communication burden.
+		Therefore, the results of Example~{\hypersetup{linkcolor=black}\ref{exm1}} confirm that the proposed control scheme stabilizes the system while effectively reducing the communication burden.
 		
 	\end{example}
 	
 	\begin{example}\label{exm2}
-		To further assess the developed method, the following IT-2 fuzzy CPSs is considered, with its system parameters specified as follows:
+		To further assess the developed method, the following IT-2 fuzzy system is considered, with its system parameters specified as follows:
 		\begin{align*}
 			A_1 &= \begin{bmatrix}
 				-1.1 & 0.2 & 1.3 \\
@@ -1703,7 +1729,7 @@ hyperindex=true
 			\end{minipage}
 		\end{figure}
 		
-		\textcolor{red}{The values} $\xi_1 = 2$, $\xi_2 = 4$, \textcolor{red}{and} $\tau = 2$ \textcolor{red}{were selected using the same criteria as in Example~\ref{exm1}.} Using the design parameters $h = 0.05$, $\sigma = 10$, $\gamma = 2$, with $\bar{\theta} = 0.4$, the LMIs of Theorem~\ref{thm3} are solved subject to the regional constraint
+		\textcolor{red}{\hypersetup{linkcolor=red}The values $\xi_1 = 2$, $\xi_2 = 4$, and $\tau = 2$ were selected using the same criteria as in Example~\ref{exm1}.} Using the design parameters $h = 0.05$, $\sigma = 10$, $\gamma = 2$, with $\bar{\theta} = 0.4$, the LMIs of Theorem~\ref{thm3} are solved subject to the regional constraint
 		$
 		\mathcal{C}_1=\{\widetilde{P}_{iv}-\widetilde{P}_{ir} \ge 0, \widetilde{M}_{v}-\widetilde{M}_{r} \ge 0, 
 		\widetilde{R}_{1v}-\widetilde{R}_{1r} \ge 0,
@@ -1739,7 +1765,7 @@ hyperindex=true
 		\widetilde{H}_{1v}-\widetilde{H}_{1r} \le 0, 
 		\widetilde{H}_{2v}-\widetilde{H}_{2r} \le 0\},
 		$
-		the controller gains \textcolor{red}{and the triggering weight matrix} are
+		the controller gains and the triggering weight matrix are
 		\begin{equation*}           
 			\begin{aligned}
 				K_{21} &=
@@ -1790,15 +1816,14 @@ hyperindex=true
 			\end{minipage}
 		\end{figure}
 		
-		For the same initial state $x(0) = \begin{bmatrix} -3, 0.5, -2 \end{bmatrix}^{\mathrm{T}}$, \textcolor{red}{the open-loop state trajectories in Fig.~\ref{fig10} diverge. Figure~\ref{fig11} shows that the proposed controller stabilizes the system} despite deception attacks and Markov-type actuator failures.
-		
-		\textcolor{red}{Figure~\ref{fig12} shows that the control input $u(t)$ remains bounded and the membership-function derivative $\dot{h}_1(t)$ approaches zero during the simulation. Figure~\ref{fig13} shows the stochastic switching of the actuator-failure mode $r(t)$.}
-		Fig.~\ref{fig14} shows that the adaptive threshold $\delta(t)$ again converges to the equilibrium value $1/\sigma = 0.1$, and Fig.~\ref{fig15} records the release instants and inter-event intervals. Under this fixed setting, only 65 transmissions are triggered out of 400 candidate sampling instants, yielding a communication saving rate of \textcolor{red}{$83.75\%$}. These results demonstrate that the proposed co-design remains effective for a different IT-2 fuzzy model \textcolor{red}{while reducing the communication burden}.
+		For the same initial state $x(0) = \begin{bmatrix} -3, 0.5, -2 \end{bmatrix}^{\mathrm{T}}$, \textcolor{red}{\hypersetup{linkcolor=red}the open-loop state trajectories in Fig.~\ref{fig10} diverge. Figure~\ref{fig11} shows that the proposed controller stabilizes the system despite deception attacks and Markov-type actuator failures.}
+		\textcolor{red}{\hypersetup{linkcolor=red}Figure~\ref{fig12} shows that the control input $u(t)$ remains bounded and the membership-function derivative $\dot{h}_1(t)$ approaches zero during the simulation. Figure~\ref{fig13} shows the stochastic switching of the actuator-failure mode $r(t)$.}
+		Fig.~\ref{fig14} shows that the adaptive threshold $\delta(t)$ again converges to the equilibrium value $1/\sigma = 0.1$, and Fig.~\ref{fig15} records the release instants and inter-event intervals. Under this fixed setting, only 65 transmissions are triggered out of 400 candidate sampling instants, yielding a communication saving rate of \textcolor{red}{$83.75\%$}. These results demonstrate that the proposed co-design remains effective for a different IT-2 fuzzy model while reducing the communication burden.
 		
 	\end{example}
 	
 	\section{Conclusion} \label{sec5}
-	This study has addressed adaptive event-triggered $\mathrm{H}_{\infty}$ control of IT-2 fuzzy CPSs affected simultaneously by stochastic deception attacks and Markov-type actuator failures. An AETM has been \textcolor{red}{combined with} a region-dependent fuzzy control strategy \textcolor{red}{based on membership-function derivatives}. Based on an FMF-dependent and time-dependent looped functional, stability criteria have been obtained to guarantee closed-loop asymptotic stability while achieving a prescribed $\mathrm{H}_{\infty}$ disturbance attenuation level. \textcolor{red}{The PMSM and numerical examples demonstrate that the proposed scheme stabilizes the systems under the considered attacks and actuator failures while reducing data transmissions compared with time-triggered transmission.}
+	This study has addressed adaptive event-triggered $\mathrm{H}_{\infty}$ control of IT-2 fuzzy CPSs affected simultaneously by stochastic deception attacks and Markov-type actuator failures. \textcolor{red}{An AETM has been combined with a region-dependent fuzzy control strategy based on membership-function derivatives.} Based on an FMF-dependent and time-dependent looped functional, stability criteria have been obtained to guarantee closed-loop asymptotic stability while achieving a prescribed $\mathrm{H}_{\infty}$ disturbance attenuation level. \textcolor{red}{The PMSM and numerical examples demonstrate that the proposed scheme stabilizes the systems under the considered attacks and actuator failures while reducing data transmissions compared with time-triggered transmission.}
 	
 	\textcolor{red}{Future work will extend the proposed framework to account for actuator saturation and partly unknown transition rates of the actuator-failure process. Another direction is to extend the proposed approach to multi-agent systems.}
 	

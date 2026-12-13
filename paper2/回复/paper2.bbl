@@ -121,9 +121,9 @@ R.~Postoyan, P.~Tabuada, D.~Ne{\v s}i{\'c}, and A.~Anta, A {{Framework}} for
   Transactions on Automatic Control 60 (2015), no.~4, 982--996.
 
 \bibitem{chenFinitetimeStabilityNonlinear2026}
-J.~Chen, W.~Wang, K.~Ding, G.~Wu, X.~Wu, Y.~Liu, and J.~Cao, Finite-time
-  stability of nonlinear time-varying systems with event-triggered mechanism,
-  Journal of the Franklin Institute 363 (2026), no.~1, 108260.
+J.~Chen, W.~Wang, K.~Ding, G.~Wu, X.~Wu, Y.~Liu, and J.~Cao, Finite-{{Time
+  Stability}} of {{Nonlinear Time-Varying Systems With Event-Triggered
+  Mechanism}}, Journal of the Franklin Institute 363 (2026), no.~1, 108260.
 
 \bibitem{yangAdaptiveEventTriggeredSecure2025a}
 X.~Yang, Y.~Long, T.~Li, H.~Yang, and H.~Liang, Adaptive {{Event-Triggered
@@ -133,9 +133,9 @@ X.~Yang, Y.~Long, T.~Li, H.~Yang, and H.~Liang, Adaptive {{Event-Triggered
 
 \bibitem{chandrasekarAdaptiveEventTriggering2026}
 A.~Chandrasekar, W.-J. Chang, T.~Radhika, S.~S. Kumar, and M.~S. Aslam,
-  Adaptive event triggering asynchronous control for interval type-2 fuzzy
-  {{Markov}} jump systems with uncertainties and deception attacks, Complex \&
-  Intelligent Systems 12 (2026), no.~2, 59.
+  Adaptive {{Event Triggering Asynchronous Control}} for {{Interval Type-2
+  Fuzzy Markov Jump Systems With Uncertainties}} and {{Deception Attacks}},
+  Complex \& Intelligent Systems 12 (2026), no.~2, 59.
 
 \bibitem{xingSwitchedFuzzyControl2024}
 J.-W. Xing, C.~Peng, and X.~Xie, Switched {{Fuzzy Control}} for {{Nonlinear
@@ -150,8 +150,8 @@ S.~Sun, X.~Su, J.~Han, and Y.~Cai, Finite-{{Time Control}} for {{Multiple Time
 
 \bibitem{chenProbabilisticEventTriggeredPolicy2023}
 H.~Chen, G.~Zong, F.~Gao, and Y.~Shi, Probabilistic {{Event-Triggered Policy}}
-  for {{Extended Dissipative Finite-Time Control}} of {{MJSs}} under
-  {{Cyber-Attacks}} and {{Actuator Failures}}, IEEE Transactions on Automatic
+  for {{Extended Dissipative Finite-Time Control}} of {{MJSs Under
+  Cyber-Attacks}} and {{Actuator Failures}}, IEEE Transactions on Automatic
   Control 68 (2023), no.~12, 7803--7810.
 
 \bibitem{yanAnnularFiniteTimeStability2026}
