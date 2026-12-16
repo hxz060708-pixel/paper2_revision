@@ -120,7 +120,7 @@ hyperindex=true
 	sensitive to parameter perturbations and measurement uncertainty. \textcolor{red}{Interval type-2 (IT-2)} fuzzy systems \cite{shengAperiodicSamplingDependentEventTriggeredControl2024,liFiniteTimeDynamicEventTriggered2022}
 	address this limitation by introducing upper and lower \textcolor{red}{fuzzy} membership functions \textcolor{red}{(FMFs)} to
 	describe the footprint of uncertainty. Recent studies have applied IT-2 fuzzy
-	methods to non-uniform sampling \cite{liuObserverBasedAdaptiveEventTriggered2024},
+	methods to observer-based secure control \cite{liuObserverBasedAdaptiveEventTriggered2024},
 	vehicular communication \cite{zhangNovelApproachVehicular2025}, and multi-agent
 	$\mathrm{H}_{\infty}$ consensus \cite{duIntervalType2Fuzzy2025}. \textcolor{red}{These studies indicate that IT-2 fuzzy models play a significant role in modeling and analyzing various systems.}
 	
@@ -153,10 +153,10 @@ hyperindex=true
 	
 	Lyapunov--Krasovskii functional (LKF) techniques provide an effective framework for stability and $\mathrm{H}_{\infty}$ performance analysis in networked and sampled-data systems. To reduce conservatism, \textcolor{red}{various LKF and looped-functional approaches
 	have been developed to make fuller use of state information over sampling intervals.} For
-	instance, a state-dependent looped Lyapunov functional was designed in
+	instance, a two-sided sampling-interval-dependent looped Lyapunov functional was designed in
 	\cite{lianNewResultsStability2020} to incorporate inter-sample dynamics. An augmented functional with delay-interaction and quadratic-time looped terms was
 	proposed in \cite{zhangMixedDelayBasedAugmentedFunctional2024} to exploit delay
-	cross-information and integral states. A boundary-information-based looped
+	cross-information and integral states. A looped-type
 	Lyapunov functional combined with integral inequalities was developed in
 	\cite{ganesanSynchronizationStochasticNeural2024} to address sampled-data synchronization of uncertain stochastic neural networks. Despite these advances, adaptive event-triggered $\mathrm{H}_{\infty}$ control for IT-2 fuzzy CPSs affected by stochastic deception attacks and Markov-type actuator failures remains insufficiently explored.
 	
@@ -166,7 +166,7 @@ hyperindex=true
 	
 	\begin{itemize}
 		\item[1)] A unified adaptive event-triggered closed-loop model is established for IT-2 fuzzy CPSs under concurrent cyber attacks and actuator failures.
-		\item[2)] An adaptive triggering scheme is proposed, with its threshold updated \textcolor{red}{online} according to the \textcolor{red}{sampling} error. \textcolor{red}{The} proposed mechanism reduces redundant transmissions while maintaining the desired control performance.
+		\item[2)] An adaptive triggering scheme is proposed, with its threshold updated online according to the sampling error. The proposed mechanism reduces redundant transmissions while maintaining the desired control performance.
 		\item[3)] A region-dependent fuzzy \textcolor{red}{control scheme is developed based on the signs of the membership-function derivatives. The controller gains and the triggering weight matrix are jointly designed for each region.}
 		\item[\textcolor{red}{4)}] \textcolor{red}{A two-sided FMF-dependent looped functional is constructed to exploit state information over the entire sampling interval. Based on this functional, stability criteria and the corresponding $\mathrm{H}_{\infty}$ controller design conditions are derived in terms of linear matrix inequalities (LMIs).}
 	\end{itemize}
@@ -397,11 +397,11 @@ hyperindex=true
 	\begin{Lem}\label{lem2}(\cite{guanModifiedLoopedFunctional2021a}) 
 		Consider a symmetric positive definite matrix $R \in \mathbb{R}^{n\times n}$, a vector $\zeta \in \mathbb{R}^{m}$, and free-weighting matrices $Y_1, Y_2 \in \mathbb{R}^{n\times m}$. For every continuously differentiable function $x : [a,b] \rightarrow \mathbb{R}^{n}$, the following inequality holds:
 		\begin{align}
-			-\int_{a}^{b} \dot{x}^{\mathrm{T}}(\eta) R \dot{x}(\eta) \mathrm{d}\eta 
+			-\int_{a}^{b} \dot{x}^{\mathrm{T}}(\eta) R \dot{x}(\eta)\,d\eta
 			\le & \ (b-a) \zeta^{\mathrm{T}} \left[ Y_1^{\mathrm{T}} R^{-1} Y_1 
 			+ \frac{(b-a)^2}{3} Y_2^{\mathrm{T}} R^{-1} Y_2 \right] \zeta 
 			+ 2\zeta^{\mathrm{T}} \left[ Y_1^{\mathrm{T}} (x(b) - x(a)) 
-			- 2Y_2^{\mathrm{T}} \int_{a}^{b} x(\eta)\mathrm{d}\eta \right] \notag \\
+			- 2Y_2^{\mathrm{T}} \int_{a}^{b} x(\eta)\,d\eta \right] \notag \\
 			& + 2(b-a) \zeta^{\mathrm{T}} Y_2^{\mathrm{T}} (x(b) + x(a)).
 		\end{align}
 	\end{Lem} 
@@ -417,13 +417,13 @@ hyperindex=true
 				\int_0^{+\infty}
 				\mathbb E\left\{
 				z^\mathrm{T}(t)z(t)
-				\right\}dt
+				\right\}\,dt
 				\le
 				\gamma^2
 				\int_0^{+\infty}
 				\mathbb E\left\{
 				w^\mathrm{T}(t)w(t)
-				\right\}dt
+				\right\}\,dt
 			\end{equation}
 		\end{enumerate}
 		where $\gamma>0$ stands for the prescribed level of disturbance-attenuation performance.
@@ -440,17 +440,17 @@ hyperindex=true
 	\end{equation*}
 	\begin{equation*}
 		\zeta_1(t) = \mathrm{col} \left\{ x(t^j_k),  x(t^{j+1}_{k}) \right\}, \quad
-		\zeta_2(t) = \mathrm{col} \left\{ x(t), x(t_k^j), \int_{t_k^j}^t x(\eta) d\eta \right\},
+		\zeta_2(t) = \mathrm{col} \left\{ x(t), x(t_k^j), \int_{t_k^j}^t x(\eta)\,d\eta \right\},
 	\end{equation*}
 	\begin{equation*}
-		\zeta_3(t) = \mathrm{col} \left\{ x(t), x(t_k^{j+1}), \int_t^{t_k^{j+1}} x(\eta) d\eta \right\}.
+		\zeta_3(t) = \mathrm{col} \left\{ x(t), x(t_k^{j+1}), \int_t^{t_k^{j+1}} x(\eta)\,d\eta \right\}.
 	\end{equation*}
 	\begin{equation*}
 		\varepsilon(t) = \mathrm{col}\left[
 		x(t),   \dot{x}(t),   x(t_k h),
 		x(t_k^j),   x(t^{j+1}_k),
-		\int_{t_k^j}^{t} x(\eta) d\eta,
-		\int_{t}^{t_k^{j+1}} x(\eta) d\eta,
+		\int_{t_k^j}^{t} x(\eta)\,d\eta,
+		\int_{t}^{t_k^{j+1}} x(\eta)\,d\eta,
 		f(x(t_k h)),  w(t)
 		\right]
 	\end{equation*}
@@ -613,8 +613,8 @@ hyperindex=true
 			\end{align*}
 			\begin{align*}
 				V_3(t) = 
-				d_2(t) \int_{t_k^j}^{t} \dot{x}^\mathrm{T}(\eta) R_{1h} \dot{x}(\eta) \mathrm{d}\eta 
-				- d_1(t) \int_{t}^{t_{k}^{j+1}} \dot{x}^\mathrm{T}(\eta) R_{2h} \dot{x}(\eta) \mathrm{d}\eta
+				d_2(t) \int_{t_k^j}^{t} \dot{x}^\mathrm{T}(\eta) R_{1h} \dot{x}(\eta)\,d\eta
+				- d_1(t) \int_{t}^{t_{k}^{j+1}} \dot{x}^\mathrm{T}(\eta) R_{2h} \dot{x}(\eta)\,d\eta
 			\end{align*}
 			\begin{align*}
 				V_4(t) = d_2(t) \zeta_2^{\mathrm{T}}(t) H_{1h} \zeta_2(t) + d_1(t) \zeta_3^{\mathrm{T}}(t) H_{2h} \zeta_3(t)
@@ -655,18 +655,18 @@ hyperindex=true
 			\end{align}
 			\begin{align}
 				\mathbb{E} \left\{ \mathcal{L}V_{3}(t) \right\} 
-				&= - \int_{t_k^j}^{t} \dot{x}^\mathrm{T}(\eta) R_{1h} \dot{x}(\eta) \,\mathrm{d}\eta 
+				&= - \int_{t_k^j}^{t} \dot{x}^\mathrm{T}(\eta) R_{1h} \dot{x}(\eta)\,d\eta
 				+ d_2(t) \dot{x}^\mathrm{T}(t) R_{1h} \dot{x}(t)
-				+ d_2(t)\int_{t_k^j}^{t} \dot{x}^\mathrm{T}(\eta)\,\dot{R}_{1h}\,\dot{x}(\eta)\,\mathrm{d}\eta \nonumber \\
-				&\quad -\int_{t}^{t_{k}^{j+1}} \dot{x}^\mathrm{T}(\eta) R_{2h} \dot{x}(\eta) \,\mathrm{d}\eta
+				+ d_2(t)\int_{t_k^j}^{t} \dot{x}^\mathrm{T}(\eta)\,\dot{R}_{1h}\,\dot{x}(\eta)\,d\eta \nonumber \\
+				&\quad -\int_{t}^{t_{k}^{j+1}} \dot{x}^\mathrm{T}(\eta) R_{2h} \dot{x}(\eta)\,d\eta
 				+ d_1(t) \dot{x}^\mathrm{T}(t) R_{2h}\dot{x}(t)
-				- d_1(t)\int_{t}^{t_k^{j+1}} \dot{x}^\mathrm{T}(\eta)\,\dot{R}_{2h}\,\dot{x}(\eta)\,\mathrm{d}\eta \nonumber \\
+				- d_1(t)\int_{t}^{t_k^{j+1}} \dot{x}^\mathrm{T}(\eta)\,\dot{R}_{2h}\,\dot{x}(\eta)\,d\eta \nonumber \\
 				&= \varepsilon^\mathrm{T}(t) 
 				\Bigl\{ d_2(t)\, e_{2}^\mathrm{T} R_{1h} e_{2} 
-				+ d_1(t)\, e_{2}^\mathrm{T} R_{2h} e_{2} \Bigr\} \varepsilon(t)  -\int_{t_k^j}^{t} \dot{x}^\mathrm{T}(\eta) R_{1h} \dot{x}(\eta) \,\mathrm{d}\eta
-				-\int_{t}^{t_{k}^{j+1}} \dot{x}^\mathrm{T}(\eta) R_{2h} \dot{x}(\eta) \,\mathrm{d}\eta \nonumber \\
-				&\quad + d_2(t)\int_{t_k^j}^{t} \dot{x}^\mathrm{T}(\eta)\,\dot{R}_{1h}\,\dot{x}(\eta)\,\mathrm{d}\eta
-				- d_1(t)\int_{t}^{t_k^{j+1}} \dot{x}^\mathrm{T}(\eta)\,\dot{R}_{2h}\,\dot{x}(\eta)\,\mathrm{d}\eta .
+				+ d_1(t)\, e_{2}^\mathrm{T} R_{2h} e_{2} \Bigr\} \varepsilon(t)  -\int_{t_k^j}^{t} \dot{x}^\mathrm{T}(\eta) R_{1h} \dot{x}(\eta)\,d\eta
+				-\int_{t}^{t_{k}^{j+1}} \dot{x}^\mathrm{T}(\eta) R_{2h} \dot{x}(\eta)\,d\eta \nonumber \\
+				&\quad + d_2(t)\int_{t_k^j}^{t} \dot{x}^\mathrm{T}(\eta)\,\dot{R}_{1h}\,\dot{x}(\eta)\,d\eta
+				- d_1(t)\int_{t}^{t_k^{j+1}} \dot{x}^\mathrm{T}(\eta)\,\dot{R}_{2h}\,\dot{x}(\eta)\,d\eta .
 			\end{align}
 			\begin{align}
 				\mathbb{E} \left\{ \mathcal{L}V_{4}(t) \right\} 
@@ -697,7 +697,7 @@ hyperindex=true
 			
 			Applying Lemma \ref{lem2} to the integral terms yields the following inequalities: 
 			\begin{align}
-				-\int_{t_k^j}^{t} \dot{x}^{\mathrm{T}}(\eta) R_{1h} \dot{x}(\eta) \mathrm{d}\eta 
+				-\int_{t_k^j}^{t} \dot{x}^{\mathrm{T}}(\eta) R_{1h} \dot{x}(\eta)\,d\eta
 				\le & \ \varepsilon^{\mathrm{T}}(t) \left[ 
 				d_1(t) \left( 
 				Y_{11}^{\mathrm{T}} R_{1h}^{-1} Y_{11} 
@@ -708,7 +708,7 @@ hyperindex=true
 			\end{align}
 			
 			\begin{align}
-				-\int_{t}^{t_k^{j+1}} \dot{x}^{\mathrm{T}}(\eta) R_{2h} \dot{x}(\eta) \mathrm{d}\eta 
+				-\int_{t}^{t_k^{j+1}} \dot{x}^{\mathrm{T}}(\eta) R_{2h} \dot{x}(\eta)\,d\eta
 				\le & \ \varepsilon^{\mathrm{T}}(t) \left[ 
 				d_2(t) \left( 
 				Y_{21}^{\mathrm{T}} R_{2h}^{-1} Y_{21} 
@@ -896,7 +896,7 @@ hyperindex=true
 				\mathbb{E}\left\{
 				-z^{\mathrm{T}}(t)z(t)
 				+\gamma^2 w^{\mathrm{T}}(t)w(t)
-				\right\}dt.
+				\right\}\,dt.
 			\end{equation}
 			
 			Under the zero initial condition and using $V(+\infty)\ge0$, it follows that
@@ -904,13 +904,13 @@ hyperindex=true
 				\int_{0}^{+\infty}
 				\mathbb{E}\left\{
 				z^{\mathrm{T}}(t)z(t)
-				\right\}dt
+				\right\}\,dt
 				\leq
 				\gamma^2
 				\int_{0}^{+\infty}
 				\mathbb{E}\left\{
 				w^{\mathrm{T}}(t)w(t)
-				\right\}dt.
+				\right\}\,dt.
 			\end{equation}
 			
 			Therefore, the resultant IT-2 fuzzy system~\eqref{eq:closed_loop} satisfies $\mathrm{H}_{\infty}$ performance. The proof is thus finished.
@@ -1715,7 +1715,7 @@ hyperindex=true
 		\end{align*}
 		
 		The lower and upper FMFs are given by $\underline{h}_1(x_1(t)) = 1 - e^{-\frac{x_1^2(t)}{5}}$, $\overline{h}_1(x_1(t)) = 1 - e^{-\frac{x_1^2(t)}{2}}$, $\underline{h}_2(x_1(t)) = 1 - \overline{h}_1(x_1(t))$, and $\overline{h}_2(x_1(t)) = 1 - \underline{h}_1(x_1(t))$. The weighting functions are selected as $\underline{l}_1(x_1(t))=\overline{l}_2(x_1(t))=\cos^{2}(x_1(t))$ and $\overline{l}_1(x_1(t))=\underline{l}_2(x_1(t))=\sin^{2}(x_1(t))$. 
-		The same actuator-failure transition rate matrix and deception attack signal as in Example~\ref{exm1} are adopted here, whereas the external disturbance input is modified to $w(t) = 0.2[\sin(x_1(t)),\sin(x_2(t)),\sin(x_3(t))]^{\mathrm{T}}$.
+		The same actuator-failure parameters, transition rate matrix, and deception attack signal as in Example~\ref{exm1} are adopted here, whereas the external disturbance input is modified to $w(t) = 0.2[\sin(x_1(t)),\sin(x_2(t)),\sin(x_3(t))]^{\mathrm{T}}$. % R1.4
 		
 		\begin{figure}[H]
 			\centering
@@ -1746,17 +1746,17 @@ hyperindex=true
 			\begin{aligned}     
 				K_{11} &=
 				\begin{bmatrix}
-					-0.4761 & -0.2864 & -0.1834
+					-1.9362 & -0.9757 & -2.5996
 				\end{bmatrix}, 
 				K_{12} =     
 				\begin{bmatrix}
-					-0.7349 & -0.4756 & -0.4822
+					-1.1794 & -0.7625 & -1.8653
 				\end{bmatrix}, 
 				S_1 =
 				\begin{bmatrix}
-					2.6034  & 0.5325 & 0.3168 \\
-					0.5325 &  3.4680 & 0.6784 \\
-					0.3168 & 0.6784 &  2.5486
+					1.7037  & 0.1872 & 0.4327 \\
+					0.1872 &  2.0166 & 0.4050 \\
+					0.4327 & 0.4050 &  2.6383
 				\end{bmatrix}
 			\end{aligned}
 		\end{equation*}
@@ -1774,17 +1774,17 @@ hyperindex=true
 			\begin{aligned}
 				K_{21} &=
 				\begin{bmatrix}
-					-1.0727 & -0.7452 & -0.7040
+					-1.9782 & -0.9843 & -2.5276
 				\end{bmatrix},
 				K_{22} =      
 				\begin{bmatrix}
-					-0.7000  & -0.4550 & -0.4787
+					-0.9102  & -0.6491 & -1.6331
 				\end{bmatrix}, 
 				S_2 =
 				\begin{bmatrix}
-					3.9273  &  0.5239 & 0.2921 \\
-					0.5239 &  5.6784 & 0.8313 \\
-					0.2921 & 0.8313 &  4.0387
+					1.8157  &  0.1763 & 0.3725 \\
+					0.1763 &  2.1325 & 0.3613 \\
+					0.3725 & 0.3613 &  2.5219
 				\end{bmatrix}
 			\end{aligned}
 		\end{equation*}
