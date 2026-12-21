@@ -24,6 +24,11 @@ D.~Ding, Q.-L. Han, Z.~Wang, and X.~Ge, A {{Survey}} on {{Model-Based
   Systems}}, IEEE Transactions on Industrial Informatics 15 (2019), no.~5,
   2483--2499.
 
+\bibitem{yaoFlexiblePrescribedPerformance2024}
+Y.~Yao, Y.~Kang, Y.~Zhao, P.~Li, and J.~Tan, Flexible {{Prescribed Performance
+  Output Feedback Control}} for {{Nonlinear Systems With Input Saturation}},
+  IEEE Transactions on Fuzzy Systems 32 (2024), no.~11, 6012--6022.
+
 \bibitem{yanUnifiedApproachInput2026}
 Z.~Yan, J.~Zhang, G.~Hu, and Z.~Gao, A {{Unified Approach}} for
   {{Input}}--{{Output Finite-Time Mean Square Stabilization}} of {{Nonlinear
@@ -88,10 +93,11 @@ L.~Yao, X.~Huang, Z.~Wang, and K.~Liu, Secure {{Control}} of {{Markovian
   Adaptive Event-Triggered Mechanism}}, IEEE Transactions on Control of Network
   Systems 10 (2023), no.~4, 1818--1830.
 
-\bibitem{lianSwitchingLikeEventTriggeredControl2021}
-J.~Lian and Y.~Han, Switching-{{Like Event-Triggered Control}} for {{Networked
-  Markovian Jump Systems Under Deception Attack}}, IEEE Transactions on
-  Circuits and Systems II: Express Briefs 68 (2021), no.~10, 3271--3275.
+\bibitem{liMembershipfunctiondependentAsymmetricLyapunov2027}
+X.~Li, J.~Fan, W.~Ren, J.~Cheng, L.~Han, and Z.~Peng, A
+  membership-function-dependent asymmetric {{Lyapunov}} functional method for
+  security consensus seeking of fuzzy multi-agent systems defense against
+  random deception attacks, Fuzzy Sets and Systems 546 (2027), 110076.
 
 \bibitem{zhaDynamicEventTriggeredOutput2022}
 L.~Zha, R.~Liao, J.~Liu, X.~Xie, E.~Tian, and J.~Cao, Dynamic {{Event-Triggered
@@ -148,11 +154,11 @@ S.~Sun, X.~Su, J.~Han, and Y.~Cai, Finite-{{Time Control}} for {{Multiple Time
   Technique}}, IEEE Transactions on Systems, Man, and Cybernetics: Systems 54
   (2024), no.~8, 4986--4998.
 
-\bibitem{chenProbabilisticEventTriggeredPolicy2023}
-H.~Chen, G.~Zong, F.~Gao, and Y.~Shi, Probabilistic {{Event-Triggered Policy}}
-  for {{Extended Dissipative Finite-Time Control}} of {{MJSs Under
-  Cyber-Attacks}} and {{Actuator Failures}}, IEEE Transactions on Automatic
-  Control 68 (2023), no.~12, 7803--7810.
+\bibitem{liNonfragileSwitchedSampleddata2024}
+X.~Li, K.~She, K.~Shi, J.~Cheng, S.~Zhong, and Z.~Peng, Nonfragile switched
+  sampled-data control for ship electric propulsion systems with stochastic
+  actuator failures: {{A}} dual-sided looped fuzzy {{Lyapunov}} functional,
+  Fuzzy Sets and Systems 483 (2024), 108914.
 
 \bibitem{yanAnnularFiniteTimeStability2026}
 Z.~Yan, G.~Chang, Z.~Xing, R.~Xu, and J.~Cheng, Annular {{Finite-Time
@@ -170,6 +176,12 @@ L.~Yao, X.~Huang, Z.~Wang, and H.~Shen, A {{Multi-Sensor-Based Switching
 W.~Ao, H.~Yin, S.~Sun, P.~Liu, and P.~Shi, Fixed-{{Time Fault-Tolerant
   Trajectory Tracking Control}} for a {{Wheeled Mobile Robot}}, IEEE
   Transactions on Automation Science and Engineering 23 (2026), 811--819.
+
+\bibitem{liLoopedtypeFunctionalNonfragile2025a}
+X.~Li, K.~Shi, L.~Han, J.~Cheng, W.~Sun, and Z.~Peng, A looped-type functional
+  for non-fragile fuzzy sampled-data control of doubly fed induction
+  generator-based wind energy conversion systems with failures, Engineering
+  Applications of Artificial Intelligence 142 (2025), 109812.
 
 \bibitem{lianNewResultsStability2020}
 H.-H. Lian, P.~Deng, S.-P. Xiao, and H.-Q. Xiao, New {{Results}} on {{Stability
