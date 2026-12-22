@@ -1,4 +1,5 @@
 \documentclass[preprint,review,fleqn,sort&compress,3p]{elsarticle}
+\usepackage[T1]{fontenc}
 \usepackage{mathrsfs}
 \usepackage{adjustbox}
 \usepackage{amsfonts}
@@ -93,7 +94,7 @@ hyperindex=true
 		
 		%% Abstract
 		\begin{abstract}
-			This article addresses the adaptive event-triggered control problem for interval type-2 (IT-2) fuzzy cyber-physical systems (CPSs) affected by stochastic deception attacks and Markov-type actuator failures. Since nonlinear CPSs face attacks as well as component failures, while their communication resources are often limited, an adaptive event-triggered mechanism (AETM) is employed to reduce redundant network transmissions through adjustment of the triggering threshold based on state-error information. \textcolor{red}{Meanwhile, a Bernoulli random variable indicates whether a transmitted sample is falsified, and the actuator failure mode evolves according to a continuous-time Markov chain.} \textcolor{red}{To reduce conservatism,} a two-sided looped functional dependent on fuzzy membership functions (FMFs) is constructed to exploit state information over the sampling interval. Based on this functional, sufficient conditions are derived to guarantee asymptotic stability with a prescribed $\mathrm{H}_{\infty}$ disturbance attenuation level. \textcolor{red}{The desired controller gains and triggering weight matrices are obtained by solving linear matrix inequalities (LMIs).} Finally, two simulation examples are employed to demonstrate the effectiveness and feasibility of the proposed method.
+			This article addresses the adaptive event-triggered control problem for interval type-2 (IT-2) fuzzy cyber-physical systems (CPSs) affected by stochastic deception attacks and Markov-type actuator failures. Since nonlinear CPSs face attacks as well as component failures, while their communication resources are often limited, an adaptive event-triggered mechanism (AETM) is employed to reduce redundant network transmissions through adjustment of the triggering threshold based on \textcolor{red}{the sampling error}. \textcolor{red}{Meanwhile, a Bernoulli random variable indicates whether a transmitted sample is falsified, and the actuator failure mode evolves according to a continuous-time Markov chain.} \textcolor{red}{To reduce conservatism,} a two-sided looped functional dependent on fuzzy membership functions (FMFs) is constructed to exploit state information over the sampling interval. Based on this functional, sufficient conditions are derived to guarantee asymptotic stability with a prescribed $\mathrm{H}_{\infty}$ disturbance attenuation level. \textcolor{red}{The desired controller gains and triggering weight matrices are obtained by solving linear matrix inequalities (LMIs).} Finally, two simulation examples are employed to demonstrate the effectiveness and feasibility of the proposed method.
 			
 			
 		\end{abstract}
@@ -104,6 +105,7 @@ hyperindex=true
 		\end{keyword}
 		
 	\end{frontmatter}
+	\thispagestyle{empty}
 	
 	\section{Introduction}%\cite{huangReliableControlCyberphysical2019}
 	Driven by advances in communication, sensing, and computing, cyber-physical systems (CPSs) have attracted growing attention in modern control research. Applications of CPSs span intelligent transportation, smart grids, and advanced aviation
@@ -1844,6 +1846,8 @@ hyperindex=true
 	As this study did not generate or analyze any datasets, no data are available for sharing.
 	
 	\renewcommand{\refname}{References}
+	\renewcommand{\bibfont}{\normalsize}
+	\setlength{\bibsep}{8pt plus 4pt minus 2pt}
 	\bibliographystyle{asjc-ams} 
 	\bibliography{ref2} 
 \end{document}
