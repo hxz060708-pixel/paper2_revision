@@ -277,7 +277,7 @@ We thank the reviewer for these helpful comments.\par
 \indent \textbf{Reply 2:} Thank you for this suggestion. A successful deception attack changes the sample used by the controller to compute its command. The actuator mode then determines how that command is scaled before it reaches the plant. The revised Fig.~1 shows the network link on which the transmitted sample may be corrupted before reaching the controller. Remark~2.1 describes this signal flow. We have clarified this sequence in Section~2.4, immediately before Eq.~(15).\par
 \noindent\begin{minipage}{\linewidth}
   \centering
-  \includegraphics[width=0.58\linewidth]{figs/system_big.pdf}\par\smallskip
+  \includegraphics[width=0.58\linewidth]{figs/Fig1.pdf}\par\smallskip
   {\small\color{red} \textbf{Fig.~1.} Architecture of the IT-2 fuzzy CPSs under deception attacks and actuator failures.\par}
 \end{minipage}\par
 1) \textbf{Remark 2.1.} Fig.~1 illustrates the architecture of the considered IT-2 fuzzy CPSs. \textcolor{red}{Under the AETM, sensor measurements are transmitted to the controller over the communication network,} where deception attacks may tamper with the transmitted data. \textcolor{red}{The controller computes its command from the received sample. The actuator switches between failure modes according to a Markov chain, and its current mode determines how the command is scaled before it reaches the plant.} \mbox{(Remark~2.1)}\par
@@ -345,12 +345,12 @@ We thank the reviewer for these helpful comments.\par
 }\addvspace{2.15\baselineskip}
 \noindent\begin{minipage}[t]{0.48\linewidth}
   \centering\vspace{0pt}
-  \includegraphics[width=\linewidth]{figs/actuator_fault.pdf}\par\smallskip
+  \includegraphics[width=\linewidth]{figs/Fig7.pdf}\par\smallskip
   {\small \textbf{Fig.~7.} Evolution of the actuator fault mode $r(t)$.\par}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.48\linewidth}
   \centering\vspace{0pt}
-  \includegraphics[width=\linewidth]{figs/event_tri_time.pdf}\par\smallskip
+  \includegraphics[width=\linewidth]{figs/Fig9.pdf}\par\smallskip
   {\small \textbf{Fig.~9.} Release instants and release intervals.\par}
 \end{minipage}
 \par\addvspace{2.1\baselineskip}
