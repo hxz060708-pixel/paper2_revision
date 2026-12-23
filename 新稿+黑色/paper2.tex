@@ -3,7 +3,6 @@
 \usepackage{mathrsfs}
 \usepackage{adjustbox}
 \usepackage{amsfonts}
-\usepackage{color}
 \usepackage{graphicx}
 \usepackage{epstopdf}
 \usepackage{amssymb}
@@ -20,7 +19,7 @@
 \usepackage{stfloats}
 \usepackage{ragged2e} 
 
-\theoremstyle{definition} %
+\theoremstyle{definition}
 \newtheorem*{definition}{Definition}
 
 \usepackage[
@@ -28,25 +27,25 @@ pdfauthor={Xiaoqing Li, Haoxiang Zhao, Yu Yang, Liang Han, Jun Cheng, Kaibo Shi}
 pdftitle={Adaptive Event-Triggered Control for Interval Type-2 Fuzzy Cyber-Physical Systems Under Deception Attacks and Actuator Failures: A Membership-Function-Derivative-Dependent Switching Perspective},
 pdfstartview=XYZ,
 bookmarks=true,
-hidelinks,
+colorlinks=true,
 pdftex,
-linktocpage=true,   %
+linktocpage=true,
 hyperindex=true
 ]{hyperref}
 \newcommand\crefrangeconjunction{--}
 \usepackage{array, threeparttable}
 \usepackage[font=small,labelfont=bf,labelsep=none]{caption}
 \captionsetup[table]{
-	labelfont = bf,    %
+	labelfont = bf,
 	justification = centering,
-	singlelinecheck = false, %
-	labelsep = period,  %
-	skip = 6pt         %
+	singlelinecheck = false,
+	labelsep = period,
+	skip = 6pt
 }
 \usepackage{accents}
 \newcommand{\ubar}[1]{\underaccent{\bar}{#1}}
 
-\theoremstyle{definition}%
+\theoremstyle{definition}
 \newtheorem{thm}{Theorem}[section]
 \newtheorem{pro}{proposition}[section]
 \newtheorem{cor}{Corollary}[section]
@@ -62,6 +61,7 @@ hyperindex=true
 \linespread{1.15}
 
 \begin{document}
+	\hypersetup{allcolors=black}
 	\captionsetup[figure]{labelfont={bf},labelformat={default},labelsep=period,name={Fig.}}
 	\begin{frontmatter}
 		
@@ -102,7 +102,7 @@ hyperindex=true
 	\end{frontmatter}
 	\thispagestyle{empty}
 	
-	\section{Introduction}%
+	\section{Introduction}
 	Driven by advances in communication, sensing, and computing, cyber-physical systems (CPSs) have attracted growing attention in modern control research. Applications of CPSs span intelligent transportation, smart grids, and advanced aviation
 	\cite{wangMixedVehicleGroup2024,liuFalseDataInjectionAttack2023,dingSurveyModelBasedDistributed2019}.
 	By integrating cyber and physical components, CPSs enable real-time monitoring and coordinated control. However, practical physical plants usually involve nonlinear dynamics~\cite{yaoFlexiblePrescribedPerformance2024}, parameter perturbations, and external disturbances
@@ -818,7 +818,7 @@ With rule $r$ as the reference, Eq.~\eqref{eq:switching_logic_base} imposes $G_v
 				\leq 0.
 			\end{equation}
 			
-			Thus, the closed-loop IT-2 fuzzy CPSs~{\eqref{eq:closed_loop}} is asymptotically stable.
+			Thus, the closed-loop IT-2 fuzzy CPSs~\eqref{eq:closed_loop} is asymptotically stable.
 			
 			\textbf{Case \uppercase\expandafter{\romannumeral2}:} When $w(t)\neq0$, integrating both sides over $[0,+\infty)$ yields
 			\begin{equation}
@@ -859,7 +859,7 @@ With rule $r$ as the reference, Eq.~\eqref{eq:switching_logic_base} imposes $G_v
 	Theorem \ref{thm1} gives sufficient conditions for the IT-2 fuzzy CPSs~\eqref{eq:closed_loop} to achieve asymptotic stability and the prescribed $\mathrm{H}_{\infty}$ performance level.
 	Theorem \ref{thm2} builds on these conditions to derive the design criterion for the fuzzy controller.
 	\begin{thm}\label{thm2}
-		{For given scalars $h > 0$, $\bar{\theta} \in [0,1]$, $\sigma > 0$, $\gamma > 0$, $\xi_1$ and $\xi_2$, the IT-2 fuzzy system~\eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices $\widetilde{P}_{im}$, $\widetilde{M}_{m}$, $\widetilde{R}_{1m}$, $\widetilde{R}_{2m}$, $\widetilde{S}$, $\widetilde{\Lambda}$, structured symmetric matrices $\widetilde{H}_{1m}$ and $\widetilde{H}_{2m}$ in the form of \eqref{eq:H_structure}, a nonsingular matrix $\widetilde{N}$, and matrices $\widetilde{Y}_{11}$, $\widetilde{Y}_{12}$, $\widetilde{Y}_{21}$, $\widetilde{Y}_{22}$, and $\widetilde{K}_n$ of appropriate dimensions such that the following LMIs are feasible for each Markov state $i\in\mathbb{J}$ and all $m,n\in\{1,2,\ldots,r\}$:}
+		For given scalars $h > 0$, $\bar{\theta} \in [0,1]$, $\sigma > 0$, $\gamma > 0$, $\xi_1$ and $\xi_2$, the IT-2 fuzzy system~\eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices $\widetilde{P}_{im}$, $\widetilde{M}_{m}$, $\widetilde{R}_{1m}$, $\widetilde{R}_{2m}$, $\widetilde{S}$, $\widetilde{\Lambda}$, structured symmetric matrices $\widetilde{H}_{1m}$ and $\widetilde{H}_{2m}$ in the form of \eqref{eq:H_structure}, a nonsingular matrix $\widetilde{N}$, and matrices $\widetilde{Y}_{11}$, $\widetilde{Y}_{12}$, $\widetilde{Y}_{21}$, $\widetilde{Y}_{22}$, and $\widetilde{K}_n$ of appropriate dimensions such that the following LMIs are feasible for each Markov state $i\in\mathbb{J}$ and all $m,n\in\{1,2,\ldots,r\}$:
 		\begin{equation}\label{shucr1_not}
 			\begin{cases}
 				\widetilde{\Psi}_{gmn} < 0 	,\quad  m=n  \\
@@ -966,7 +966,7 @@ With rule $r$ as the reference, Eq.~\eqref{eq:switching_logic_base} imposes $G_v
 	
 	The conditions in Theorem \ref{thm2} still involve the norm-bounded uncertainty matrix $V_i$ in the actuator-failure model. By bounding the terms involving $V_i$, the following theorem provides sufficient LMI conditions independent of $V_i$.
 	\begin{thm}\label{thm3}
-		{For given scalars $h>0$, $\bar{\theta}\in[0,1]$, $\sigma>0$, $\gamma>0$, $\xi_1$, $\xi_2$, and $\tau>0$, the IT-2 fuzzy system~\eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices 
+		For given scalars $h>0$, $\bar{\theta}\in[0,1]$, $\sigma>0$, $\gamma>0$, $\xi_1$, $\xi_2$, and $\tau>0$, the IT-2 fuzzy system~\eqref{eq:closed_loop} is asymptotically stable with a prescribed $\mathrm{H}_{\infty}$ performance level $\gamma$ if there exist symmetric positive definite matrices 
 		$\widetilde{P}_{im}$, 
 		$\widetilde{M}_{m}$, 
 		$\widetilde{R}_{1m}$, 
@@ -983,7 +983,7 @@ With rule $r$ as the reference, Eq.~\eqref{eq:switching_logic_base} imposes $G_v
 		$\widetilde{Y}_{21}$,
 		$\widetilde{Y}_{22}$,
 		and $\widetilde{K}_n$
-		of appropriate dimensions such that the following LMIs are feasible for each Markov state $i\in\mathbb{J}$ and all $m,n\in\{1,2,\ldots,r\}$:}
+		of appropriate dimensions such that the following LMIs are feasible for each Markov state $i\in\mathbb{J}$ and all $m,n\in\{1,2,\ldots,r\}$:
 		\begin{equation}\label{shucr1_hat}
 			\begin{cases}
 				\widehat{\Psi}_{gmn} < 0,\quad m=n \\[1ex]
@@ -1581,7 +1581,7 @@ With rule $r$ as the reference, Eq.~\eqref{eq:switching_logic_base} imposes $G_v
 		The corresponding release instants and inter-event intervals are shown in Fig.~\ref{fig8}.
 		
 		Table~\ref{tab:sigma_effect} compares the proposed AETM with the time-triggered mechanism, which transmits all 400 samples.
-		Increasing $\sigma$ from 4 to 20 lowers the equilibrium value $1/\sigma$ of the adaptive threshold from 0.25 to 0.05. For a given sampled state and weighting matrix, a lower threshold $\delta(t)$ allows a smaller sampling error to trigger transmission under \eqref{eq:Event_TR_1}. This is consistent with the higher packet counts and lower saving rates observed in Table~\ref{tab:sigma_effect}. Therefore, the results of Example~{\ref{exm1}} confirm that the proposed control scheme stabilizes the system while effectively reducing the communication burden.\par
+		Increasing $\sigma$ from 4 to 20 lowers the equilibrium value $1/\sigma$ of the adaptive threshold from 0.25 to 0.05. For a given sampled state and weighting matrix, a lower threshold $\delta(t)$ allows a smaller sampling error to trigger transmission under \eqref{eq:Event_TR_1}. This is consistent with the higher packet counts and lower saving rates observed in Table~\ref{tab:sigma_effect}. Therefore, the results of Example~\ref{exm1} confirm that the proposed control scheme stabilizes the system while effectively reducing the communication burden.\par
 		\begin{table}[htbp]
 			\centering
 			\caption{Comparison of communication burden under different values of $\sigma$}
@@ -1604,7 +1604,7 @@ With rule $r$ as the reference, Eq.~\eqref{eq:switching_logic_base} imposes $G_v
 			\caption{Comparison of communication burden under different values of $\sigma$}
 			\label{tab:sigma_effect}
 			\begin{tabular}{ c | >{\centering\arraybackslash}m{3.8cm} | >{\centering\arraybackslash}m{2.8cm} | c }
-				\hline %
+				\hline
 				$\sigma$ & Time-triggered mechanism & Proposed AETM & Saving rate \\
 				\hline
 				2  & 600 & 74  & 87.67\% \\
@@ -1642,7 +1642,7 @@ With rule $r$ as the reference, Eq.~\eqref{eq:switching_logic_base} imposes $G_v
 		\end{align*}
 		
 		The lower and upper FMFs are given by $\underline{h}_1(x_1(t)) = 1 - e^{-\frac{x_1^2(t)}{5}}$, $\overline{h}_1(x_1(t)) = 1 - e^{-\frac{x_1^2(t)}{2}}$, $\underline{h}_2(x_1(t)) = 1 - \overline{h}_1(x_1(t))$, and $\overline{h}_2(x_1(t)) = 1 - \underline{h}_1(x_1(t))$. The weighting functions are selected as $\underline{l}_1(x_1(t))=\overline{l}_2(x_1(t))=\cos^{2}(x_1(t))$ and $\overline{l}_1(x_1(t))=\underline{l}_2(x_1(t))=\sin^{2}(x_1(t))$. 
-		The same actuator-failure parameters, transition rate matrix, and deception attack signal as in Example~\ref{exm1} are adopted here, whereas the external disturbance input is modified to $w(t) = 0.2[\sin(x_1(t)),\sin(x_2(t)),\sin(x_3(t))]^{\mathrm{T}}$. %
+		The same actuator-failure parameters, transition rate matrix, and deception attack signal as in Example~\ref{exm1} are adopted here, whereas the external disturbance input is modified to $w(t) = 0.2[\sin(x_1(t)),\sin(x_2(t)),\sin(x_3(t))]^{\mathrm{T}}$.
 		
 		\begin{figure}[H]
 			\centering
@@ -1760,7 +1760,7 @@ With rule $r$ as the reference, Eq.~\eqref{eq:switching_logic_base} imposes $G_v
 	
 	
 	\section*{CRediT authorship contribution statement}
-	{\bf Xiaoqing Li}: Conceptualization, Methodology, Writing--original draft, Writing--review \& editing. %
+	{\bf Xiaoqing Li}: Conceptualization, Methodology, Writing--original draft, Writing--review \& editing.
 	{\bf Haoxiang Zhao}: Methodology, Writing--review \& editing. 
 	{\bf Yu Yang}: Conceptualization, Visualization, Writing--review \& editing.
 	\linebreak {\bf Liang Han}: Conceptualization, Visualization, Writing--review \& editing.

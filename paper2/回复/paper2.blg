@@ -3,44 +3,44 @@ Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: paper2.aux
 The style file: asjc-ams.bst
 Database file #1: ref2.bib
-You've used 35 entries,
+You've used 37 entries,
             2993 wiz_defined-function locations,
-            860 strings with 15168 characters,
-and the built_in function-call counts, 14405 in all, are:
-= -- 991
-> -- 627
-< -- 31
-+ -- 296
-- -- 148
-* -- 1062
-:= -- 1514
-add.period$ -- 35
-call.type$ -- 35
-change.case$ -- 35
+            874 strings with 15968 characters,
+and the built_in function-call counts, 15318 in all, are:
+= -- 1037
+> -- 697
+< -- 30
++ -- 330
+- -- 165
+* -- 1122
+:= -- 1615
+add.period$ -- 37
+call.type$ -- 37
+change.case$ -- 37
 chr.to.int$ -- 0
-cite$ -- 35
-duplicate$ -- 1229
-empty$ -- 1237
-format.name$ -- 183
-if$ -- 3065
+cite$ -- 37
+duplicate$ -- 1308
+empty$ -- 1303
+format.name$ -- 202
+if$ -- 3262
 int.to.chr$ -- 0
-int.to.str$ -- 35
-missing$ -- 393
-newline$ -- 113
-num.names$ -- 35
-pop$ -- 576
+int.to.str$ -- 37
+missing$ -- 424
+newline$ -- 119
+num.names$ -- 37
+pop$ -- 626
 preamble$ -- 1
 purify$ -- 0
 quote$ -- 0
-skip$ -- 290
+skip$ -- 314
 stack$ -- 0
-substring$ -- 1005
-swap$ -- 976
-text.length$ -- 31
+substring$ -- 1028
+swap$ -- 1035
+text.length$ -- 30
 text.prefix$ -- 0
 top$ -- 0
 type$ -- 0
 warning$ -- 0
-while$ -- 103
-width$ -- 37
-write$ -- 287
+while$ -- 106
+width$ -- 39
+write$ -- 303

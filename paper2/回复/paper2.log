@@ -1,7 +1,6 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.11.11)  5 DEC 2026 14:44
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.11.11)  22 DEC 2026 20:29
 entering extended mode
  restricted \write18 enabled.
- file:line:error style messages enabled.
  %&-line parsing enabled.
 **paper2.tex
 (./paper2.tex
@@ -134,6 +133,9 @@ Package: iftex 2024/12/12 v1.0g TeX engine tests
 \Gm@dimlist=\toks20
 )
 \appnamewidth=\dimen156
+)
+(e:/Latex/texlive/2025/texmf-dist/tex/latex/base/fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
 )
 (e:/Latex/texlive/2025/texmf-dist/tex/latex/jknapltx/mathrsfs.sty
 Package: mathrsfs 1996/01/01 Math RSFS package v1.0 (jk)
@@ -625,24 +627,24 @@ Package: accents 2006/05/12 v1.4 Math Accent Tools
  (./paper2.aux)
 \openout1 = `paper2.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 69.
-LaTeX Font Info:    ... okay on input line 69.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 69.
-LaTeX Font Info:    ... okay on input line 69.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 69.
-LaTeX Font Info:    ... okay on input line 69.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 69.
-LaTeX Font Info:    ... okay on input line 69.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 69.
-LaTeX Font Info:    ... okay on input line 69.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 69.
-LaTeX Font Info:    ... okay on input line 69.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 69.
-LaTeX Font Info:    ... okay on input line 69.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 69.
-LaTeX Font Info:    ... okay on input line 69.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 69.
-LaTeX Font Info:    ... okay on input line 69.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 70.
+LaTeX Font Info:    ... okay on input line 70.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 70.
+LaTeX Font Info:    ... okay on input line 70.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 70.
+LaTeX Font Info:    ... okay on input line 70.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 70.
+LaTeX Font Info:    ... okay on input line 70.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 70.
+LaTeX Font Info:    ... okay on input line 70.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 70.
+LaTeX Font Info:    ... okay on input line 70.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 70.
+LaTeX Font Info:    ... okay on input line 70.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 70.
+LaTeX Font Info:    ... okay on input line 70.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 70.
+LaTeX Font Info:    ... okay on input line 70.
 (e:/Latex/texlive/2025/texmf-dist/tex/context/base/mkii/supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count335
@@ -691,32 +693,32 @@ LaTeX Font Info:    ... okay on input line 69.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package hyperref Info: Link coloring ON on input line 69.
+Package hyperref Info: Link coloring ON on input line 70.
 (./paper2.out) (./paper2.out)
 \@outlinefile=\write5
 \openout5 = `paper2.out'.
 
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: End \AtBeginDocument code.
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 96
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 99
 .
 
 (e:/Latex/texlive/2025/texmf-dist/tex/latex/jknapltx/ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 96.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 99.
 
 
 (e:/Latex/texlive/2025/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 96.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 99.
 
 
 (e:/Latex/texlive/2025/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-Underfull \hbox (badness 1910) in paragraph at lines 106--106
+Underfull \hbox (badness 1910) in paragraph at lines 109--109
 [][]\T1/cmr/m/n/8 Corresponding au-thor. E-mail ad-dresses: lx-i-ao-qing2016@12
 6.com (Xi-ao-qing Li), 2025110394@mail.hfut.edu.cn (Haox-i-ang Zhao),
  []
@@ -730,10 +732,10 @@ exlive/2025/texmf-dist/fonts/enc/dvips/cm-super/cm-super-t1.enc}]
 Excluding 'comment' comment. Excluding 'comment' comment.
 
 [2]
-<figs/system_big.pdf, id=135, 466.20595pt x 391.04495pt>
+<figs/system_big.pdf, id=139, 466.20595pt x 391.04495pt>
 File: figs/system_big.pdf Graphic file (type pdf)
 <use figs/system_big.pdf>
-Package pdftex.def Info: figs/system_big.pdf  used on input line 258.
+Package pdftex.def Info: figs/system_big.pdf  used on input line 262.
 (pdftex.def)             Requested size: 289.07999pt x 242.48116pt.
 
 
@@ -743,113 +745,109 @@ Package pdftex.def Info: figs/system_big.pdf  used on input line 258.
 
 [5]
 
-[6]
+[6] Excluding 'comment' comment.
 
-[7] Excluding 'comment' comment.
+[7]
 
-[8] Excluding 'comment' comment.
+[8] Excluding 'comment' comment. Excluding 'comment' comment.
 
 [9]
 
 [10]
 
 [11]
-<figs/pmsm_model.pdf, id=335, 348.8232pt x 261.61742pt>
+<figs/pmsm_model.pdf, id=355, 348.8232pt x 261.61742pt>
 File: figs/pmsm_model.pdf Graphic file (type pdf)
 <use figs/pmsm_model.pdf>
-Package pdftex.def Info: figs/pmsm_model.pdf  used on input line 1462.
+Package pdftex.def Info: figs/pmsm_model.pdf  used on input line 1494.
 (pdftex.def)             Requested size: 335.17084pt x 251.38138pt.
 
 
-[12]
-<figs/x(t)_not_u(t).pdf, id=347, 716.6775pt x 462.72874pt>
+[12 <./figs/pmsm_model.pdf>]
+<figs/x(t)_not_u(t).pdf, id=370, 716.6775pt x 462.72874pt>
 File: figs/x(t)_not_u(t).pdf Graphic file (type pdf)
 <use figs/x(t)_not_u(t).pdf>
-Package pdftex.def Info: figs/x(t)_not_u(t).pdf  used on input line 1498.
+Package pdftex.def Info: figs/x(t)_not_u(t).pdf  used on input line 1530.
 (pdftex.def)             Requested size: 218.94098pt x 141.36153pt.
-<figs/x(t).pdf, id=348, 716.6775pt x 462.72874pt>
+<figs/x(t).pdf, id=371, 716.6775pt x 462.72874pt>
 File: figs/x(t).pdf Graphic file (type pdf)
 <use figs/x(t).pdf>
-Package pdftex.def Info: figs/x(t).pdf  used on input line 1504.
+Package pdftex.def Info: figs/x(t).pdf  used on input line 1536.
 (pdftex.def)             Requested size: 218.94098pt x 141.36153pt.
-
-
-[13 <./figs/pmsm_model.pdf>]
-<figs/h_1_dot.pdf, id=361, 718.685pt x 462.72874pt>
+<figs/h_1_dot.pdf, id=374, 725.71124pt x 462.72874pt>
 File: figs/h_1_dot.pdf Graphic file (type pdf)
 <use figs/h_1_dot.pdf>
-Package pdftex.def Info: figs/h_1_dot.pdf  used on input line 1578.
-(pdftex.def)             Requested size: 218.94098pt x 140.96613pt.
-<figs/u(t).pdf, id=362, 718.685pt x 462.72874pt>
+Package pdftex.def Info: figs/h_1_dot.pdf  used on input line 1610.
+(pdftex.def)             Requested size: 218.94098pt x 139.59636pt.
+<figs/u(t).pdf, id=375, 718.685pt x 462.72874pt>
 File: figs/u(t).pdf Graphic file (type pdf)
 <use figs/u(t).pdf>
-Package pdftex.def Info: figs/u(t).pdf  used on input line 1584.
+Package pdftex.def Info: figs/u(t).pdf  used on input line 1616.
 (pdftex.def)             Requested size: 218.94098pt x 140.96613pt.
-<figs/actuator_fault.pdf, id=363, 704.6325pt x 459.7175pt>
+
+
+[13 <./figs/x(t)_not_u(t).pdf> <./figs/x(t).pdf>]
+<figs/actuator_fault.pdf, id=438, 704.6325pt x 458.71375pt>
 File: figs/actuator_fault.pdf Graphic file (type pdf)
 <use figs/actuator_fault.pdf>
-Package pdftex.def Info: figs/actuator_fault.pdf  used on input line 1594.
-(pdftex.def)             Requested size: 218.94098pt x 142.84064pt.
-<figs/AETM_law.pdf, id=364, 720.6925pt x 459.7175pt>
+Package pdftex.def Info: figs/actuator_fault.pdf  used on input line 1626.
+(pdftex.def)             Requested size: 218.94098pt x 142.52876pt.
+<figs/AETM_law.pdf, id=439, 719.68875pt x 458.71375pt>
 File: figs/AETM_law.pdf Graphic file (type pdf)
 <use figs/AETM_law.pdf>
-Package pdftex.def Info: figs/AETM_law.pdf  used on input line 1600.
-(pdftex.def)             Requested size: 218.94098pt x 139.65596pt.
-
-
-[14 <./figs/x(t)_not_u(t).pdf> <./figs/x(t).pdf> <./figs/h_1_dot.pdf> <./figs/u
-(t).pdf>]
-<figs/event_tri_time.pdf, id=489, 712.6625pt x 459.7175pt>
+Package pdftex.def Info: figs/AETM_law.pdf  used on input line 1632.
+(pdftex.def)             Requested size: 218.94098pt x 139.54701pt.
+<figs/event_tri_time.pdf, id=440, 713.66624pt x 458.71375pt>
 File: figs/event_tri_time.pdf Graphic file (type pdf)
 <use figs/event_tri_time.pdf>
-Package pdftex.def Info: figs/event_tri_time.pdf  used on input line 1610.
-(pdftex.def)             Requested size: 233.53656pt x 150.64801pt.
+Package pdftex.def Info: figs/event_tri_time.pdf  used on input line 1642.
+(pdftex.def)             Requested size: 233.53656pt x 150.10211pt.
 
 
-[15 <./figs/actuator_fault.pdf> <./figs/AETM_law.pdf> <./figs/event_tri_time.pd
-f>]
-<figs/2_x(t)_not_u(t).pdf, id=576, 725.71124pt x 462.72874pt>
+[14 <./figs/h_1_dot.pdf> <./figs/u(t).pdf> <./figs/actuator_fault.pdf> <./figs/
+AETM_law.pdf> <./figs/event_tri_time.pdf>]
+<figs/2_x(t)_not_u(t).pdf, id=567, 725.71124pt x 462.72874pt>
 File: figs/2_x(t)_not_u(t).pdf Graphic file (type pdf)
 <use figs/2_x(t)_not_u(t).pdf>
-Package pdftex.def Info: figs/2_x(t)_not_u(t).pdf  used on input line 1698.
+Package pdftex.def Info: figs/2_x(t)_not_u(t).pdf  used on input line 1725.
 (pdftex.def)             Requested size: 218.94098pt x 139.59636pt.
-<figs/2_x(t).pdf, id=577, 716.6775pt x 462.72874pt>
+<figs/2_x(t).pdf, id=568, 716.6775pt x 462.72874pt>
 File: figs/2_x(t).pdf Graphic file (type pdf)
 <use figs/2_x(t).pdf>
-Package pdftex.def Info: figs/2_x(t).pdf  used on input line 1704.
+Package pdftex.def Info: figs/2_x(t).pdf  used on input line 1731.
 (pdftex.def)             Requested size: 218.94098pt x 141.36153pt.
-<figs/2_h1_dot_and_ut.pdf, id=580, 693.59125pt x 462.72874pt>
+<figs/2_h1_dot_and_ut.pdf, id=571, 693.59125pt x 462.72874pt>
 File: figs/2_h1_dot_and_ut.pdf Graphic file (type pdf)
 <use figs/2_h1_dot_and_ut.pdf>
-Package pdftex.def Info: figs/2_h1_dot_and_ut.pdf  used on input line 1770.
+Package pdftex.def Info: figs/2_h1_dot_and_ut.pdf  used on input line 1797.
 (pdftex.def)             Requested size: 218.94098pt x 146.06393pt.
-<figs/2_actuator_fault.pdf, id=581, 704.6325pt x 459.7175pt>
+<figs/2_actuator_fault.pdf, id=572, 704.6325pt x 458.71375pt>
 File: figs/2_actuator_fault.pdf Graphic file (type pdf)
 <use figs/2_actuator_fault.pdf>
-Package pdftex.def Info: figs/2_actuator_fault.pdf  used on input line 1776.
-(pdftex.def)             Requested size: 218.94098pt x 142.84064pt.
-<figs/2_AETM_law.pdf, id=582, 720.6925pt x 462.72874pt>
+Package pdftex.def Info: figs/2_actuator_fault.pdf  used on input line 1803.
+(pdftex.def)             Requested size: 218.94098pt x 142.52876pt.
+<figs/2_AETM_law.pdf, id=573, 719.68875pt x 462.72874pt>
 File: figs/2_AETM_law.pdf Graphic file (type pdf)
 <use figs/2_AETM_law.pdf>
-Package pdftex.def Info: figs/2_AETM_law.pdf  used on input line 1785.
-(pdftex.def)             Requested size: 218.94098pt x 140.57074pt.
-<figs/2_event_tri_time.pdf, id=583, 718.685pt x 462.72874pt>
+Package pdftex.def Info: figs/2_AETM_law.pdf  used on input line 1812.
+(pdftex.def)             Requested size: 218.94098pt x 140.76843pt.
+<figs/2_event_tri_time.pdf, id=574, 719.68875pt x 462.72874pt>
 File: figs/2_event_tri_time.pdf Graphic file (type pdf)
 <use figs/2_event_tri_time.pdf>
-Package pdftex.def Info: figs/2_event_tri_time.pdf  used on input line 1791.
-(pdftex.def)             Requested size: 218.94098pt x 140.96613pt.
+Package pdftex.def Info: figs/2_event_tri_time.pdf  used on input line 1818.
+(pdftex.def)             Requested size: 218.94098pt x 140.76843pt.
 
 
-[16 <./figs/2_x(t)_not_u(t).pdf> <./figs/2_x(t).pdf>]
+[15 <./figs/2_x(t)_not_u(t).pdf> <./figs/2_x(t).pdf>]
 
-[17 <./figs/2_h1_dot_and_ut.pdf> <./figs/2_actuator_fault.pdf> <./figs/2_AETM_l
+[16 <./figs/2_h1_dot_and_ut.pdf> <./figs/2_actuator_fault.pdf> <./figs/2_AETM_l
 aw.pdf> <./figs/2_event_tri_time.pdf>] (./paper2.bbl
 
-[18]
+[17]
 
-[19])
+[18])
 
-[20] (./paper2.aux)
+[19] (./paper2.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-01-18>
@@ -858,13 +856,13 @@ Package rerunfilecheck Info: File `paper2.out' has not changed.
 (rerunfilecheck)             Checksum: CA68A4BBC731D7ED0F8F39F1FB8D2449;1548.
  ) 
 Here is how much of TeX's memory you used:
- 15467 strings out of 473190
- 249033 string characters out of 5716852
- 673432 words of memory out of 5000000
- 38276 multiletter control sequences out of 15000+600000
+ 15478 strings out of 473190
+ 249528 string characters out of 5716852
+ 674578 words of memory out of 5000000
+ 38282 multiletter control sequences out of 15000+600000
  577391 words of font info for 84 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 72i,14n,117p,1710b,744s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 72i,14n,117p,1416b,744s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <e:/Latex/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmex10.pfb><
 e:/Latex/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb><e:/
 Latex/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi5.pfb><e:/Late
@@ -891,10 +889,10 @@ sfrm0800.pfb><e:/Latex/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm
 ><e:/Latex/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfti0600.pfb><e:
 /Latex/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfti0800.pfb><e:/Lat
 ex/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfti1000.pfb>
-Output written on paper2.pdf (20 pages, 1145735 bytes).
+Output written on paper2.pdf (19 pages, 2314946 bytes).
 PDF statistics:
- 904 PDF objects out of 1000 (max. 8388607)
+ 898 PDF objects out of 1000 (max. 8388607)
  683 compressed objects within 7 object streams
- 160 named destinations out of 1000 (max. 500000)
+ 163 named destinations out of 1000 (max. 500000)
  148 words of extra memory for PDF output out of 10000 (max. 10000000)
 
